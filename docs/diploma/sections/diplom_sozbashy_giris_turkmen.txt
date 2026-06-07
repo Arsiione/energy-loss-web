@@ -1,0 +1,541 @@
+SÖZBAŞY
+
+
+
+Häzirki döwürde dünýäde sanly tehnologiýalaryň çalt depginler bilen ösmegi energetika, senagat, bilim, hyzmatlar ulgamy we gündelik durmuş bilen gönüden-göni baglanyşyklydyr. Kompýuter ulgamlary, web-programmalar, maglumatlary gaýtadan işleýän serwer tehnologiýalary, emeli aň, maglumatlaryň wizualizasiýasy we awtomatlaşdyrylan hasaplama ulgamlary häzirki zaman jemgyýetiniň möhüm bölegine öwrülýär. Şol sebäpli tehniki hasaplamalary sanly serişdeler arkaly ýerine ýetirmek, netijeleri çalt almak we olary ulanyja düşnükli görnüşde görkezmek döwrebap ösüşiň wajyp ugurlarynyň biri bolup durýar.
+
+Elektrik energetikasy milli ykdysadyýetiň esasy pudaklarynyň biri bolup, elektrik energiýasyny öndürmek, geçirmek, paýlamak we sarp edijilere ygtybarly ýetirmek ýaly möhüm wezipeleri ýerine ýetirýär. Elektrik energiýasy uzak aralyklar boýunça geçiriji liniýalar arkaly iberilende onuň belli bir bölegi ýitgi görnüşinde ýüze çykýar. Bu ýitgiler geçirijileriň garşylygy, tok güýji, naprýaženiýe derejesi, kuwwat koeffisiýenti, reaktiw kuwwat we liniýanyň iş düzgüni bilen baglanyşyklydyr.
+
+Energiýa ýitgileriniň dogry hasaplanylmagy elektrik ulgamynyň tygşytly, ygtybarly we netijeli işlemegi üçin möhüm ähmiýete eýedir. Ýitgileriň artmagy öndürilýän energiýanyň peýdaly sarp edijä ýetýän bölegini azaldýar, ykdysady çykdajylary ýokarlandyrýar we elektrik ulgamynyň işiniň hiline täsir edýär. Şonuň üçin elektrik geçiriji liniýalarda tok güýjüniň, cos φ bahasynyň, reaktiw kuwwatyň we beýleki parametrleriň ýitgilere edýän täsirini öwrenmek wajyp meseleleriň biri hasaplanýar.
+
+Adaty ýagdaýda şeýle hasaplamalar el bilen ýa-da ýönekeý tablisalar arkaly ýerine ýetirilip bilner. Emma dürli tok aralyklary, kuwwat koeffisiýentleri we reaktiw kuwwat bahalary boýunça köp sanly wariantlary deňeşdirmek zerur bolanda el bilen hasaplamak köp wagt talap edýär. Mundan başga-da, gaýtalanýan hasaplamalarda adam ýalňyşlyklarynyň ýüze çykmak ähtimallygy ýokarlanýar. Bu ýagdaý inženerçilik hasaplamalaryny awtomatlaşdyrmagyň zerurdygyny görkezýär.
+
+Bu diplom işinde ýokary naprýaženiýeli elektrik geçiriji liniýalarda energiýa ýitgilerini hasaplamak we seljermek üçin web-programma işläp taýýarlamak meselesi garalýar. Programma ulanyjydan başlangyç parametrleri kabul edýär, backend böleginde hasaplama algoritmini ýerine ýetirýär, frontend böleginde bolsa netijeleri kartlar, grafikler we tablisa görnüşinde görkezýär. Şeýle çemeleşme hasaplama prosesini çaltlaşdyrýar we netijeleriň seljermesini ulanyjy üçin has düşnükli edýär.
+
+Taslamanyň esasy aýratynlygy onuň kompýuter ylymlarynyň häzirki zaman serişdelerine esaslanmagyndadyr. Frontend bölegi React, TypeScript, Vite, Material UI we Recharts tehnologiýalary arkaly döredilýär. Backend bölegi Python, FastAPI, Pydantic we NumPy serişdeleri bilen işlenip düzülýär. Frontend we backend bölekleriniň arasynda maglumat alyş-çalşygy REST API we JSON formaty arkaly amala aşyrylýar. Bu gurluş programma üpjünçiligini modully, giňeldip bolýan we ulanyjy üçin amatly görnüşde döretmäge mümkinçilik berýär.
+
+Diplom işinde döredilýän web-programmada emeli aň kömekçisi hem göz öňünde tutulýar. AI kömekçi hasaplama netijelerini düşündirmek, ulanyjynyň soraglaryna jogap bermek we parametrleriň ýitgilere edýän täsirini düşündirmek üçin ulanylýar. Mundan başga-da, programma türkmen we rus dillerinde işlemek mümkinçiligi bilen üpjün edilýär. Iki dilli interfeýs programma bilen dürli ulanyjylaryň amatly işlemegine ýardam berýär.
+
+Diplom işiniň amaly ähmiýeti, işlenip taýýarlanylýan web-programmanyň okuw prosesinde, inženerçilik hasaplamalarynda, laboratoriýa işlerinde we elektrik energetikasy bilen baglanyşykly başlangyç seljerme işlerinde ulanylyp bilinmegindedir. Programma ulanyja energiýa ýitgileriniň üýtgeýşini grafikler arkaly görmäge, tablisa maglumatlaryny deňeşdirmäge we AI kömekçiniň düşündirişi arkaly hasaplama netijelerine has gowy düşünmäge mümkinçilik berýär.
+
+Şeýlelikde, elektrik geçiriji liniýalarda energiýa ýitgilerini hasaplaýan web-programmany işläp taýýarlamak energetika pudagynyň amaly meseleleri bilen kompýuter tehnologiýalarynyň mümkinçiliklerini birleşdirýär. Bu taslama energiýa ýitgilerini seljermek, hasaplamalary awtomatlaşdyrmak, netijeleri wizual görkezmek we ulanyjy bilen interaktiw aragatnaşyk gurmak boýunça ähmiýetli programma çözgüdi bolup durýar.
+
+
+
+GIRIŞ
+
+
+
+Derňewiň obýekti: ýokary naprýaženiýeli elektrik geçiriji liniýalarda energiýa ýitgilerini hasaplamak, bu hasaplamalary web-programma arkaly awtomatlaşdyrmak we netijeleri grafik, tablisa hem-de AI düşündirişi görnüşinde seljermek ulgamy.
+
+Işiň maksady: elektrik geçiriji liniýalarda tok güýji, kuwwat koeffisiýenti, naprýaženiýe we reaktiw kuwwat ýaly parametrleriň energiýa ýitgilerine edýän täsirini hasaplaýan, netijeleri wizual görnüşde görkezýän, türkmen we rus dillerini goldaýan hem-de AI kömekçi arkaly düşündiriş berýän web-programmany taslamak we işläp taýýarlamak.
+
+Wajyplygy. Häzirki döwürde energetika pudagynda elektrik energiýasyny tygşytly ulanmak, ýitgileri azaltmak we elektrik geçiriji ulgamlaryň netijeliligini ýokarlandyrmak möhüm meseleleriň biri bolup durýar. Elektrik energiýasy öndürilenden soň sarp edijilere uzak aralyklar boýunça ýetirilýär. Bu prosesde geçiriji liniýalarda ýüze çykýan aktiw we reaktiw häsiýetli hadysalar energiýanyň belli bir böleginiň ýitmegine getirýär.
+
+Ýokary naprýaženiýeli liniýalarda energiýa ýitgileri tok güýjüniň we geçirijiniň aktiw garşylygynyň täsirinde ýüze çykýar, cos φ bahasy, naprýaženiýe we reaktiw kuwwat bolsa ulgamyň iş düzgünini, aktiw hem-de reaktiw kuwwatlaryň paýlanyşyny düşündirmekde möhüm orun eýeleýär. Bu parametrleriň bilelikdäki täsirini el bilen seljermek çylşyrymly bolup, köp sanly hasaplama kombinasiýalaryny talap edýär. Şonuň üçin şeýle hasaplamalary programma üpjünçiligi arkaly awtomatlaşdyrmak hem wagt tygşytlylygy, hem-de netijeleriň takyklygy üçin ähmiýetlidir.
+
+Kompýuter tehnologiýalarynyň ösmegi inženerçilik hasaplamalaryny täze derejä çykarmaga mümkinçilik berýär. Web-programmalar aýratyn gurnama talap etmezden brauzer arkaly ulanylyp bilýär. Frontend we backend böleklerine bölünen müşderi-serwer arhitekturasy hasaplama logikasyny interfeýsden aýyrmak, maglumatlary REST API arkaly geçirmek we netijeleri grafiki görnüşde görkezmek üçin amatly şert döredýär.
+
+Şu diplom işiniň wajyplygy elektrik energetikasyndaky amaly hasaplama meselesini kompýuter ylymlarynyň häzirki zaman usullary bilen çözmäge gönükdirilendigindedir. Programma arkaly ulanyjy başlangyç parametrleri girizýär, hasaplama algoritmi backend böleginde ýerine ýetirilýär, netijeler frontend böleginde kartlar, grafikler we tablisa görnüşinde görkezilýär. AI kömekçi bolsa ulanyja alnan netijeleri düşündirmäge ýardam berýär.
+
+Amaly gymmatlygy: işlenip taýýarlanylýan web-programma elektrik geçiriji liniýalarda energiýa ýitgilerini hasaplamak we seljermek üçin ulanylyp bilner. Programma tok aralyklaryny, cos φ bahalaryny, naprýaženiýe we reaktiw kuwwat parametrlerini girizmäge, dürli iş düzgünleri boýunça hasaplama geçirmäge, ortaça, minimal we maksimal ýitgileri görkezmäge, netijeleri grafik we tablisa görnüşinde deňeşdirmäge mümkinçilik berýär.
+
+Işiň dowamynda frontend böleginde React, TypeScript, Vite, Material UI we Recharts tehnologiýalary ulanylýar. Backend bölegi Python programmirleme dili, FastAPI framework-i, Pydantic maglumat modelleri we NumPy sanly hasaplama kitaphanasy esasynda döredilýär. Maglumat alyş-çalşygy REST API we JSON formaty arkaly amala aşyrylýar. AI kömekçi bilen integrasiýa bolsa ulanyjynyň hasaplama netijeleri boýunça soraglaryna jogap bermäge mümkinçilik döredýär.
+
+Garaşylýan netijeler: ýokary naprýaženiýeli elektrik geçiriji liniýalarda energiýa ýitgilerini hasaplamak üçin algoritmiň işlenip düzülmegi, web-programmanyň frontend we backend bölekleriniň döredilmegi, REST API arkaly maglumat alyş-çalşygynyň üpjün edilmegi, grafikleriň we tablisalaryň döredilmegi, türkmen-rus dilli interfeýsiň goşulmagy hem-de AI kömekçiniň hasaplama netijelerini düşündirmek üçin ulanylmagy göz öňünde tutulýar.
+
+Teklip: döredilýän web-programmany elektrik energetikasy boýunça okuw işlerinde, laboratoriýa sapaklarynda, başlangyç inženerçilik hasaplamalarynda we energiýa ýitgilerini seljermek bilen baglanyşykly amaly meselelerde ulanmak maksadalaýykdyr. Programma ulanyja hasaplama prosesini awtomatlaşdyrmaga, netijeleri tiz deňeşdirmäge we energiýa ýitgilerine täsir edýän parametrleri has düşnükli öwrenmäge ýardam berer.
+
+
+
+UMUMY BÖLÜM
+
+Diplom işinde döredilýän programma toplumy elektrik geçiriji liniýalarda energiýa ýitgilerini hasaplamak üçin niýetlenen müşderi-serwer görnüşli web-programmadyr. Programma ulanyjydan tok güýji, cos φ, reaktoryň kuwwaty we hasaplama ädimleri ýaly başlangyç maglumatlary kabul edýär, backend böleginde hasaplama algoritmini ýerine ýetirýär we netijeleri frontend interfeýsinde grafik, tablisa hem-de kartlar görnüşinde görkezýär.
+
+Taslamanyň frontend bölegi React kitaphanasy esasynda işlenip taýýarlanyldy. React ulanyjy interfeýsini aýratyn komponentlere bölmäge mümkinçilik berýär. TypeScript dili frontend kodunda maglumat görnüşlerini öňünden kesgitlemek üçin ulanylýar. Bu bolsa hasaplama netijeleri, parametrler we tablisa setirleri bilen işlenende ýalňyşlyklary azaltmaga kömek edýär. Vite gurşawy bolsa programma döredilende lokal serweri çalt işe goýbermek we taslamany önümçilik görnüşinde ýygnamak üçin ulanylýar.
+
+Ulanyjy interfeýsinde Material UI komponentleri peýdalanylýar. Bu kitaphana tekst meýdanlaryny, düwmeleri, kartlary, dil saýlaýjy elementleri we beýleki interfeýs böleklerini tertipli görnüşde döretmäge mümkinçilik berýär. Hasaplama netijelerini grafik görnüşinde görkezmek üçin Recharts kitaphanasy ulanylýar. Onuň kömegi bilen tok, ýitgi, naprýaženiýe, aktiw kuwwat we reaktiw kuwwat boýunça çyzykly grafikler döredilýär.
+
+Backend bölegi Python programmirleme dili arkaly döredildi. Python sanly hasaplamalar we web API hyzmatlaryny döretmek üçin amatly dildir. Backendde FastAPI framework-i ulanylýar, ol HTTP soraglaryny kabul edýär, jogaplary JSON görnüşinde gaýtaryp berýär we API dokumentasiýasyny awtomatik emele getirýär. Pydantic modelleri giriş maglumatlarynyň dogrylygyny barlamak üçin, NumPy kitaphanasy bolsa san aralyklaryny döretmek we ortaça, minimal hem-de maksimal bahalary hasaplamak üçin ulanylýar.
+
+Frontend bilen backend bölekleriniň arasynda maglumat alyş-çalşygy REST API ýörelgesi boýunça amala aşyrylýar. Ulanyjy hasaplama düwmesini basanda frontend /calculate endpointine JSON görnüşinde sorag iberýär. Backend hasaplamany ýerine ýetirip, netijeleri JSON görnüşinde yzyna gaýtaryp berýär. Mundan başga-da, programma AI kömekçi bilen hem üpjün edilýär. AI kömekçi hasaplama netijelerini düşündirmek we ulanyjynyň soraglaryna jogap bermek üçin ulanylýar.
+
+Şeýlelikde, taslamada birnäçe häzirki zaman tehnologiýalary bilelikde ulanyldy: React we TypeScript frontend interfeýsi üçin, Python we FastAPI backend API üçin, NumPy sanly hasaplamalar üçin, Material UI interfeýs elementleri üçin, Recharts bolsa maglumatlary wizual görkezmek üçin peýdalanyldy. Bu tehnologiýalaryň utgaşdyrylmagy programma toplumyny düşnükli, giňeldip bolýan we okuw-amaly maksatlar üçin amatly görnüşde döretmäge mümkinçilik berdi.
+
+BÖLÜM 1. ELEKTRIK GEÇIRIJI LINIÝALARDA ENERGIÝA ÝITGILERINI HASAPLAMAGYŇ PREDMET ESASLARY WE MESELÄNIŇ GOÝLUŞY
+
+Elektrik energiýasy öndürilenden soň sarp edijilere elektrik geçiriji liniýalar arkaly ýetirilýär. Bu geçiriş prosesinde liniýanyň geçirijilerinde, transformatorlarda, kompensasiýa enjamlarynda we elektrik ulgamynyň beýleki elementlerinde energiýanyň belli bir bölegi ýitýär. Ýitgiler energetika ulgamynyň ykdysady netijeliligine, enjamlaryň iş düzgünine we elektrik üpjünçiliginiň hiline göni täsir edýär.
+
+Şu diplom işiniň predmet bölegi ýokary naprýaženiýeli elektrik geçiriji liniýalarda energiýa ýitgilerini hasaplamak meselesi bilen baglanyşyklydyr. Meseläniň düýp mazmuny tok güýjüniň, naprýaženiýäniň, kuwwat koeffisiýentiniň, reaktiw kuwwatyň we hasaplama ädimleriniň üýtgemeginiň energiýa ýitgilerine nähili täsir edýändigini sanly usulda kesgitlemekden ybaratdyr.
+
+Bu bölümde programma üpjünçiliginiň tehnologiýalary däl-de, ilki bilen hasaplanýan predmetiň mazmuny beýan edilýär. Ýagny elektrik geçiriji liniýalarda ýitgileriň döreýiş sebäpleri, hasaplamada ulanylýan başlangyç parametrler, reaktiw kuwwatyň orny, cos φ görkezijisiniň ähmiýeti we meseläni awtomatlaşdyrmak üçin zerur bolan funksional talaplar seljerilýär. Şeýlelikde, birinji bölüm programma döretmegiň ylmy we inženerçilik esasyny emele getirýär.
+
+1.1. Elektrik energiýasynyň ýitgileriniň mazmuny we ähmiýeti
+
+Surat 1.1. Elektrik energiýasynyň geçirilişinde ýitgileriň döreýiş shemasy.
+
+Elektrik energiýasynyň ýitgileri elektrik ulgamynda energiýa öndürilen pursatdan başlap sarp edijä ýetirilýänçä ýüze çykýan tapawudy aňladýar. Elektrik geçiriji liniýalarda ýitgiler esasan geçirijiniň aktiw garşylygy bilen baglanyşyklydyr. Tok geçirijiden geçende onuň belli bir bölegi ýylylyk energiýasyna öwrülýär we peýdaly sarp edilişe ýetmän ýitýär.
+
+Ýitgileriň ululygy elektrik ulgamynyň iş düzgünine baglylykda üýtgeýär. Tok güýji näçe ýokary bolsa, geçirijidäki ýylylyk ýitgileri hem şonça artýar. Şonuň üçin ýokary ýüklenme şertlerinde energiýa ýitgilerini hasaplamak we olaryň çäkden çykmaýandygyny barlamak möhüm hasaplanýar.
+
+Energiýa ýitgileri diňe tehniki görkeziji bolman, ykdysady görkeziji hökmünde hem seredilýär. Ýitgileriň köpelmegi öndürilen elektrik energiýasynyň belli bir böleginiň peýdasyz sarp edilmegine getirýär. Bu bolsa elektrik ulgamynyň netijeliligini peseldýär, önümçilik çykdajylaryny artdyrýar we energiýany tygşytly ulanmak meselelerini has-da wajyp edýär.
+
+Diplom işinde ýitgileri hasaplamak meselesi sanly maglumatlar esasynda öwrenilýär. Bu çemeleşme dürli tok aralyklaryny, kuwwat koeffisiýentlerini we reaktiw kuwwat bahalaryny deňeşdirmäge mümkinçilik berýär. Netijede ulanyjy elektrik ulgamynyň haýsy iş düzgüninde ýitgileriň artýandygyny we haýsy parametrleriň has täsirli bolýandygyny görüp bilýär.
+
+1.2. Elektrik geçiriji liniýanyň hasaplama parametrleri
+
+Elektrik geçiriji liniýanyň iş düzgünini seljermek üçin birnäçe esasy parametr ulanylýar. Olara tok güýji, naprýaženiýe, kuwwat koeffisiýenti, aktiw kuwwat, reaktiw kuwwat, liniýanyň garşylygy we hasaplama ädimi degişlidir. Bu parametrleriň her biri energiýa ýitgilerini hasaplamakda aýratyn orun eýeleýär.
+
+Tok güýji liniýadan geçýän elektrik akymynyň esasy ölçegidir. Programma üçin tok aralygy minimal we maksimal baha görnüşinde berilýär. Şeýlelikde, diňe bir nokat boýunça däl, eýsem birnäçe iş düzgünleri boýunça hasaplama geçirmek mümkin bolýar. Bu aýratynlyk parametrleriň täsirini deňeşdirmek üçin zerurdyr.
+
+Naprýaženiýe elektrik energiýasynyň geçirilýän derejesini görkezýär. Ýokary naprýaženiýeli liniýalarda şol bir kuwwaty geçirmek üçin tok peselýär, bu bolsa aktiw ýitgileri azaltmaga mümkinçilik berýär. Şonuň üçin naprýaženiýe derejesi energiýa geçirişiniň netijeliligini kesgitleýän möhüm görkezijileriň biridir.
+
+Kuwwat koeffisiýenti cos φ elektrik ulgamynda aktiw we doly kuwwatyň gatnaşygyny häsiýetlendirýär. Cos φ pes bolanda reaktiw kuwwatyň paýy artýar, liniýadan geçýän umumy tok köpelýär we netijede ýitgiler ýokarlanýar. Şol sebäpli hasaplama meselesinde cos φ parametrini aýratyn üns bilen seljermek zerurdyr.
+
+1.3. Tok güýjüniň we kuwwat koeffisiýentiniň ýitgilere täsiri
+
+Surat 1.2. Tok güýji we cos φ bahasynyň energiýa ýitgilerine täsiri.
+
+Elektrik geçiriji liniýalarda aktiw ýitgiler tok güýjüniň kwadratyna baglylykda artýar. Bu baglylyk ýitgileriň tokdan örän duýgurdygyny görkezýär. Tok iki esse artsa, diňe beýleki şertler üýtgemeýär diýip kabul edilende, geçirijidäki aktiw ýitgiler takmynan dört esse artýar. Şu aýratynlyk hasaplama algoritminiň esasy nazary binýadynyň biridir.
+
+Kuwwat koeffisiýenti hem elektrik ulgamynyň iş düzgünini häsiýetlendirýän möhüm görkezijidir. Nazary taýdan cos φ peselende şol bir aktiw kuwwaty geçirmek üçin ulgamdan has köp tok geçmeli bolýar, tok artansoň liniýanyň aktiw garşylygynda döreýän ýylylyk ýitgileri hem artýar. Bu programmanyň häzirki modelinde bolsa aktiw ýitgiler I²R baglylygy boýunça tokdan hasaplanylýar, cos φ bahasy bolsa aktiw we reaktiw kuwwatyň, şeýle hem naprýaženiýe görkezijisiniň seljermesinde ulanylýar.
+
+Hasaplama meselesinde tok we cos φ parametrlerini bir wagtda üýtgetmek ulgam ýagdaýyny giňişleýin görmek üçin amatlydyr. Döredilen programma modelinde aktiw ýitgi göni tok güýji we liniýanyň aktiw garşylygy boýunça hasaplanylýar, cos φ bolsa naprýaženiýe, aktiw kuwwat we reaktiw kuwwat görkezijilerini seljermek üçin ulanylýar. Programma arkaly bu parametrleriň dürli kombinasiýalary boýunça netijeleri almak mümkin bolýar.
+
+Tok we cos φ boýunça köp nokatly hasaplama geçirmek grafiki seljerme üçin amatly şert döredýär. Netijeler grafik görnüşinde görkezilende, ulanyjy ýitgileriň haýsy aralykda has çalt artýandygyny, haýsy cos φ bahasynda ulgam has netijeli işleýändigini we reaktiw kuwwat kompensasiýasynyň nähili peýda berýändigini anyk görüp bilýär.
+
+1.4. Reaktiw kuwwat we kompensasiýanyň orny
+
+Elektrik ulgamlarynda reaktiw kuwwat magnit we elektrik meýdanlaryny döretmek üçin zerur bolan kuwwat görnüşidir. Ol peýdaly işiň ýerine ýetirilmegine gönüden-göni gatnaşmasa-da, hereketlendirijiler, transformatorlar we beýleki induktiw enjamlaryň işlemegi üçin gerek bolýar. Şeýle-de bolsa, reaktiw kuwwatyň aşa köp bolmagy liniýalarda goşmaça tok akymyny döredýär.
+
+Reaktiw kuwwat köp bolanda kuwwat koeffisiýenti peselýär. Bu ýagdaýda elektrik geçiriji liniýadan geçýän umumy tok artýar we energiýa ýitgileri ýokarlanýar. Şonuň üçin elektrik ulgamlarynda reaktiw kuwwaty sazlamak we gerek ýerinde kompensasiýa enjamlaryny ulanmak möhüm tehniki meseleleriň biridir.
+
+Kompensasiýa reaktiw kuwwatyň belli bir bölegini ýerinde ödemäge gönükdirilen usuldyr. Bu usul cos φ bahasyny ýokarlandyrmaga, liniýadan geçýän artykmaç toguň azalmagyna we aktiw ýitgileriň peselmegine ýardam berýär. Şeýlelikde, kompensasiýa diňe elektrik hilini gowulandyrman, eýsem ykdysady netijelilige hem täsir edýär.
+
+Diplom işindäki programma reaktoryň kuwwaty ýaly parametrleri hasaba alyp, onuň reaktiw kuwwat görkezijisine edýän täsirini görkezmäge mümkinçilik berýär. Aktiw ýitgiler bolsa kabul edilen modelde tok güýji we liniýanyň garşylygy boýunça hasaplanylýar. Bu bolsa ulanyja tok, cos φ we kompensasiýa bilen bagly netijeleri tejribe görnüşinde seljermäge şert döredýär.
+
+1.5. Hasaplama meselesiniň algoritmik goýluşy
+
+Energiýa ýitgilerini hasaplamak meselesi kompýuter programmasynda algoritm görnüşinde beýan edilmelidir. Algoritmik goýluş meseläniň giriş maglumatlaryny, ýerine ýetirilýän hasaplama ädimlerini we çykýan netijeleri anyk kesgitlemegi talap edýär. Bu bolsa programma üpjünçiliginiň soňky taslanylyşy üçin esasy esas bolup hyzmat edýär.
+
+Giriş maglumatlaryna tok aralygy, cos φ aralygy, reaktoryň kuwwaty we ädim bahalary girýär. Nominal naprýaženiýe, liniýanyň uzynlygy we geçirijiniň garşylygy programma modelinde hemişelik bahalar hökmünde kabul edilýär. Bu maglumatlaryň dogry kesgitlenmegi netijeleriň takyklygyna göni täsir edýär.
+
+Hasaplama prosesi birnäçe tapgyrdan durýar. Ilki bilen tok we cos φ boýunça sanlar toplumlary döredilýär. Soňra her bir kombinasiýa üçin aktiw kuwwat, reaktiw kuwwat, naprýaženiýe bilen baglanyşykly görkeziji we aktiw ýitgiler hasaplanýar. Ahyrynda netijeler umumy sanaw görnüşinde jemlenýär.
+
+Döredilen programma modelinde liniýanyň uzynlygy LINE_LENGTH = 300 km, geçirijiniň garşylygy R_PER_KM = 0,02 Om/km, nominal naprýaženiýe bolsa U_NOMINAL = 500 kV diýip kabul edilýär. Liniýanyň umumy aktiw garşylygy R = R_PER_KM · LINE_LENGTH görnüşinde kesgitlenýär. Aktiw ýitgi şu formula boýunça hasaplanylýar: P_loss = 3 · I² · R / 10^6 MW. Şonuň üçin häzirki realizasiýada active_losses_mw meýdany göni tok güýjüne baglydyr, cos φ we reaktor bolsa naprýaženiýe, aktiw kuwwat, reaktiw kuwwat we AI düşündirişi üçin ulanylýar.
+
+Çykýan netijelere ortaça ýitgi, minimal ýitgi, maksimal ýitgi, hasaplama nokatlarynyň sany we her bir nokat boýunça jikme-jik maglumatlar degişlidir. Şeýle netijeler programma interfeýsinde kartlar, grafikler we tablisa arkaly görkezilip bilner. Bu ýerde algoritm bilen ulanyjy interfeýsiniň arasynda göni baglanyşyk emele gelýär.
+
+1.6. El bilen hasaplamanyň çäklendirmeleri we awtomatlaşdyrmagyň zerurlygy
+
+Elektrik energiýasynyň ýitgilerini el bilen hasaplamak kiçi sanly mysallar üçin mümkin bolsa-da, köp parametrli seljerme üçin amatsyzdyr. Tok we cos φ aralyklary boýunça onlarça ýa-da ýüzlerçe kombinasiýa seredilende hasaplamalary elde geçirmek köp wagt alýar. Şeýle ýagdaýda ýalňyşlyk goýbermek ähtimallygy hem ýokarlanýar.
+
+Awtomatlaşdyrylan hasaplama ulgamy bu kynçylyklary azaltmaga mümkinçilik berýär. Ulanyjy diňe başlangyç parametrleri girizýär, programma bolsa ähli kombinasiýalary yzygiderli hasaplaýar. Bu çemeleşme hasaplamanyň tizligini ýokarlandyrýar, netijeleriň gurluşyny birmeňzeş saklaýar we soňky seljermäni ýeňilleşdirýär.
+
+Awtomatlaşdyrmagyň ýene bir artykmaçlygy netijeleri wizual görkezmek mümkinçiligidir. Grafikler arkaly ulanyjy diňe sanlary däl, eýsem parametrleriň arasyndaky tendensiýalary hem görýär. Bu aýratynlyk okuw prosesinde, laboratoriýa işlerinde we inženerçilik seljermelerinde uly ähmiýete eýedir.
+
+Şeýlelikde, diplom işinde web-programma döretmek zerurlygy diňe tehniki gyzyklanma bilen däl, predmet meselesiniň aýratynlyklary bilen hem esaslandyrylýar. Energiýa ýitgilerini köp parametr boýunça çalt, takyk we düşnükli hasaplamak üçin programma üpjünçiligi iň amatly çözgütleriň biri bolup durýar.
+
+1.7. Programma üpjünçiligine goýulýan predmet talaplary
+
+Predmet meselesiniň seljermesi programma üpjünçiligine birnäçe talaplary kesgitleýär. Ilki bilen programma tok, cos φ, naprýaženiýe, reaktiw kuwwat we hasaplama ädimi ýaly başlangyç parametrleri kabul edip bilmelidir. Bu parametrler ulanyjy üçin düşnükli meýdanlar görnüşinde berilmelidir.
+
+Ikinjiden, programma hasaplama netijelerini diňe bir umumy san hökmünde däl, birnäçe görnüşde görkezmelidir. Ortaça, minimal we maksimal ýitgiler umumy bahalandyrmak üçin, tablisa jikme-jik maglumat üçin, grafikler bolsa tendensiýalary görmek üçin zerurdyr. Şol sebäpli interfeýsde bu üç görnüşiň hemmesi göz öňünde tutulmalydyr.
+
+Üçünjiden, programma ulanyja netijeleri düşündirmäge kömek etmelidir. Energiýa ýitgileri bilen işleýän ulanyjy käwagt diňe san netijesini däl, şol netijäniň sebäbini hem bilmek isleýär. Şonuň üçin düşündiriş berýän kömekçi modulyň bolmagy programma ulgamynyň amaly ähmiýetini ýokarlandyrýar.
+
+Dördünjiden, programma ýerli ulanyjylar üçin amatly bolmalydyr. Türkmen we rus dilleriniň goldanylmagy okuw hem-de amaly ulanma şertlerinde programma bilen işlemegi ýeňilleşdirýär. Şeýle talaplar ikinji bölümde beýan ediljek programma arhitekturasynyň, interfeýsiň we maglumat alyş-çalşygynyň taslanylyşyna esas bolup hyzmat edýär.
+
+
+
+BÖLÜM 2. WEB-PROGRAMMANYŇ TASLANYLYŞY WE PROGRAMMA ARHITEKTURASY
+
+Birinji bölümde elektrik geçiriji liniýalarda energiýa ýitgilerini hasaplamak meselesiniň predmet esaslary we programma üpjünçiligine goýulýan talaplar kesgitlenildi. Şol talaplaryň esasynda ikinji bölümde web-programmanyň gurluşy, saýlanan tehnologiýalar, maglumat alyş-çalşygy, ulanyjy interfeýsi we emeli aň kömekçisi bilen integrasiýa beýan edilýär.
+
+Diplom işinde döredilen programma müşderi-serwer arhitekturasyna esaslanýar. Bu çemeleşmede frontend bölegi ulanyjy interfeýsini görkezýär, backend bölegi bolsa hasaplama logikasyny ýerine ýetirýär we netijeleri JSON görnüşinde yzyna berýär. Şeýle gurluş programma böleklerini tertipli bölmäge, koduň okalmagyny gowulandyrmaga we geljekde ulgamy giňeltmäge mümkinçilik berýär.
+
+Bu bölümde esasy üns elektrik ýitgileriniň nazary taraplaryny gaýtalamaga däl-de, şol meseläni çözýän programma ulgamynyň taslanylyşyna gönükdirilýär. Şonuň üçin React, TypeScript, Vite, Material UI, Recharts, Python, FastAPI, Pydantic, NumPy, REST API, JSON, lokalizasiýa we AI integrasiýasy ýaly programma serişdeleri aýratynlykda seljerilýär.
+
+2.1. Programma ulgamynyň umumy gurluşy we ulanyjy ssenarisi
+
+Web-programmanyň umumy gurluşy ulanyjynyň hasaplama bilen işleýän ssenarisine laýyklykda taslanyldy. Ulanyjy ilki bilen giriş parametrlerini girizýär, soňra hasaplama düwmesini basýar, programma backend böleginde algoritmi ýerine ýetirýär we netijeleri interfeýsde görkezýär. Netijeler kartlar, grafikler, tablisa we AI düşündirişi görnüşinde berilýär.
+
+Ulanyjy ssenarisiniň esasy maksady hasaplama prosesini mümkin boldugyça düşnükli etmekdir. Parametrler paneli başlangyç maglumatlary girizmek üçin niýetlenýär. Netijeler kartlary umumy bahalary görkezýär. Grafik paneli parametrleriň arasyndaky baglylygy görkezýär. Tablisa bolsa her bir hasaplama nokadynyň san maglumatlaryny berýär.
+
+Programmada AI kömekçi aýratyn interaktiw gatlak hökmünde göz öňünde tutuldy. Ulanyjy hasaplamadan soň ýüze çykan soraglaryny ýazyp bilýär. Mysal üçin, maksimal ýitginiň näme üçin ýokarlanandygyny ýa-da cos φ bahasynyň netijä nähili täsir edýändigini sorap bolýar. Şeýlelikde, programma diňe hasaplaýjy däl, düşündiriji ulgam hökmünde hem işleýär.
+
+Umumy gurluş şeýle böleklere bölünýär: frontend interfeýsi, backend API hyzmatlary, hasaplama algoritmi, maglumatlary wizualizasiýa edýän komponentler, dil saýlaýjy modul we AI chat moduly. Bu bölünişik her bölegiň aýratyn wezipesini anyk kesgitleýär we programmany geljekde kämilleşdirmegi ýeňilleşdirýär.
+
+2.2. Müşderi-serwer arhitekturasy
+
+Surat 2.1. Web-programmanyň müşderi-serwer arhitekturasy.
+
+Müşderi-serwer arhitekturasy häzirki zaman web-programmalarynda giňden ulanylýan gurluşdyr. Bu arhitekturada müşderi bölegi brauzerde işleýär we ulanyjy bilen göni aragatnaşyk edýär. Serwer bölegi bolsa maglumatlary kabul edýär, hasaplama amallaryny ýerine ýetirýär we jogaby müşderä iberýär.
+
+Diplom işindäki frontend bölegi React esasynda döredildi we brauzerde işleýär. Frontend ulanyjydan parametrleri alýar, hasaplama soragyny backend bölegine iberýär, gelen netijeleri kabul edýär we olary ekranda görkezýär. Şeýlelikde, frontend programma ulgamynyň görünýän we interaktiw bölegi bolup durýar.
+
+Backend bölegi Python we FastAPI esasynda döredildi. Backend hasaplama algoritmini, maglumat modellerini, API endpointlerini we AI bilen aragatnaşygy öz içine alýar. Frontend bilen backend arasynda maglumat alyş-çalşygy HTTP soraglary arkaly amala aşyrylýar.
+
+Bu arhitektura programmanyň böleklerini biri-birinden belli derejede garaşsyz edýär. Interfeýsiň dizaýny üýtgedilende hasaplama algoritmini doly täzeden ýazmak zerur bolmaýar. Şeýle hem backend bölegine täze hasaplama formulalary goşulanda frontend diňe gelen maglumatlaryň görnüşine laýyklaşdyrylyp bilner.
+
+2.3. Backend böleginiň taslanylyşy
+
+Backend programma ulgamynyň hasaplaýjy we maglumatlary gaýtadan işleýän merkezi hökmünde çykyş edýär. Diplom işinde backend üçin Python programmirleme dili saýlandy. Python sanly hasaplamalar, maglumatlary işlemek we web API döretmek üçin amatly diliň biri hasaplanýar.
+
+FastAPI framework-i REST API hyzmatlaryny döretmek üçin ulanyldy. FastAPI soraglary kabul etmek, jogaplary JSON görnüşinde gaýtarmak, maglumat modelleri bilen işlemek we API dokumentasiýasyny awtomatik emele getirmek ýaly mümkinçilikleri berýär. Bu aýratynlyklar backend bölegini tertipli gurmaga kömek edýär.
+
+Pydantic modelleri giriş maglumatlarynyň gurluşyny kesgitlemek üçin ulanylýar. Mysal üçin, tok aralygy, cos φ bahalary, reaktoryň kuwwaty we ädimler aýratyn meýdanlar hökmünde berilýär. Model derejesinde tok bahalarynyň položitel bolmagy, cos φ aralygynyň 0 bilen 1 arasynda saklanmagy, ädimleriň noldan uly bolmagy we minimal bahanyň maksimal bahadan uly bolmazlygy barlanýar. Bu backend böleginiň ygtybarlylygyny ýokarlandyrýar.
+
+Sanly hasaplamalarda NumPy kitaphanasynyň mümkinçiliklerinden peýdalanylýar. NumPy sanlar toplumlaryny döretmegi, aralyklar boýunça bahalary emele getirmegi, ortaça, minimal we maksimal bahalary tapmagy ýeňilleşdirýär. Bu bolsa köp nokatly hasaplamalary çalt ýerine ýetirmäge şert döredýär.
+
+Backendde iki esasy API ugry göz öňünde tutuldy. Birinjisi /calculate endpointi bolup, hasaplama netijelerini almak üçin ulanylýar. Ikinjisi /chat endpointi bolup, AI kömekçi bilen sorag-jogap etmek üçin hyzmat edýär. Her endpointiň aýratyn wezipesiniň bolmagy programma logikasyny düşnükli edýär.
+
+2.4. REST API, JSON we maglumat modeli
+
+Surat 2.2. Hasaplama maglumatlarynyň frontend, backend we AI kömekçi boýunça hereketi.
+
+Frontend we backend bölekleriniň arasynda maglumat alyş-çalşygy REST API ýörelgesine esaslanýar. REST API web-programmalarda müşderi bilen serweriň HTTP protokoly arkaly standart görnüşde aragatnaşyk etmegine mümkinçilik berýär. Bu programma gurluşyny düşnükli we giňeldip bolýan görnüşde saklaýar.
+
+Ulanyjy hasaplama düwmesini basanda frontend /calculate endpointine POST soragyny iberýär. Soragyň içinde başlangyç parametrler JSON görnüşinde ýerleşýär. JSON ýeňil we strukturalaşdyrylan format bolany üçin, ol JavaScript we Python arasynda maglumat alyş-çalşygy üçin amatlydyr.
+
+Backend gelen JSON maglumatlaryny Pydantic modeli arkaly barlaýar we hasaplama algoritmine geçirýär. Hasaplama tamamlanandan soň jogapda umumy görkeziji bahalar we nokatlar sanawy gaýtarylýar. Her nokatda tok, kuwwat koeffisiýenti, naprýaženiýe, aktiw kuwwat, reaktiw kuwwat we aktiw ýitgi ýaly meýdanlar saklanýar.
+
+Şeýle maglumat modeli frontend böleginde netijeleri dürli görnüşde görkezmäge mümkinçilik berýär. Kartlar umumy görkezijileri ulanýar, grafikler nokatlar sanawyndan degişli koordinatalary alýar, tablisa bolsa şol sanawdaky ähli maglumatlary setirler görnüşinde görkezýär.
+
+JSON modeliniň açyk gurluşy geljekki giňeltmeler üçin hem amatlydyr. Mysal üçin, soňra liniýanyň uzynlygy, geçirijiniň garşylygy, temperatura koeffisiýenti ýa-da dürli liniýa görnüşleri goşulsa, API jogabyna täze meýdanlar girizmek arkaly programma kämilleşdirilip bilner.
+
+2.5. Frontend böleginiň taslanylyşy we ulanylan tehnologiýalar
+
+Frontend bölegi ulanyjy bilen programma ulgamynyň arasynda esasy interaktiw gatlakdyr. Diplom işinde frontend React tehnologiýasy esasynda döredildi. React interfeýsi komponentler görnüşinde gurmaga mümkinçilik berýär. Bu çemeleşme parametrler panelini, netijeler kartlaryny, grafik panelini, tablisa bölegini we AI chat panelini aýratyn bölekler hökmünde gurmaga şert döredýär.
+
+TypeScript ulanylmagy frontend kodunyň ygtybarlylygyny ýokarlandyrýar. Hasaplama netijeleriniň görnüşleri öňünden kesgitlenende, programma ýazylýan wagtynda käbir ýalňyşlyklary öňünden ýüze çykarmak mümkin bolýar. Bu aýratynlyk sanly maglumatlar bilen işleýän hasaplama programmasy üçin örän peýdalydyr.
+
+Vite gurşawy frontend taslamasyny işläp düzmek we ýygnamak üçin ulanyldy. Vite lokal serweri çalt işe goýberýär, kod üýtgän wagty interfeýsi tiz täzeläp görkezýär we taslamany önümçilik görnüşinde ýygnamaga mümkinçilik berýär. Bu dörediş prosesini ýeňilleşdirýär.
+
+Interfeýs elementleri üçin Material UI komponentleri ulanyldy. Tekst meýdanlary, düwmeler, kartlar, segmentlenen dolandyryjylar we ikonlar tertipli görnüşde berilýär. Şeýle taýýar komponentleriň ulanylmagy interfeýsiň birmeňzeş stilini saklamaga we ulanyja düşnükli iş tertibini döretmäge kömek edýär.
+
+Grafikler üçin Recharts kitaphanasy saýlandy. Recharts React bilen amatly işleýär we çyzykly grafikler, oklar, düşündiriş bellikleri we interaktiw maglumat görkezmeleri ýaly mümkinçilikleri berýär. Programmadaky tok, naprýaženiýe, aktiw kuwwat, reaktiw kuwwat we ýitgi baglylyklary şu kitaphana arkaly görkezilýär.
+
+2.6. Wizualizasiýa, lokalizasiýa we ulanyjy interfeýsi
+
+Ulanyjy interfeýsiniň esasy wezipesi hasaplama prosesini düşnükli we çalt ýerine ýetirmäge kömek etmekdir. Şonuň üçin sahypada giriş maglumatlary, esasy netijeler, grafikler, AI kömekçi we tablisa logiki tertipde ýerleşdirildi. Artykmaç uzyn skroll meselesini azaltmak üçin grafikler bir panelde režim boýunça çalşylýar.
+
+Netijeler kartlar görnüşinde görkezilýär. Ortaça ýitgi, minimal ýitgi, maksimal ýitgi we hasaplama nokatlarynyň sany ulanyja umumy ýagdaýy çalt bahalandyrmaga mümkinçilik berýär. Bu kartlar hasaplama tamamlanan badyna täzelenýär.
+
+Grafikler tehniki netijeleriň iň möhüm wizual bölegidir. Ulanyjy ýitgileriň tokdan baglylygyny, naprýaženiýäniň üýtgemegini, aktiw we reaktiw kuwwatyň ýagdaýyny hem-de cos φ boýunça deňeşdirmäni görüp bilýär. Grafikleriň bir panelde berilmegi interfeýsi has ykjam edýär.
+
+Tablisa jikme-jik san maglumatlaryny görkezmek üçin ulanylýar. Grafik umumy tendensiýany görkezýän bolsa, tablisa her bir hasaplama nokadynyň anyk bahalaryny görkezýär. Şeýlelikde, ulanyjy hem umumy seljermäni, hem-de anyk san maglumatlaryny bir programmada alyp bilýär.
+
+Programmada türkmen we rus dilleri goldanylýar. Dil saýlanylanda interfeýsdäki ýazgylar, düwmeler, grafik atlary, tablisa sütünleri we AI kömekçiniň başlangyç habarlary degişli dile geçirilýär. Lokalizasiýa programma bilen ýerli ulanyjylaryň has amatly işlemegine mümkinçilik berýär.
+
+2.7. AI kömekçi, konfigurasiýa we ulgamyň giňeldilmegi
+
+AI kömekçi programma ulgamyna düşündiriş beriji modul hökmünde goşuldy. Ulanyjy hasaplama netijelerini alandan soň, şol netijeler boýunça goşmaça düşündiriş sorap bilýär. Bu aýratynlyk programma üpjünçiligini diňe sanlary görkezýän gural däl-de, interaktiw okuw we maslahat beriji ulgam derejesine çykarýar.
+
+AI kömekçiniň işleýşi frontend we backend arasynda aýratyn /chat endpointi arkaly amala aşyrylýar. Frontend ulanyjynyň soragyny, saýlanan dili we hasaplama netijeleriniň gysga mazmunyny backend bölegine iberýär. Backend bu maglumatlar esasynda AI modeline niýetlenen prompt taýýarlaýar we jogaby frontend bölegine gaýtaryp berýär.
+
+AI integrasiýasynda konfigurasiýa meselesi aýratyn ähmiýete eýedir. API açary programma kodunyň içinde açyk saklanmaly däldir. Taslamada bu maksat üçin açar serwer gurşawynyň GOOGLE_API_KEY üýtgeýjisinden okalýar. Bu çemeleşme howpsuzlygy ýokarlandyrýar we programma ýerleşdirilende gizlin maglumatlaryň goralmagyna kömek edýär.
+
+Programma ulgamynyň giňeldilmegi üçin birnäçe ugur göz öňünde tutulyp bilner. Geljekde PDF ýa-da Excel hasabat eksporty, hasaplamalaryň taryhy, maglumat bazasy, ulanyjy hasaplary, dürli liniýa görnüşleri, geçirijiniň materialyna bagly hasaplama we has çuň AI seljerme mümkinçilikleri goşulyp bilner.
+
+Şeýlelikde, ikinji bölümde web-programmanyň taslanylyşy kompýuter ylymlary nukdaýnazaryndan beýan edildi. Bu bölüm birinji bölümde kesgitlenen predmet meselesini gaýtalaman, ony çözmek üçin döredilen programma arhitekturasyny, tehnologiýalary, API gurluşyny, interfeýsi, lokalizasiýany we AI integrasiýasyny açyp görkezýär.
+
+BÖLÜM 3. WEB-PROGRAMMANYŇ IŞINI SYNAGDAN GEÇIRMEK WE NETIJELERI SELJERMEK
+
+Üçünji bölümde döredilen web-programmanyň işiniň synagdan geçirilişi we alnan netijeleriň seljermesi beýan edilýär. Synaglaryň esasy maksady frontend we backend bölekleriniň dogry aragatnaşyk edýändigini, hasaplama algoritminiň garaşylýan netijeleri berýändigini, giriş maglumatlarynyň barlagynyň işleýändigini we ulanyjy interfeýsiniň hasaplama netijelerini düşnükli görkezýändigini anyklamakdan ybaratdyr.
+
+Programma synagy lokal kompýuter gurşawynda geçirildi. Backend bölegi FastAPI serweri görnüşinde http://127.0.0.1:8000 salgysynda işledildi. Frontend bölegi Vite lokal serweri arkaly http://127.0.0.1:5173 salgysynda açyldy. Şeýlelikde, ulanyjy brauzer arkaly frontend sahypasyna girýär, frontend bolsa HTTP POST soraglary arkaly backend API hyzmatlaryna ýüzlenýär.
+
+3.1. Synagyň maksady we başlangyç şertleri
+
+Programma synagynyň maksady diňe interfeýsiň açylýandygyny barlamak bilen çäklenmeýär. Esasy üns hasaplama prosesiniň doly zynjyryna gönükdirilýär: ulanyjynyň parametrleri girizmegi, frontend tarapyndan JSON soragynyň taýýarlanmagy, backendde Pydantic modeli arkaly maglumatlaryň barlanmagy, NumPy kömegi bilen hasaplama nokatlarynyň döredilmegi we netijeleriň frontend interfeýsinde görkezilmegi.
+
+Synag üçin başlangyç parametrler hökmünde tok güýjüniň minimal bahasy 1 A, maksimal bahasy 200 A, tok ädimi 10 A, kuwwat koeffisiýentiniň minimal bahasy 0,8, maksimal bahasy 1,0, cos φ ädimi 0,05 we reaktoryň kuwwaty 155 MVAR kabul edildi. Bu parametrler dürli tok we cos φ kombinasiýalary boýunça hasaplama geçirmäge mümkinçilik berýär.
+
+Hasaplama modelinde liniýanyň uzynlygy 300 km, geçirijiniň garşylygy 0,02 Om/km we nominal naprýaženiýe 500 kV hökmünde kabul edilýär. Aktiw ýitgiler P_loss = 3 · I² · R / 10^6 formula boýunça hasaplanylýar. Şonuň üçin synagda tok güýjüniň artmagy bilen aktiw ýitgileriň kwadrat kanun boýunça ýokarlanýandygy esasy barlanýan ýagdaýlaryň biri boldy.
+
+3.2. Backend API hyzmatlarynyň synagy
+
+Backend böleginiň synagy ilki bilen esasy endpointleriň elýeterliligini barlamakdan başlandy. Serweriň baş sahypasy işledilende backend online ýagdaýynda jogap berýär. Bu serweriň dogry başlandygyny we FastAPI programmasynyň iş ýagdaýynda durandygyny görkezýär.
+
+Hasaplama üçin esasy endpoint /calculate bolup durýar. Frontend bu endpoint-e POST soragyny iberýär. Soragyň içinde current_min, current_max, pf_min, pf_max, reactor_mvar, step_current we step_pf meýdanlary JSON görnüşinde ýerleşýär. Backend bu maglumatlary kabul edýär, Pydantic modeli arkaly barlaýar we soňra hasaplama algoritmine geçirýär.
+
+Synag wagtynda dogry parametrler bilen iberilen soraga backend success statusy bilen jogap berdi. Jogapda mean_loss, min_loss, max_loss we results meýdanlary gaýtaryldy. Results sanawynda her bir hasaplama nokady boýunça tok, cos φ, naprýaženiýe, aktiw kuwwat, reaktiw kuwwat we aktiw ýitgi görkezilýär. Bu JSON gurluşy frontend böleginde kartlary, grafik panelini we tablisany doldurmak üçin ulanylýar.
+
+Backendde giriş maglumatlarynyň barlagy hem synagdan geçirildi. Tok güýjüniň otrisatel bahasy, ädimiň nola deň bolmagy, cos φ bahasynyň 1-den uly bolmagy ýa-da minimal toguň maksimal tokdan uly bolmagy ýaly nädogry ýagdaýlarda ulgam hasaplamany ýerine ýetirmeýär we ulanyja parametrleri barlamak zerurdygyny görkezýär. Bu aýratynlyk programma ygtybarlylygyny ýokarlandyrýar.
+
+3.3. Hasaplama netijeleriniň barlanylyşy
+
+Synag parametrleri boýunça hasaplama geçirilende 105 sany hasaplama nokady alyndy. Bu tok aralygyndaky bahalaryň we cos φ aralygyndaky bahalaryň kombinasiýalaryndan emele gelýär. Her bir nokat üçin aýratyn hasaplama geçirilip, netijeler umumy sanaw görnüşinde jemlenýär.
+
+Alnan netijelerde maksimal aktiw ýitgi 200 A tokda ýüze çykýar we 0,72 MW baha deň bolýar. Bu netije P_loss = 3 · I² · R / 10^6 formula bilen laýyk gelýär. Liniýanyň umumy garşylygy R = 0,02 · 300 = 6 Om bolýar. Şonda 200 A tok üçin P_loss = 3 · 200² · 6 / 10^6 = 0,72 MW bolýar. Bu hasaplama backend algoritminiň aktiw ýitgiler boýunça dogry işleýändigini görkezýär.
+
+Minimal ýitgi iň pes tok bahasynda ýüze çykýar. Tok güýji 1 A bolan ýagdaýda aktiw ýitgi örän kiçi bolýar. Tok güýji artdygyça ýitgi göni çyzykly däl-de, kwadrat görnüşde ýokarlanýar. Bu aýratynlyk elektrik geçiriji liniýalarda tok güýjüni azaltmagyň we ýüklenmäni dogry paýlamagyň näderejede möhüm bolýandygyny görkezýär.
+
+Cos φ bahasy häzirki programma modelinde aktiw ýitginiň formulasyna göni girmeýär. Emma ol aktiw kuwwat, reaktiw kuwwat we naprýaženiýe görkezijileriniň hasaplanylmagynda ulanylýar. Şonuň üçin cos φ boýunça grafik we tablisa netijeleri ulanyja elektrik ulgamynyň iş düzgünini has giňişleýin seljermäge kömek edýär.
+
+3.4. Frontend interfeýsiniň synagy
+
+Frontend interfeýsiniň synagynda parametrler paneliniň, hasaplama düwmesiniň, netijeler kartlarynyň, grafikleriň, tablisa böleginiň we dil saýlaýjynyň işleýşi barlandy. Ulanyjy başlangyç parametrleri girizenden soň Hasapla düwmesine basýar. Hasaplama üstünlikli tamamlananda sahypada ortaça, minimal we maksimal ýitgiler, şeýle hem hasaplama nokatlarynyň sany görkezilýär.
+
+Grafik panelinde birnäçe görkeziji boýunça geçiş etmek mümkinçiligi bar. Ulanyjy ýitgileriň tokdan baglylygyny, naprýaženiýäniň üýtgemegini, aktiw kuwwaty, reaktiw kuwwaty we cos φ boýunça deňeşdirmäni bir panelde görüp bilýär. Bu çözgüt interfeýsi artykmaç uzaltmazdan birnäçe seljerme görnüşini bir ýerde jemleýär.
+
+Tablisa bölegi hasaplama netijeleriniň jikme-jik görnüşini berýär. Her setirde tok, cos φ, naprýaženiýe, aktiw kuwwat, reaktiw kuwwat we aktiw ýitgi görkezilýär. Tablisanyň ähli hasaplama nokatlaryny görkezmegi ulanyja grafikde görülen umumy tendensiýalary anyk sanlar bilen deňeşdirmäge mümkinçilik berýär.
+
+Programma rus we türkmen dillerinde işleýär. Dil çalşylanda interfeýsdäki ýazgylar, düwmeler, grafik atlary, tablisa sütünleri we AI kömekçiniň başlangyç habarlary degişli dile geçirilýär. Bu aýratynlyk programma ýerli okuw we tejribe şertlerinde ulanmak üçin has amatly edýär.
+
+3.5. AI kömekçiniň synagy
+
+AI kömekçi hasaplama netijelerini düşündirmek we ulanyjynyň soraglaryna jogap bermek üçin niýetlenendir. Ulanyjy hasaplama tamamlanandan soň AI kömekçiden maksimal ýitginiň näme üçin ýokarydygyny, tok güýjüniň täsirini ýa-da cos φ bahasynyň ulgam ýagdaýyna nähili täsir edýändigini sorap bilýär.
+
+AI kömekçiniň işlemegi üçin backend gurşawynda GOOGLE_API_KEY üýtgeýjisi sazlanmalydyr. API açary berilmedik ýagdaýynda hasaplama bölegi işlemegini dowam etdirýär, emma AI endpointleri ulanyja AI kömekçiniň sazlanmandygyny düşündirýän habar gaýtaryp berýär. Bu çözgüt hasaplama ulgamynyň AI hyzmatyndan garaşsyz işlemegini üpjün edýär.
+
+AI kömekçiniň jogaplary frontend tarapyndan aýratyn chat panelinde görkezilýär. Jogaplar hasaplama netijeleriniň gysga mazmunyna we ulanyjynyň soragyna esaslanýar. Şeýlelikde, programma diňe sanly netijeleri görkezýän kalkulýator däl-de, eýsem okuw maksatly düşündiriş berýän interaktiw ulgam hökmünde hem çykyş edýär.
+
+3.6. Synag netijeleriniň umumy seljermesi
+
+Geçirilen synaglar web-programmanyň esasy funksional talaplara laýyk işleýändigini görkezdi. Backend bölegi giriş maglumatlaryny kabul edýär, nädogry bahalary barlaýar, hasaplama algoritmini ýerine ýetirýär we netijeleri JSON görnüşinde yzyna berýär. Frontend bölegi bu maglumatlary kabul edip, ulanyja kartlar, grafikler we tablisa görnüşinde görkezýär.
+
+Hasaplama netijeleri aktiw ýitgileriň tok güýjüne güýçli baglydygyny görkezýär. Tok güýjüniň artmagy bilen P_loss bahasy I²R baglylygy boýunça ýokarlanýar. Bu netije elektrik geçiriji liniýalarda tok ýüklenmesini dogry seljermegiň we energiýa ýitgilerini azaltmak boýunça çäreleri meýilleşdirmegiň möhümdigini tassyklaýar.
+
+Programmada cos φ, reaktor, aktiw kuwwat we reaktiw kuwwat ýaly görkezijileriň görkezilmegi hasaplama netijelerine inženerçilik nukdaýnazaryndan seretmäge mümkinçilik berýär. Grafikler umumy tendensiýany görkezýän bolsa, tablisa her bir nokadyň anyk bahasyny berýär. AI kömekçi bolsa bu netijeleriň mazmunyny ulanyja has düşnükli düşündirmäge ýardam berýär.
+
+3.7. Üçünji bölüm boýunça netije
+
+Şeýlelikde, üçünji bölümde web-programmanyň işiniň synagdan geçirilişi we alnan netijeleriň seljermesi beýan edildi. Synaglar programmanyň frontend we backend bölekleriniň dogry aragatnaşyk edýändigini, /calculate endpointiniň hasaplama netijelerini üstünlikli gaýtarýandygyny, giriş maglumatlarynyň barlagynyň işleýändigini we interfeýsiň netijeleri düşnükli görnüşde görkezýändigini görkezdi.
+
+Alnan netijeler diplom işiniň maksadyna laýyklykda energiýa ýitgilerini hasaplamak, netijeleri wizual görkezmek we ulanyja düşündiriş bermek meseleleriniň ýerine ýetirilendigini görkezýär. Programma okuw prosesinde, laboratoriýa işlerinde we başlangyç inženerçilik seljermelerinde ulanmak üçin amatly gural bolup biler.
+
+
+
+ZÄHMETI GORAMAK
+
+
+
+Taslanýan obýektiň zähmeti goramak boýunça häsiýetnamasy
+
+Taslanýan obýekt ýokary naprýaženiýeli elektrik geçiriji liniýalarda energiýa ýitgilerini hasaplamak üçin döredilýän web-programmadyr. Programma bilen işlemek esasan kompýuter, monitor, klawiatura, syçanjyk, lokal serwer we internet ulgamy arkaly amala aşyrylýar. Şonuň üçin bu bölümde esasy üns elektrik howpsuzlygyna, kompýuter bilen işlemekde ergonomika talaplaryna, iş otagynyň mikroklimatyna, ýagtylandyrylyşyna, ýangyn howpsuzlygyna we maglumat howpsuzlygyna gönükdirilýär.
+
+Web-programma gönüden-göni ýokary naprýaženiýeli elektrik enjamlaryny dolandyrmaýar. Emma programma elektrik energetikasy bilen baglanyşykly hasaplamalary ýerine ýetirýär we kompýuter tehnikasynyň kömegi bilen ulanylýar. Şol sebäpli zähmeti goramak çäreleri hem iki ugur boýunça seredilýär: kompýuter bilen işleýän ulanyjynyň saglygyny goramak we elektrik enjamlary bilen işlenende umumy howpsuzlyk düzgünlerini berjaý etmek.
+
+Kompýuter bilen işlemekde zähmeti goramak
+
+Zähmeti goramak işgärleriň zähmet çekýän mahalynda saglygyny we ömrüni goramagy üpjün edýän guramaçylyk, tehniki, sanitar-gigiýeniki, hukuk we bejeriş-profilaktiki çäreleriň ulgamydyr. Kompýuter bilen uzak wagtlap işlenende gözüň ýadamagy, oňurganyň dartgynlygy, elleriň we boýnuň agyrmagy, psihologik ýadawlyk ýaly ýagdaýlar ýüze çykyp biler. Şonuň üçin iş ýeriniň dogry guralmagy möhüm ähmiýete eýedir.
+
+Monitor ulanyjynyň gözünden takmynan 50-70 sm aralykda ýerleşdirilmelidir. Monitoryň ýokarky bölegi gözüň derejesine golaý bolmaly, ekran bolsa aşa ýagty ýa-da aşa garaňky bolmaly däldir. Klawiatura we syçanjyk ulanyjynyň eli tebigy ýagdaýda ýerleşer ýaly goýulmalydyr. Oturgyç beýikligi sazlanylýan, arkasy goldaw berýän görnüşde bolmaly.
+
+Kompýuter bilen işlenende her 45-60 minutdan soň 5-10 minutlyk arakesme etmek maslahat berilýär. Arakesmede gözi dynç almak, ýeňil maşklar etmek we otagyň howasyny täzelemek peýdalydyr. Bu çäreler ulanyjynyň iş öndürijiligini saklamaga we saglyk bilen bagly töwekgelçilikleri azaltmaga ýardam berýär.
+
+Elektrik howpsuzlygy
+
+Elektrik togy adam üçin howply fiziki faktordyr. Kompýuter enjamlary adatça 220 V naprýaženiýeli elektrik setinden iýmitlenýär. Şonuň üçin kompýuter, monitor, marşrutizator, zarýad beriji enjamlar we beýleki elektrik serişdeleri diňe abat rozetkalar arkaly birikdirilmelidir. Zeper ýeten kabelleri, açyk simleri ýa-da nädogry işleýän uzaldyjylary ulanmak gadagan edilýär.
+
+Kompýuter enjamlaryny ulanýan iş ýerinde goragly ýere birikdirilen rozetkalaryň, naprýaženiýeden goraýan süzgüçleriň we zerur ýagdaýda üznüksiz iýmit çeşmesiniň ulanylmagy maksadalaýykdyr. Enjamlar tok astynda bolanda olaryň içki böleklerini açmak, çygly el bilen elektrik simlerine degmek ýa-da suwuklygyň elektrik enjamlaryna dökülmegine ýol bermek bolmaýar.
+
+Elektrik togyndan zeper ýeten adama ilkinji kömek berlende ilki bilen toguň täsirini togtatmaly. Munuň üçin elektrik iýmitini öçürmek, ejir çekeni tok geçiriji bölekden izolirleýji serişde bilen aýyrmak we tiz wagtda lukmançylyk kömegini çagyrmak zerurdyr. Ejir çekeniň dem alşy we ýürek urşy bolmasa, lukman gelýänçä emeli dem bermek we ýürek massažyny geçirmek dowam etdirilmelidir.
+
+Iş otagynyň mikroklimaty we howa çalşygy
+
+Kompýuter bilen işlenilýän otagda mikroklimatyň kadaly bolmagy ulanyjynyň iş ukybyna göni täsir edýär. Otagyň temperaturasy, howanyň çyglylygy we hereket tizligi sanitar-gigiýeniki talaplara laýyk saklanmalydyr. Ofis we kompýuter otaglarynda amatly temperatura 20-24 °C, otnositel çyglylyk 40-60 %, howa hereketiniň tizligi bolsa takmynan 0,1-0,2 m/sek aralygynda bolmalydyr.
+
+Taslanýan programma bilen işlenilýän kompýuter otagynyň ölçeglerini A·B·H = 6·5·3 m diýip kabul edýäris. Bu ýagdaýda otagyň göwrümi aşakdaky formula boýunça kesgitlenýär:
+
+V = A·B·H = 6·5·3 = 90 m³.
+
+Kompýuter otagy üçin howa çalyşygynyň kratnostyny K = 3 1/sag diýip kabul edýäris. Talap edilýän howa çalyşygynyň möçberi şu formula boýunça hasaplanylýar:
+
+L = K·V = 3·90 = 270 m³/sag.
+
+Eger otagda 4 adam işleýär diýip kabul edilse we bir adam üçin zerur arassa howanyň möçberi 60 m³/sag bolsa, sanitar talap boýunça zerur howa möçberi Ls = 4·60 = 240 m³/sag bolýar. Hasaplanan 270 m³/sag baha bu talapdan uly bolany üçin, otagyň howa çalşygy kompýuter bilen işlemek üçin ýeterlik hasaplanýar.
+
+Iş ýeriniň ýagtylandyrylyşy
+
+Ýagtylandyryşyň ýeterlik bolmazlygy gözüň ýadamagyna, ünsüň peselmegine we iş öndürijiliginiň azalmagyna getirip biler. Kompýuter bilen işlenilýän otagda ýagtylyk ekranda şöhlelenme döretmeli däldir. Tebigy we emeli ýagtylandyryş bilelikde ulanylanda iş ýeriniň ýagtylygy deň paýlanmalydyr.
+
+Kompýuter otagy üçin talap edilýän ýagtylandyryşy E = 300 lk diýip kabul edýäris. Otagyň meýdany S = A·B = 6·5 = 30 m². Ätiýaçlyk koeffisiýentini k = 1,5, ýagtylygyň birmeňzeş düşme koeffisiýentini z = 1,1, ýagtylyk akymynyň peýdalanyş koeffisiýentini η = 0,5 diýip kabul edýäris. Gerek bolan umumy ýagtylyk akymy şeýle hasaplanylýar:
+
+Ф = (E·S·k·z) / η = (300·30·1,5·1,1) / 0,5 = 29700 lm.
+
+Eger bir LED çyranyň ýagtylyk akymy 3600 lm bolsa, gerekli çyralaryň sany aşakdaky ýaly kesgitlenýär:
+
+N = Ф / Фl = 29700 / 3600 = 8,25.
+
+Hasaplama netijesinde çyralaryň sanyny ýokary tarapa tegelekläp, N = 9 sany LED çyra kabul edilýär. Şeýle ýerleşdiriş kompýuter otagynyň ýagtylandyrylyşynyň kadaly bolmagyny üpjün edýär.
+
+Ýangyn howpsuzlygy
+
+Kompýuter otaglarynda ýangyn howpy esasan elektrik simleriniň aşa gyzmagy, nädogry birikdirilen uzaldyjylar, tozanlanan elektrik enjamlary we naprýaženiýe üýtgemeleri bilen baglanyşykly bolup biler. Şonuň üçin ähli elektrik enjamlary abat ýagdaýda saklanmaly, rozetkalara rugsat edilenden artyk ýük salynmaly däldir.
+
+Naprýaženiýe astyndaky elektrik enjamlarynda ýüze çykýan ýangyny suw bilen söndürmek bolmaýar. Şeýle ýagdaýlarda kömürturşy gazly ýa-da poroşok görnüşli ýangyn söndürijiler ulanylmalydyr. Iş otagynda ýangyn söndüriji serişde, ýangyn barada habar beriş tertibi we ewakuasiýa ýoly görkezilen bolmalydyr.
+
+Programma bilen işlemekde maglumat howpsuzlygy
+
+Taslanýan web-programma hasaplama maglumatlary we AI kömekçi bilen aragatnaşyk etmek üçin API hyzmatlaryny ulanýar. Maglumat howpsuzlygyny üpjün etmek üçin API açarlary programma kodunyň içinde açyk görnüşde saklanmaly däldir. Olar serweriň gurşaw üýtgeýjilerinde ýa-da aýratyn goragly konfigurasiýa faýlynda ýerleşdirilmelidir.
+
+Programma bilen işlenende ulanyjynyň girizen parametrleri dogry barlanmalydyr. Nädogry san bahalary, boş meýdanlar ýa-da çäkden çykýan maglumatlar hasaplama netijelerine täsir edip biler. Şonuň üçin frontend we backend derejelerinde giriş maglumatlaryny barlamak zähmeti goramak we ygtybarly programma üpjünçiligi nukdaýnazaryndan hem möhüm hasaplanýar.
+
+Zähmeti goramak boýunça netije
+
+Şeýlelikde, taslanýan web-programmany işläp düzmek we ulanmak bilen bagly zähmeti goramak çäreleri kompýuter iş ýeriniň dogry guralyşyny, elektrik howpsuzlygyny, mikroklimatyň kadalaşdyrylmagyny, ýagtylandyryşyň hasaplanylmagyny, ýangyn howpsuzlygyny we maglumat howpsuzlygyny öz içine alýar. Bu çäreleriň ýerine ýetirilmegi ulanyjynyň saglygyny goramaga, işiň netijeliligini ýokarlandyrmaga we programma ulgamynyň ygtybarly işlemegine ýardam berýär.
+
+
+
+YKDYSADY BÖLÜM
+
+
+
+Programma üpjünçiligini işläp taýýarlamagyň ykdysady esaslandyrylyşy
+
+Diplom taslamasynyň ykdysady bölüminde ýokary naprýaženiýeli elektrik geçiriji liniýalarda energiýa ýitgilerini hasaplaýan web-programmany işläp taýýarlamak üçin sarp edilýän zähmet, çykdajylar we garaşylýan ykdysady netijelilik hasaplanylýar. Taslamanyň ykdysady ähmiýeti hasaplamalary el bilen ýerine ýetirmek üçin sarp edilýän wagty azaltmakdan, netijeleriň takyklygyny ýokarlandyrmakdan we inženerçilik seljermesini awtomatlaşdyrmakdan ybaratdyr.
+
+Programma üpjünçiligi açyk çeşmeli tehnologiýalaryň, ýagny React, TypeScript, Vite, Python, FastAPI, NumPy we Recharts ýaly serişdeleriň kömegi bilen döredilýär. Bu tehnologiýalaryň ulanylmagy lisenzion programma satyn almak çykdajylaryny azaltmaga mümkinçilik berýär. Esasy çykdajylar programma işläp düzmek üçin sarp edilýän zähmet hakyndan, kompýuter enjamlarynyň ulanylyşyndan, internet we serwer hyzmatlaryndan hem-de resminamalaşdyrma çykdajylaryndan ybaratdyr.
+
+Işleriň zähmet talap edişiniň hasaplanylyşy
+
+Programmany işläp taýýarlamak üçin ýerine ýetirilýän işler birnäçe tapgyra bölünýär: predmet meselesini seljermek, hasaplama algoritmini düzmek, backend API hyzmatlaryny döretmek, frontend interfeýsini taýýarlamak, grafik we tablisa böleklerini goşmak, AI kömekçi we iki dilli interfeýsi sazlamak, synag geçirmek we resminama taýýarlamak.
+
+Işleriň zähmet talap edişini aşakdaky ýaly kabul edýäris:
+
+Predmet meselesini seljermek - 24 sagat;
+
+Hasaplama algoritmini düzmek - 24 sagat;
+
+Backend bölegini işläp düzmek - 40 sagat;
+
+Frontend interfeýsini işläp düzmek - 56 sagat;
+
+Grafikleri, tablisany we netijeler kartlaryny goşmak - 24 sagat;
+
+AI kömekçi we iki dilli interfeýsi sazlamak - 24 sagat;
+
+Synag geçirmek we resminama taýýarlamak - 32 sagat.
+
+Şeýlelikde, taslamanyň umumy zähmet talap edişi şuňa deňdir:
+
+Tum = 24 + 24 + 40 + 56 + 24 + 24 + 32 = 224 sagat.
+
+Bir işgäriň bir aýlyk iş wagtyny Faý = 160 sagat diýip kabul edýäris. Programma işläp taýýarlamak üçin zerur işçi sany aşakdaky formula boýunça kesgitlenýär:
+
+N = Tum / Faý = 224 / 160 = 1,4.
+
+Hasaplama netijesine görä, taslamany bellenen wagtda ýerine ýetirmek üçin 2 işgär kabul edilýär: programma düzüji we synag-resminama işleri bilen meşgullanýan hünärmen. Kiçi taslama hökmünde bu işi bir programma düzüji hem 1,4 aýyň dowamynda ýerine ýetirip biler.
+
+Zähmet hakynyň hasaplanylyşy
+
+Programma üpjünçiligini işläp taýýarlamaga gatnaşýan hünärmeniň ortaça bir sagatlyk tölegini Csag = 20 manat diýip kabul edýäris. Tarif boýunça zähmet haky aşakdaky formula bilen hasaplanylýar:
+
+Ztar = Tum · Csag = 224 · 20 = 4480 manat.
+
+Baýrak tölegi tarif zähmet hakynyň 10 %-i möçberinde kabul edilýär:
+
+Zbaýr = Ztar · 10 % = 4480 · 0,10 = 448 manat.
+
+Esasy zähmet haky tarif töleginden we baýrakdan ybaratdyr:
+
+Zes = Ztar + Zbaýr = 4480 + 448 = 4928 manat.
+
+Goşmaça zähmet haky esasy zähmet hakynyň 10 %-i möçberinde kabul edilýär:
+
+Zgoş = Zes · 10 % = 4928 · 0,10 = 492,8 manat.
+
+Umumy zähmet haky aşakdaky ýaly kesgitlenýär:
+
+Zum = Zes + Zgoş = 4928 + 492,8 = 5420,8 manat.
+
+Sosial gorag üçin geçirimleri umumy zähmet hakynyň 20 %-i möçberinde kabul edýäris:
+
+Ssos = Zum · 20 % = 5420,8 · 0,20 = 1084,16 manat.
+
+Programma işläp düzmek üçin beýleki çykdajylar
+
+Programmany döretmekde ulanylýan esasy programma serişdeleri açyk çeşmeli bolany üçin lisenzion programma satyn almak üçin goşmaça çykdajy göz öňünde tutulmaýar. Emma kompýuter enjamlarynyň ulanylyşy, internet, serwer synagy, elektrik energiýasy we resminamalaşdyrma üçin harajatlar hasaba alynýar.
+
+Kompýuter enjamlarynyň amortizasiýasyny hasaplamak üçin kompýuteriň bahasyny 6000 manat, ulanylyş möhletini 3 ýyl, aýlyk iş wagtyny 160 sagat diýip kabul edýäris. Taslama üçin 224 sagat sarp edilende amortizasiýa çykdajysy şeýle bolýar:
+
+Akomp = 6000 / (3·12·160) · 224 = 233,33 manat.
+
+Internet we lokal serwer synagy üçin çykdajylary 150 manat, resminamalaşdyrma we çap işleri üçin 200 manat, elektrik energiýasy we ownuk harajatlar üçin 100 manat diýip kabul edýäris. Şonda beýleki çykdajylaryň jemi:
+
+Çbeý = 233,33 + 150 + 200 + 100 = 683,33 manat.
+
+Seh we dolandyryş harajatlaryny esasy zähmet hakynyň 15 %-i möçberinde kabul edýäris:
+
+Çdol = Zes · 15 % = 4928 · 0,15 = 739,2 manat.
+
+Taslamanyň umumy özüne düşýän gymmaty aşakdaky ýaly kesgitlenýär:
+
+K = Zum + Ssos + Çbeý + Çdol = 5420,8 + 1084,16 + 683,33 + 739,2 = 7927,49 manat.
+
+Programmany ulanmagyň ykdysady netijeliligi
+
+Web-programmany ulanmagyň ykdysady peýdasy hasaplamalara sarp edilýän wagty azaltmak bilen baglanyşyklydyr. El bilen ýa-da ýönekeý tablisa arkaly bir doly hasaplama seljermesini geçirmek üçin ortaça 3 sagat wagt sarp edilýär diýip kabul edýäris. Programma arkaly şol hasaplama 0,25 sagatda ýerine ýetirilýär.
+
+Ttyg = 3 - 0,25 = 2,75 sagat.
+
+Eger ýylyň dowamynda 150 sany hasaplama seljermesi geçirilse, onda tygşytlanýan umumy iş wagty aşakdaky ýaly bolýar:
+
+Týyl = 150 · 2,75 = 412,5 sagat.
+
+Bir sagatlyk iş wagtynyň bahasyny 20 manat diýip kabul etsek, ýyllyk zähmet tygşytlylygy şeýle kesgitlenýär:
+
+Eýyl = 412,5 · 20 = 8250 manat.
+
+Programma netijeleriň takyklygyny ýokarlandyrýar, gaýtalanýan hasaplamalarda ýalňyşlyklary azaltmaga we netijeleri grafik görnüşinde çalt seljermäge mümkinçilik berýär. Bu goşmaça peýdany ýyllyk tygşytlylygyň 10 %-i möçberinde kabul edýäris:
+
+Egoş = Eýyl · 10 % = 8250 · 0,10 = 825 manat.
+
+Umumy ýyllyk ykdysady netijelilik aşakdaky ýaly bolýar:
+
+Eum = Eýyl + Egoş = 8250 + 825 = 9075 manat.
+
+Taslamanyň özüni ödeýiş möhleti şu formula boýunça kesgitlenýär:
+
+Töz.öd. = K / Eum = 7927,49 / 9075 = 0,87 ýyl.
+
+Hasaplama netijesine görä, web-programmany işläp taýýarlamak üçin sarp edilen çykdajylar takmynan 0,87 ýylda özüni ödeýär. Bu bolsa taslamanyň ykdysady taýdan maksadalaýykdygyny görkezýär.
+
+Ykdysady bölüm boýunça netije
+
+Şeýlelikde, energiýa ýitgilerini hasaplaýan web-programmany işläp taýýarlamak üçin esasy çykdajylar zähmet haky, sosial geçirimler, kompýuter enjamlarynyň ulanylyşy we dolandyryş harajatlary bilen baglanyşyklydyr. Programma hasaplama wagtyny tygşytlaýar, netijeleriň takyklygyny ýokarlandyrýar we inženerçilik seljermesini awtomatlaşdyrýar. Alnan ykdysady görkezijiler taslamanyň amaly we ykdysady taýdan netijelidigini subut edýär.
+
+NETIJE
+
+Şu diplom işinde ýokary naprýaženiýeli elektrik geçiriji liniýalarda energiýa ýitgilerini hasaplamak we seljermek üçin web-programma taslanyldy hem-de işlenip taýýarlanyldy. Işiň esasy maksady tok güýji, kuwwat koeffisiýenti, naprýaženiýe we reaktiw kuwwat bilen bagly hasaplama netijelerini ulanyja düşnükli görnüşde görkezýän, türkmen we rus dillerini goldaýan, AI kömekçi arkaly düşündiriş berýän programma ulgamyny döretmekden ybarat boldy.
+
+Birinji bölümde elektrik geçiriji liniýalarda energiýa ýitgileriniň döreýiş sebäpleri, tok güýjüniň we geçirijiniň aktiw garşylygynyň ýitgilere edýän täsiri, cos φ görkezijisiniň ähmiýeti, reaktiw kuwwat we kompensasiýa düşünjeleri seljerildi. Şol bölümde hasaplama meselesiniň algoritmik goýluşy kesgitlenip, programma üpjünçiligine goýulýan predmet talaplary beýan edildi.
+
+Ikinji bölümde web-programmanyň programma arhitekturasy düşündirildi. Frontend bölegi React, TypeScript, Vite, Material UI we Recharts tehnologiýalary esasynda döredildi. Backend bölegi Python, FastAPI, Pydantic we NumPy serişdeleri arkaly guruldy. Frontend bilen backend arasynda maglumat alyş-çalşygy REST API we JSON formaty boýunça amala aşyrylýar. Bu gurluş hasaplama logikasyny interfeýsden aýyrmaga, programma böleklerini tertipli saklamaga we ulgamy geljekde giňeltmäge mümkinçilik berýär.
+
+Döredilen hasaplama modelinde liniýanyň uzynlygy, geçirijiniň garşylygy we nominal naprýaženiýe hemişelik parametrler hökmünde kabul edildi. Aktiw ýitgiler I²R baglylygy boýunça hasaplanylýar, cos φ we reaktor parametrleri bolsa naprýaženiýe, aktiw kuwwat, reaktiw kuwwat we netijeleriň düşündirilişi üçin ulanylýar. Programma ulanyjydan başlangyç parametrleri kabul edýär, ähli kombinasiýalar boýunça hasaplama geçirýär we ortaça, minimal hem-de maksimal ýitgileri görkezýär.
+
+Ulanyjy interfeýsinde netijeler kartlar, grafikler we tablisa görnüşinde görkezilýär. Grafikler ýitgileriň tokdan baglylygyny, naprýaženiýäniň üýtgemegini, aktiw we reaktiw kuwwatlaryň ýagdaýyny hem-de cos φ boýunça deňeşdirmäni görmäge mümkinçilik berýär. Tablisa bolsa her bir hasaplama nokadynyň anyk san maglumatlaryny görkezýär. AI kömekçi hasaplama netijelerini düşündirmek we ulanyjynyň soraglaryna jogap bermek üçin goşmaça interaktiw gatlak hökmünde ulanylýar.
+
+Zähmeti goramak bölüminde programma bilen işlemekde kompýuter iş ýeriniň ergonomikasy, elektrik howpsuzlygy, mikroklimat, ýagtylandyryş, ýangyn howpsuzlygy we maglumat howpsuzlygy meseleleri beýan edildi. Ykdysady bölümde bolsa programma üpjünçiligini işläp taýýarlamak üçin sarp edilýän zähmet we çykdajylar hasaplanyldy, taslamanyň özüni ödeýiş möhleti kesgitlenildi.
+
+Umuman alanyňda, diplom işiniň maksady ýerine ýetirildi. Netijede elektrik geçiriji liniýalarda energiýa ýitgilerini hasaplamagy awtomatlaşdyrýan, netijeleri wizual görnüşde görkezýän we ulanyja düşündiriş berýän web-programma döredildi. Geljekde programma PDF ýa-da Excel hasabat eksporty, hasaplamalaryň taryhy, maglumat bazasy, dürli liniýa görnüşleri we geçirijiniň materialyna bagly hasaplama ýaly mümkinçilikler bilen giňeldilip bilner.
+
+PEÝDALANYLAN EDEBIÝATLAR
+
+1. Python Software Foundation. Python Documentation. https://docs.python.org/
+
+2. FastAPI. FastAPI Documentation. https://fastapi.tiangolo.com/
+
+3. Pydantic. Pydantic Documentation. https://docs.pydantic.dev/
+
+4. NumPy Developers. NumPy Documentation. https://numpy.org/doc/
+
+5. React. React Documentation. https://react.dev/
+
+6. TypeScript. TypeScript Documentation. https://www.typescriptlang.org/docs/
+
+7. Vite. Vite Documentation. https://vite.dev/
+
+8. Material UI. MUI Documentation. https://mui.com/material-ui/
+
+9. Recharts. Recharts Documentation. https://recharts.org/
+
+10. MDN Web Docs. HTTP, JSON and Web API references. https://developer.mozilla.org/
+
+11. Google AI for Developers. Gemini API Documentation. https://ai.google.dev/
+
+12. OpenAPI Initiative. OpenAPI Specification. https://spec.openapis.org/oas/latest.html

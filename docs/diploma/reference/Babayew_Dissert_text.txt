@@ -1,0 +1,2564 @@
+TÜRKMEN DÖWLET BINAGÄRLIK-GURLUŞYK  INSTITUTY
+Golýazma hukugynda
+UOK: 621.3.027.3:681.584 (575.41)
+Babaýew Baýram Muhammetsahydowiç
+ÝOKARY NAPRÝAŽENIÝELI  ELEKTRIK LINIÝALARYNDA ENERGIÝA ÝITGILERINI AZALTMAGYŇ MÜMKINÇILIKLERI
+05.13.06 – Tehnologiýa proseslerini we önümçiligi
+awtomatlaşdyrmak we dolandyrmak
+(pudaklar boýunça)
+Tehniki ylymlaryň kandidaty
+alymlyk derejesini almak üçin
+DISSERTASIÝA
+Ylmy ýolbaşçy:
+fizika-matematika ylymlarynyň
+kandidaty Jumaýew A.Ý.
+Aşgabat ─ 2024
+MAZMUNY
+GIRIŞ ........................................................................................................
+5
+I  BAP. ELEKTRIK ENERGIÝASYNYŇ ÝITGILERINIŇ
+GÖRNÜŞLERI WE SELJERMESI .................................................
+13
+1.1. Esasy düşünjeler we düzgünler ..................................................................
+13
+1.2. Elektrik energiýanyň hil görkezijileri we olaryň  kadalaşdyrylyşy ...........
+15
+1.3. 500 kW naprýaženiýeli ulgamyň düzülişi we ýurduň
+ykdysadyýetindäki orny ..............................................................................
+21
+1.4. 500 kW liniýanyň we elektrik üpjünçiligi ulgamyň  ulanyş şertleri
+23
+I bap boýunça netije ……..................................................................................
+25
+II  BAP. LINIÝA BOÝUNÇA NAPRÝAŽENIÝE PESELMESINI
+HASAPLAMA USULY ...................................................................
+26
+2.1. Elektrik üpjünçiligi liniýanyň induktiw garşylygy ....................................
+26
+2.2. Elektrik üpjünçiligi liniýalaryň aktiw geçirijiligi ......................................
+27
+2.3. Elektrik üpjünçiligi liniýalaryň reaktiw geçirijiligi we
+zarýad kuwwaty .........................................................................................
+28
+2.4. Elektrik üpjünçiligi liniýasynyň wektor diagrammasy ..............................
+34
+II bap boýunça netije …....................................................................................
+38
+III  BAP. 500 kW NAPRÝAŽENIÝELI LINIÝALARDA
+REAKTIW KUWWATYŇ SAZLANYLYŞY .............................
+39
+3.1. Elektrik üpjünçiligi liniýasynyň shemasy we esasy ululyklary..................
+39
+3.2. Liniýanyň boş iş düzgüninde reaktiw energiýanyň
+sazlanylmadyk ýagdaýy...............................................................................
+41
+3.3. Boş iş düzgüninde liniýanyň başlanýan ýerinde induktiwligi
+sazlanylmaýan reaktor ýerleşdirilen ýagdaýy .............................................
+43
+3.4. Boş iş düzgüninde liniýanyň iki tarapynda hem induktiwligi
+sazlanylmaýan reaktor ýerleşdirilen ýagdaýy ............................................
+44
+3.5. L-511 liniýanyň ahyryndaky „Serdar“ podstansiýasyndan
+Pp aktiw kuwwaty kabul edýän, L-512 liniýa bolsa diňe
+naprýaženiýäni saklamak üçin ulanylýan, shemanyň iki
+tarapynda hem kompensirleýji reaktor bolan ýagdaýynda
+elektrik stansiýa düşýän ýüküň hasaplanylyşy .........................................
+45
+3.6. Liniýanyň boş iş düzgüninde reaktiw energiýanyň
+sazlanmadyk ýagdaýy .................................................................................
+54
+III bap boýunça netije …...................................................................................
+59
+IV BAP. REAKTIW KUWWATY SAZLAMA USULLARY
+WE OLARY TÜRKMENISTANYŇ ENERGETIKI
+ULGAMYNDA ULANMA MÜMKINÇILIGI .............................
+60
+4.1 Uzaboýuna kompensirleme .........................................................................
+60
+4.2 Sinhron generatorlary reaktiw kuwwaty sazlamakda
+ulanma mümkinçiligi .............................................................................
+62
+4.3. Dolandyrylýan şuntirleýji reaktor ..............................................................
+67
+4.4. Dolandyrylýan reaktor-awtotransformator ................................................
+71
+4.5. Tiristorlaryň kömegi bilen reaktiw kuwwaty sazlamak .............................
+72
+4.6. Reaktiw kuwwaty kompensirlemegiň innowasion gurluşlary ...................
+75
+4.7. Faza süýşüriji transformator ......................................................................
+77
+4.8. FACTS (Flexible AC Transmission System) – üýtgeýän
+togy geçirmekligiň çeýe ulgamy.................................................................
+78
+4.9. Keseleýin kompensirleme – STATCOM (STATic synchronous
+COMpensator-statiki sinhron kompensirleýji) ...........................................
+80
+4.10. Reaktiw kuwwatyň tiristorly statiki kompensatorlary (TSK) ..................
+81
+4.11. Uniwersal kompensirleýji UPFC (Unified Power Flow Controller –
+-energiýa akymlaryny dolandyrmagyň unifisirlenen ulgamy) ..................
+83
+IV bap boýunça netije …...................................................................................
+84
+V BAP. REAKTIW KUWWATY KOMPENSIRLEÝJI
+GURLUŞLY ELEKTRIK ÜPJÜNÇILIGI
+LINIÝALARYNY MODELLERDE DERŇEMEK ........................
+85
+5.1. Elektrik energetiki ulgamlary matematiki modelirlemäniň
+esasy usullary...............................................................................................
+85
+5.2. S. Fruze boýunça reaktiw kuwwat düşünjesi .............................................
+91
+5.3. MultiSim programmasynda liniýany modelirlemek ..................................
+92
+5.4. H. Akagi asyl we kämilleşdirilen nazaryýetleri .........................................
+94
+5.5. Asyl p-q nazaryýet .....................................................................................
+94
+5.6. Kämilleşdirilen p-q nazaryýet ....................................................................
+96
+5.7. Pursat kuwwatyň d-q nazaryýeti ................................................................
+99
+5.8. Sazlama häsiýetnamalary we awtomatiki sazlamagyň esaslary ................
+101
+5.9. Elektrik üpjünçiligi liniýasyny MATLAB/Simulink
+programmasynda modelirlemek ..................................................................
+105
+5.10. Reaktiw kuwwaty dolandyrmak üçin shema saýlamak ...........................
+112
+V bap boýunça netije …....................................................................................
+114
+JEMLEME.......................................................................................................
+115
+NETIJELER ....................................................................................................
+118
+TEKLIPLER ………………………………………………….……………..
+119
+PEÝDALANYLAN EDEBIÝATLARYŇ SANAWY...................................
+120
+DALAŞGÄRIŇ AWTORLYGYNDA WE AWTORDAŞLYGYNDA
+DISSERTASIÝA BOÝUNÇA ÇAP EDILEN YLMY IŞLERINIŇ
+SANAWY .........................................................................................................
+130
+GOŞUNDYLAR ..............................................................................................
+133
+GIRIŞ
+Ýurdumyzda   tebigy    gazyň  uly möçberiniň barlygy energetika pudagynyň ýokary depginde  ösmegine  we elektrik energiýasynyň öndürilişini 37.5 mlrd. kWt sagada çenli ýokarlandyrmaklyga itergi berýär [19]. Hormatly Prezidentimiziň ýolbaşçylygynda pudak pajarlap ösýär we häzirki wagtda dünýä tehnologiýasynyň iň oňat we ýokary öndürijilikli, ygtybarly elektrik stansiýalary, kuwwatly elektrik  geçiriji howa liniýalary we podstansiýalary işe girizilýär.
+Elektrik energetikasy – elektrik energiýasyny öndürmek we ibermek bilen meşgullanýan pudak bolup, milli ykdysadyýetimiziň möhüm ugurlarynyň biri hasaplanýar. Türkmenistanyň Prezidentiniň durmuşa geçirýän özgertmelerinde ýurdumyzyň ykdysadyýetini bazar gatnaşyklaryna tapgyrlaýyn esasda geçirmekde elektrik energetikasy pudagyna hem aýratyn üns berilýär. Elektrik energetikasy pudagy diňe bir önümçilik-ykdysady meseleleri çözmek bilen baglanyşykly däl-de, eýsem wajyp durmuş ähmiýetli wezipeleriň çözülmegine hem gönükdirilip ösdürilýär.
+Türkmenistanda elektrik energiýasyny öndürmek we uzak aralyklara geçirmek işleri 1910-njy ýyldan başlanýar. 1913-nji ýylda doly işe girizilen Hindiguş GES-niñ kuwwaty 1200 kWt bolup, 16,5 kW naprýaženiýeli elektrik geçiriji howa liniýasy boýunça Baýramaly şäherine elektroenergiýa iberilipdir [33]. Bu bolsa ýurdumyzda ilkinji elektrik ulgamy şol wagtdan başlangyjyny alýanlygyny görkezýär. Şu wajyp ykdysady pudagyň soňraky ösüşleri XX asyryň 70-nji ýyllaryna düşýär. Şol wagtlarda Mary DES, Türkmenbaşy ÝEM-niň 2-nji toplumy işe girizilýär. Türkmenistanda elektrik üpjünçiligi 1957-nji ýyla çenli ownuk, biri-birinden daşda ýerleşen dizel elektrik stansiýalarynyň we energootlularynyň üsti arkaly amala aşyryldy. 1957-nji ýylyň maý aýynda Türkmenistanda ýöriteleşdirilen energetika hojalygy müdirliginiň döredilmegi ýurdumyzyň energetika kuwwatlyklaryny bir ýere jemlemäge we Türkmenistanyň elektrik energetikasy pudagynyň ösmegine düýpli itergi berýär. 1966-njy ýylda Türkmenistanyň käbir etraplary Orta Aziýanyň Birleşdirilen energiýa ulgamlaryna birikdirilýär. 1969-njy ýylda Maryda ýylylyk elektrik stansiýasy gurlup başlanýar. 1970-nji ýylda Aşgabat, Mary we Türkmenabat ulgamlary birikdirilýär [33].
+Türkmenistanyň energoulgamyny Özbegistanyň energoulgamy bilen birikdirmek üçin 1985-nji ýylda Mary DES – Özbegistanyň “Garaköl” podstansiýasyny birikdirýän L-511 aşa ýokary naprýaženiýeli elektrik üpjünçiligi liniýasy işe girizilýär.
+Häzirki wagtda halkymyzyň elektrik energiýasyna bolan islegi doly kanagatlandyrylýar. Mary DES-niň, Aşgabat, Ahal, Balkanabat, Daşoguz, Lebap we “Awaza” milli syýahatçylyk zolagyndaky täze kuwwatly  elektrik stansiýalarynyň öndürýän elektrik energiýalary öýlerimizi nurlandyrýar. Olar dürli durmuş maksatly desgalarynyň, senagat kärhanalarynyň we fabrikleriniň birsydyrgyn işlemeklerini üpjün edýärler. Garaşsyzlyk ýyllarynda Mary DES – “Atamyrat” podstansiýasyny birikdiriji L-577 aşa ýokary naprýaženiýeli elektrik üpjünçiligi liniýasy işe girizilip, ony Owganystanyň “Andhoý” podstansiýasyna çenli uzaltmak meýilleşdirilýär.
+“Türkmenistanyň Prezidentiniň ýurdumyzy 2018-2024-nji ýyllarda durmuş-ykdysady taýdan ösdürmegiň Maksatnamasyna” laýyklykda, türkmen energetikleri 2024-nji ýyla çenli elektrik energiýasynyň öndürilişiniň mukdaryny 33 milliard kilowatt sagada ýetirerler [31]. Munuň özi elektrik energiýasynyň häzirki döwürdäkisinden 27 göterim köp öndüriljekligini alamatlandyrýar. Şunlukda, elektrik energiýasynyň daşary ýurtlara iberiljek mukdaryda ep-esli artýar.
+Pudagyň kuwwatynyň has-da ýokarlanmagy daşary ýurtlara, ilkinji nobatda Owganystan Yslam Respublikasyna iberilýän elektrik energiýasynyň mukdaryny artdyrmaga mümkinçilik berer [7]. Ýeri gelende, Ymamnazar – Andhoý hem-de Serhetabat – Hyrat ugurlary boýunça dostlukly ýurda türkmen elektrik energiýasynyň eýýäm millionlarça kilowatt sagadynyň iberilýändigini belläp geçmelidiris. Mälim bolşy ýaly, 2018-nji ýylyň 26-njy iýulynda Rabatkaşan –Kalaýnau täze elektrik geçiriji ulgamy dabaraly ýagdaýda ulanmaga berildi. Bu taryhy sene türkmen-owgan dostlugynyň barha berkeýänliginiň aýdyň subutnamasy bolup, taryhyň sahypasyna ýazyldy.
+1-nji surat. Türkmenistanda hereket edýän hem-de gurulmagy meýilleşdirilýän
+elektrik geçirijileriniň, stansiýalaryň we beketleriň kartasy
+Energetika ulgamy türkmen-owgan hyzmatdaşlygynyň ileri tutulýan ugurlarynyň biridir. Şuňa laýyklykda ýakyn wagtda 110kW güýji bolan Kerki-Hamýap – Garkyn ugry boýunça degişli desgalary bolan elektrik geçirijisiniň gurluşygyna başlanylar. Şeýle hem Türkmenistan – Owganystan – Pakistan ugry boýunça 500 kW aşa ýokary naprýaženiýeli elektrik geçirijisiniň düýbi tutulyp, taslama işleri alnyp barylýar. Liniýanyň gurlup işe girizilmegi daşary ýurtlara elektrik energiýany eksport etmekden başga hem energoulgamlaryň özara birikdirilmesi iş ygtybarlygyna ýardam berer.
+Işiň wajyplygy. Belli bolşy ýaly, elektrik toruna berilýän energiýanyň aktiw we reaktiw düzüjileri bolýar. Reaktiw energiýa ýokary naprýaženiýeli liniýalarda we transformatorlarda energiýanyň goşmaça ýitgilerine hem-de  naprýaženiýeleriniň derejesiniň üýtgemesine getirýär. Şol sebäpli, ýokary naprýaženiýeli elektrik geçiriji howa liniýalarda reaktiw energiýany kompensirlemek liniýada energiýa ýitgileriniň azalmasyna, naprýaženiýäniň ululyklarynyň üýtgemesiniň öňüni almaklyga we energetiki ulgamyň durnukly işlemegine ýardam berýär.
+Elektrik torlary üçin aktiw we reaktiw kuwwatlaryň generirlenmesiniň we sarp edilmesiniň deňligi talap edilýär. Wagtyň islendik pursatynda aktiw kuwwatlaryň deňligini saklamaklygyň kada görkezijisi – umumy ulgam ölçegi bolan, üýtgeýän toguň ýygylygy ulanylýar. Reaktiw kuwwatlaryň deňligini wagtyň islendik pursatynda saklamaklygyň esasy kada görkezijisi ýerli ölçeg – naprýaženiýäniň derejesi ulanylyp, ol ýüküň her düwüni we nominal naprýaženiýäniň her basgançagy üçin örän tapawutlanýar. Şonuň üçin, aktiw kuwwatlaryň deňliginden tapawutlylykda reaktiw kuwwatlaryň deňligini we ätiýaçlygyny diňe energetiki ulgam üçin tutuşlygyna däl-de, ýüküň düwünlerinde hem üpjün etmeli.
+Energetiki ulgamyň kadaly işlemegi üçin oňa girýän elektrik stansiýalaryň parallel işlemesiniň durnuklylygyny üpjün etmek esasy talaplaryň biri bolup durýar. Sinhron maşynlaryň oýandyrylyşyny awtomatiki sazlamak energetiki ulgamyň işiniň durnuklylygyny üpjün etmekligiň ygtybarly usullarynyň biri bolup durýar. Ýöne aýry ulgamda hem ululyklaryň we düzgünleriň köp dürlüligi durnuklylygy üpjün edýän amatly serişdäni düzmekde kynçylyklary döredýär. Şeýlelikde, käbir ýagdaýlarda oýandyryşy awtomatiki sazlamaklygyň ýeterlik bolmazlygy mümkin.
+Ýokary naprýaženiýeli elektrik torlaryna awtomatiki dolandyrylýan reaktorlaryň ornaşdyrylmagy kadaly ulanyş düzgünde reaktiw kuwwaty endigan sazlamaga we netijede, ýokarda agzalan näsazlyklary aradan aýyrmaga  mümkinçilik berer.
+Barlaglaryň maksady. Dissertasiýanyň esasy maksady Türkmenistanyň energoulgamynyň, hususan-da aşa ýokary naprýaženiýeli elektrik geçiriji liniýanyň iş aýratynlyklaryny öwrenmegiň netijesinde ondaky energiýa ýitgileriniň sebäpleriniň derňewini geçirmekden, awtomatiki dolandyrylýan gurluşlary ulanmagyň hasabyna ulgamyň durnuklylygyny ýokarlandyrmak we energiýa ýitgilerini azaltmak mümkinçiliklerini seljermekden ybaratdyr.
+Barlaglaryň wezipeleri.
+Aşa ýokary näprýaženiýeli elektrik geçiriji howa liniýalaryndan geçirilýän kuwwatyň üýtgemeginde energiýa ýitgileriň mukdarynyň üýtgeme sebäplerini seljermek;
+Sazlanylmaýan şuntirleýji reaktor ornaşdyrylan liniýanyň ýüküniň üýtgemeginde tejribede alnan maglumatlaryň hasaplamalar bilen gabat gelýändigini ýa-da gelmeýändigini barlamak;
+Geçirilen ylmy we tejribe barlaglarynyň netijeleri esasynda liniýadan kuwwaty sarp edilmäniň üýtgeme mümkinçiliklerini göz öňünde tutup, bu ulgamy kämilleşdirmeklige degişli ylmy-amaly teklipleri hödürlemek;
+Häzirki döwürde 500 kW naprýaženiýeli elektrik geçiriji howa liniýasynda ulanylýan sazlanylmaýan şuntirleýji reaktoryň toguny dolandyrmaklygyň kompýuter modelini düzmek.
+Barlaglaryň obýekti. Türkmenistanyň elektroenergetiki ulgamynyň Mary DES - Özbegistanyň “Garaköl” podstansiýasyny birikdirýän L-511 aşa ýokary naprýaženiýeli elektrik geçiriji howa liniýasy.
+Barlaglaryň predmeti. Ýokary naprýaženiýeli elektrik liniýalarynda energiýa ýitgilerini azaltmagyň mümkinçilikleri.
+Dissertasiýanyň temasynyň iri ylmy maksatnamalar (taslamalar) we temalar bilen arabaglanyşygy. Ylmy işde seredilýän meseleler, çözgütler we alnan netijeler aşakda sanalyp geçilen Döwlet maksatnamalarynda göz öňüne tutulan işler bilen berk baglanyşyklydyr:  Türkmenistanyň Prezidentiniň 2015-nji ýylyň 13-nji noýabrynda çykaran 14488 belgili kararyna laýyklykda tassyklanan “Türkmenistanda ylmyň we tehnologiýalaryň ileri tutulýan ugurlary”, “Türkmenistanyň durmuş-ykdysady ösüşiniň 2011–2030-njy ýyllar üçin milli Maksatnamasynyň” hem-de “Türkmenistanyň Prezidentiniň ýurdumyzy 2019–2025-nji ýyllarda durmuş-ykdysady taýdan ösdürmegiň maksatnamasynyň” düzüm bölegi bolan “Türkmenistanyň Gurluşyk we energetika toplumyny ösdürmegiň 2019 – 2025-nji ýyllar üçin Maksatnamasy” we Türkmenistanyň Prezidentiniň 2018-nji ýylyň 21-nji fewralynda çykaran 674-nji karary bilen “Energiýany tygşytlamagyň 2018-2024-nji ýyllar üçin Döwlet maksatnamasy”.
+Barlaglar geçirilende ulanylan usullar. Çap edilen edebiýatlary ulanyp dissertyasiýa işinde seredilýän liniýanyň energiýa ýitgileri hasaplanyldy we elektrik stansiýanyň iberýän toguny hasaba alýan ýazgylary bilen deňeşdirildi. Şeýle hem “MultiSim”, “MatLab” programma paketleri ulanyldy. “MatLab” programma paketiniň modeliniň kömegi bilen liniýa dolandyrylýan gurluş birikdirilende reaktiw energiýanyň sazlama mümkinçilikleri anyklandy.
+Barlaglaryň ylmy täzeligi: L-511 liniýanyň energetiki ýitgileriniň Türkmenistanyň energoulgamynyň iş režimine täsirini toplumlaýyn derňemekden;
+Energiýany geçirmegiň ululygyna baglylykda awtomatiki dolandyrylmaýan şuntirleýji reaktoryň häsiýetnamasynyň üýtgemegini öwrenmekden;
+L-511 liniýanyň iş režimlerini hasaplamagyň algoritmi we matematiki modeliniň işlenip düzülmeginden;
+Liniýanyň reaktiw kuwwatyny awtomatiki sazlamagyň kompýuter modeliniň taýýarlanylmagyndan;
+Dolandyrylmaýan şuntirleýji reaktory kämilleşdirmegiň elektrik shemasynyň işlenilip taýýarlanylmagyndan ybaratdyr.
+Barlaglaryň amaly ähmiýeti.  Geçirilen ylmy derňewleriň netijesinde aşa ýokary naprýaženiýeli elektrik geçiriji howa liniýasynyň energiýa ýitgisini dolandyrylýan kompensirleýjileriň kömegi bilen sazlamak bolýandygy görünýär.
+L-511 liniýada ulanylýan sazlanylmaýan şuntirleýji reaktoryň shemasyny üýtgetmek bilen naprýaženiýäni sazlamaklyga we energiýa ýitgilerini azaltmaklyga mümkinçilik dörär. Bu usul gymmat bahaly gurluşlary satyn almazdan, köp maliýe serişdelerini tygşytlamaga mümkinçilik döreder.
+Goramaklyk üçin öňe sürülýän ylmy taýdan esaslandyrylan taglymatlar.
+1. Ýokary naprýaženiýeli elektrik geçiriji liniýa taslananda we gurnalanda  energiýa ýitgilerini azaldyjy gurnawlary hasaplamak we saýlamak zerurlygy ýüze çykýar.
+2. Reaktiw kuwwaty kompensirleýji gurluşlaryň parametrlerini ýüküň ululygyna görä awtomatiki sazlamak liniýanyň energiýa ýitgisini azaldýar.
+3. Düzülen modeliň esasynda reaktiw kuwwaty awtomatiki kompensirleýji gurluşlaryň ýerleşdirilişi, sany hem-de sazlama ululyklary kesgitlenýär.
+4. Dolandyrylmaýan şuntirleýji reaktory kämilleşdirmegiň hödürlenýän awtomatiki dolandyryş shemasy tehniki-ykdysady taýdan amatly bolýar.
+Dalaşgäriň şahsy goşandy. Elektrik geçiriji howa liniýalaryň energiýa ýitgilerini awtomatiki sazlamagyň gurluşlaryny ýurdumyza ornaşdyrmak üçin ilki bilen bu ugurdan öňde baryjy daşary ýurtlaryň ösen tejribeleri öwrenildi. L-511 aşa ýokary naprýaženiýeli elektrik geçiriji howa liniýasynyň başynda ornaşdyrylan dolandyrylmaýan şuntirleýji reaktoryň gurluş aýratynlyklary öwrenilip, goşmaça enjamlary birikdirme mümkinçilikleri kesgitlenildi. Şeýle hem, 500 kW naprýaženiýeli gurluşlaryň (transformatorlaryň, reaktorlaryň) bejergä çykarylan ýagdaýynda liniýany 220 kW naprýaženiýede işletme mümkinçiliginiň tehniki-ykdysady hasaplamalary geçirildi.
+Dissertasiýanyň netijeleriniň bahalandyrylyşy (aprobasiýasy). Ylmy barlaglaryň netijeleri boýunça “Täze Galkynyşlar zamanasynyň energetikasy we innowasion tehnologiýalar” atly ylmy maslahatynda (2011), “Berkarar döwletiň bagtyýarlyk döwründe ylym, tehnika we innowasion tehnologiýalar” atly halkara ylmy maslahatynda (2012), “Energetiki menejment we energetikada innowasion tehnologiýalar” atly ylmy-amaly maslahatynda (2012), “Energetiki menejment we energetikada innowasion tehnologiýalar” atly ylmy-amaly maslahatynda (2013), “Berkarar döwletimiziň bagtyýarlyk döwründe ylym, tehnika we innowasion tehnologiýalar” atly halkara ylmy maslahatynda (2020) çykyşlar edildi. Şeýle-de işiň netijeleri Türkmenistanyň Inžener-tehniki we ulag kommunikasiýalary institutynyň degişli kafedrasynda, Türkmenistanyň Döwlet energetika institutynyň we Türkmen döwlet binagärlik-gurluşyk institutynyň Alymlar geňeşleriniň mejlislerinde ara alnyp maslahatlaşyldy.
+Dissertasiýa boýunça çap edilen ylmy işleriň sany. Dissertasiýanyň netijeleri boýunça halkara we döwlet derejesinde hem-de ýurdumyzyň ýokary okuw mekdeplerinde geçirilen ylmy, ylmy-amaly maslahatlarda birnäçe gezek beýan edildi we ara alnyp maslahatlaşyldy. Dissertasiýa maglumatlary boýunça 18 sany ylmy makala, şol sanda 2 sany “Türkmenistanda ylym we tehnika” ylmy-nazary žurnalynda, 2 sany “Bilim” ylmy-usuly zurnalynda, 4 sany halkara konferensiýalaryň ýygyndysynda, 10 sany ÝOM-laryň ylmy-amaly konferensiýalarynda  çap edildi
+Dissertasiýanyň düzümi we göwrümi. Dissertasiýanyň göwrümi 132  sahypa bolup, ol girişden, bäş bapdan, jemlemeden, netijelerden, tekliplerden, peýdalanylan edebiýatlaryň sanawyndan, dalaşgäriň awtorlygynda we awtordaşlygynda dissertasiýanyň temasy boýunça çap edilen ylmy işleriniň sanawyndan hem-de goşundylardan ybaratdyr. Şeýle-de, dissertasiýanyň düzümine degişli yzygiderlikde 9 sany tablisa, 48 sany surat ýerleşdirildi.
+I BAP. ELEKTRIK ENERGIÝASYNYŇ ÝITGILERINIŇ
+GÖRNÜŞLERI WE SELJERMESI
+Esasy düşünjeler we düzgünler
+Türkmenistanda elektrik energetika pudagynyň kärhanalary döwlet dolanyşygynda bolup, onuň wezipeleri 2014-nji ýylyň 16-njy awgustynda gol çekilen “Elektrik energetikasy hakynda” kanunda düzgünleşdirilýär. Bu işde ulanyljak esasy adalgalar we kesgitlemeler şol kanunda getirilen.
+1) Elektroenergetika – Türkmenistanyň ykdysadyýetiniň elektrik (ýylylyk) energiýasynyň öndürilmegi, özgerdilmegi, geçirilmegi, ýerlenilmegi we sarp edilmegi bilen baglylykda ýüze çykýan önümçilik we ykdysady gatnaşyklaryň toplumyny öz içine alýan pudak;
+2) Elektrik (ýylylyk) energiýasyny sarp edijiler – önümçilik we (ýa-da) durmuş hajatlary üçin elektrik (ýylylyk) energiýasyny satyn alýan fiziki we ýuridik şahslar;
+3) Elektrik geçiriji ulgam – elektrik energiýasyny geçirmek we paýlamak üçin niýetlenilip oturdylan elektrik enjamlarynyň jeminden ybarat bolan hem-de transformator, paýlaýjy we özgerdiji podstansiýalardan, elektrik geçirijilerden we birleşdiriji simlerden (kabellerden) durýan ulgam;
+4) Elektroenergetiki ulgamyň obýektleri – elektrik (ýylylyk) energiýasyny öndürmekde, geçirmekde we ýerlemekde gönüden-göni ulanylýan emläk obýektleri (elektrik stansiýalary, elektrik geçirijileri, transformator podstansiýalary, paýlaýjy nokatlar we elektrik (ýylylyk) energiýasyny geçirmegi amala aşyrmak üçin niýetlenen beýleki enjamlar).
+Türkmenistanyň ykdysady ulgamynda elektrik energetikasy we onuň aýratynlyklary:
+Elektrik energetikasy ykdysadyýetiň işlemeginiň we ýaşaýşyň üpjün edilmeginiň esasy bolup durýar.
+Türkmenistanyň elektroenergetika ulgamy elektroenergetikanyň ýurduň içine we daşyna iberilmegi üçin niýetlenen harytlyk önümi bolup durýan elektrik (ýylylyk) energiýasynyň öndürilmegini, özgerdilmegini, geçirilmegini, ýerlenilmegini we sarp edilmegini üpjün edýän önümçilik-tehnologik toplumyny özünde jemleýän kärhanalary elektrik energetikasynyň esasy bolup durýar.
+Aýratynlykda alnan her bir elektroenergetika kärhanasy tamamlanylmadyk önümçilik dolanyşygy bolup durýar we ol aýratynlykda işlemeýär.
+Elektroenergetikanyň ähli kärhanalary senagat derejeli kärhanalara degişlidir.
+Elektrik energetikasynyň ähmiýetini we onuň işleýşini kesgitleýän aýratynlyklar şu aşakdakylardan ybarat bolup durýar:
+Elektrik (ýylylyk) energiýasynyň öndürilmeginiň we sarp edilmeginiň yzygiderli baglanyşyklylygy, sarp etmegiň ululygynyň we düzgüniniň kesgitleýji täsir etmeginde elektrik energiýasynyň öndüriliş fazasynyň onuň sarp ediliş fazasy bilen wagt babatda deň gelmegi;
+Elektrik stansiýasynda elektrik energiýasynyň öndüriliş dolanyşygynyň onuň özgerdilmegi we elektrik ulgamlary arkaly sarp edijilere ýetirilmegi bilen tamamlanmagy;
+Tamamlanylmadyk önümçiligiň bolmazlygy we ammarda saklanylmagynyň mümkin dälligi;
+Ýylyň (çärýegiň), aýyň (gije-gündiziň), gije-gündiziň (sagatlaryň) dowamynda onuň sarp edilmeginde möwsümleýin gyşarmalaryň bolmagy bilen baglylykda, elektrik stansiýalarynda olaryň öndürilmeginiň üýtgäp durýan düzgüniniň, energetiki kuwwatlyklarynyň ätiýaçlyklaryny saklamagyň zerurlygyny we olaryň öňürdiji ösüşini kesgitleýän elektrik (ýylylyk) energiýasynyň önümçiliginiň gyradeň bolmazlygy;
+Elektrik energiýasynyň öndürilmegi, özgerdilmegi, geçirilmegi, ýerlenilmegi we sarp edilmegi bilen bagly ähli harajatlaryň doly hasabynyň ýöredilmegini üpjün edýän franko-sarp ediji şertinde energiýanyň özüne düşýän gymmatynyň hasaplanylmagy [19].
+Elektrik energiýanyň hil görkezijileri we olaryň kadalaşdyrylyşy
+Soňky ýyllarda elektroenergiýanyň hilini ýokarlandyrmaklyga ýurdumyzda uly üns berilýär. Sebäbi, elektroenergiýanyň hili onuň sarp edilmesine, elektrik üpjünçiligi ulgamyň ygtybarlygyna, şeýle hem önümçiligiň tehnologiki prosesine uly täsirini ýetirýär. Elektrik üpjünçiligi torlarynda reaktiw kuwwatlaryň akymlarynyň bolmaklygy elektrik energiýanyň hil görkezijisi bolmasa hem görkezijileriň biri bolup duran sarp edijileriň şinalaryndaky naprýaženiýäniň peselmesine getirýär. Ol bolsa öz gezeginde elektrik üpjünçiligi ulgamynyň tehniki-ykdysady görkezijileriniň ýaramazlaşmagyna we önümiň ýitgilerine getirýär. Şeýle hem elektrik enjamyň düzümine we onuň iş režimine bagly elektrik energiýanyň aýry görkezijiler boýunça täsiriniň derejesiniň dürliligi sebäpli, ýitgileri hasaplamak örän kyn bolýar. Moskwanyň energetiki institutynda professor B.N.Abramowiçiň ýolbaşçylygynda elektrik enjamyň işine elektrik energiýanyň hiliniň täsiriniň barlagy elektrik energiýanyň hil görkezijileriniň kadalarynyň saklanmazlygy enjamlaryň ulanyş wagtyny aşakdaky ýaly azaldýandygyny görkezdi [49]:
+– 10/0.4kW güýç transformatorlaryň – 1.2...1.8 esse;
+– asinhron elektrik hereketlendirijileriň – 1.5...2.5 esse;
+hereketlendirişleriň, endigan işe goýbermekligiň gurluşlarynyň we
+ýygylyk özgerdijileriň – 2.0..4.1 esse.
+Elektrotehnikanyň esaslarynda [26] bellenilişi ýaly induktiwlikde tok güýjüniň fazasy naprýaženiýäniň fazasyndan yza galyp, toguň sinusoidasynyň üýtgemesiniň birinji we üçünji çärýeklerinde induktiwlik energiýa toplaýar we ol magnit meýdanyny döretmek üçin harçlanýar. Tok güýjüniň ikinji we dördünji çärýeklerinde magnit meýdanynyň energiýasy elektrik energiýa öwrülip, çeşmä gaýtarylyp berilýär.
+Düzüminde sygym bolan zynjyrda tok güýjüniň fazasy naprýaženiýäniň fazasyndan öňe geçip, ýokardaka meňzeş hadysa bolup geçýär. Umuman, reaktiw kuwwaty sarp ediji bilen energiýa çeşmesiniň arasynda energiýanyň üznüksiz alyş-çalşygy diýip düşünmek mümkin.
+Elektrik enjamyň iş netijeliligi elektrik energiýanyň wajyp hil görkezijisiniň birine – naprýaženiýäniň rugsat berlen üýtgeme çägine, ol hem öz gezeginde reaktiw kuwwatyň koeffisiýentine bagly bolýar. Dünýä tejribesiniň görkezişi ýaly, ulgamlaýyn bozulmalaryň köpüsi elektrik torunda reaktiw kuwwatyň çeşmeleriniň ýetmezligi sebäpli ýüze çykýar. Gije-gündiziň dowamynda ýüküň üýtgäp durmaklygy reaktiw kuwwatyň ululygynyň üýtgäp durmagyna getirýär. Reaktiw kuwwatyň sazlanylýan çeşmelerini sarp edijileriň düwüninde ulanmak köp meseleleriň çözülmegine, hususan-da reaktiw kuwwatyň energiýa çeşmelerine iberilmegini çäklendirmegiň hasabyna ýitgileriň azalmagyna getirerdi.
+Üýtgeýän toguň dolandyrylýan elektrik üpjünçiliginiň tehnologiýalaryny (FACTS), 10-750kW elektrik üpjünçiliginiň howa liniýalarynyň naprýaženiýesini we reaktiw kuwwatyny sazlaýjy statiki gurluşlaryň çalttäsirligini öwrenmek we ösdürmek meselelerine köp ylmy  işler bagyşlanan. Olaryň seljermesinden ýokary naprýaženiýeli liniýalarda reaktiw kuwwaty azaltmak işler geçirilýän hem bolsa senagat kärhanalaryň pes naprýaženiýeli torlarynda ýerine ýetirilen ylmy-amaly işleriň azdygy görünýär.
+Dünýä tejribesiniň görkezişi ýaly, köp ýurtlaryň elektrik torlary üçin bu çäreler ýeterlik däldir. Halkara energetiki statistikanyň maglumatlaryna görä, Russiýa ýitgileri azaltmazdan elektrik energiýany öndürmekligi artdyrýar. Mysal üçin, Germaniýa 2008-2012-nji ýyllarda elektrik energiýany öndürmekligi 9.99 mlrd kWt*sag., ýagny 1.68% azaltdy, şol döwürde elektrik energiýanyň ýitgilerini 5.556 mlrd kWt*sag., ýagny 20% azaltdy. Russiýa şol döwürde elektrik energiýany öndürmekligi 29.953mlrd kWt*sag. (11%), köpeldip, ýitgileri bolsa bary-ýogy 2.573 mlrd kWt sag (2.4%) azaltdy [55]. Elektrik energiýanyň öndürilişiniň ýokarlandyrylmasy daşky gurşawy ýaramazlaşdyrýan CO2 zyňyndylaryny ýokarlandyrýandygyny ýatlatmalydyrys. Maglumatlara görä Germaniýada reaktiw kuwwaty kompensirleýji gurluşlaryň ornaşdyrylmagy 2007-nji ýylda ýitgileri 5.5 mlrd kWt*sag. azaldyp, ýylda CO2 üç million tonnasynyň zyňylmasynyň öňüni almaga ýardam berdi.
+Adamzadyň öňünde uly energetiki mesele durýar. Bir tarapdan, energiýa ätiýaçlyklaryň sarp edilmesi öser: bilermenleriň hasaplamalaryna görä, ol 2050-nji ýyla çenli 2 esse ýokarlanar. Beýleki tarapdan, 2050-nji ýyla çenli tersine özgerdip bolmajak üýtgemeleriň öňüni almak üçin CO2 zyňyndylaryny iki esse azaltmaly. Şeýlelikde, energoüpjünçilik we ýitgileri azaltmak meselesini çözmek bilen ykdysady görkezijiler, energogorlary tygşytlamak we ekologiýa meseleleri oňatlaşar.
+Germaniýa, Kanada, ABŞ ýaly ýurtlarda reaktiw kuwwaty kompensirleme esasan, pes naprýaženiýeli torlara ugrukdyrylan. Mysal, reaktiw kuwwaty kompensirlemegiň netijeliligini ýokarlandyrmak üçin Perunyň Lima şäheriniň demirgazygyndaky Infantas sebitinde ýaşaýyş-jaý toplumlarynda 114000 jaýa jemi kuwwatlygy 37000 kWAr kondensatorlary ornaşdyrmaklyk  paýlaýjy toruň ortaça kuwwat koeffisiýentini 0.84-den 0.93 çenli galdyrmaga, ornaşdyrylan her kWAr üçin ýylda takmynan 280 kWt*sag ýa-da umumy 193000 MWt*sag (gije-gündizde 22MWt*sag) tygşytlamaga mümkinçilik berdi.
+SSSR-de senagat kärhanalary tarapyndan reaktiw kuwwaty sarp etmäge degişli kadalary döretmeklik   ýurdy aktiw senagatlaşdyrmagyň esasynda 1930-njy ýyllardan alyp gaýdýar.  Ilkinji kada elektrik gurluşlaryň tygşytlylygynyň esasy görkezijisi bolan senagat kärhanalaryň kuwwat koeffisiýentini 0.815-den 0.85 çenli ýokarlandyrmagy göz öňünde tutýardy. 1943-nji ýylda eýýäm pes cosφ üçin elektrik energiýanyň tarifine goşmaça töleg girizilýär. 1951-nji ýylda “senagat kärhanalarynyň elektrik gurluşlarynyň  kuwwat koeffisiýentini ýokarlandyrmak” barada resminama girizilip, 1961-nji ýylda ol täzeden işlenilip, “Kuwwat koeffisiýentini ýokarlandyrmak boýunça buýruk beriji görkezmeler” diýip atlandyryldy. 1975-nji ýylda “Paýlaýjy torlarda reaktiw kuwwaty kompensirleme boýunça Görkezmeler” girizilip, ol cosφ kuwwat koeffisiýentini maksimal ýokarlandyrmaklyga däl-de, elektrik torunyň we kompensirleýji gurluşyň getirilen çykdajysynyň minimumyny üpjün etmeklige ugrukdyrylandy. Şol wagt üçin ol kadalaşdyryjy sazlamanyň uly üstünligidi.
+1981-nji ýylda elektrik torlarynda reaktiw kuwwaty kompensirlemegiň ulgamlaýyn hasaplanmasy boýunça gözükdirme tassyklandy (SSSR Energetika we elektrikleşdirme ministrligi). Bu gözükdirmä baglylykda reaktiw kuwwatyň sarp edilmesine  750 kWA kuwwatlykly sarp edijilerde ýüküň minimal we maksimal režimlerinde gözegçilik edilip, galanlarynda sarp edilýän reaktiw kuwwatyň ululygy hasaplama boýunça kesgitlenilmelidi. Sarp ediji tarapyndan kompensirlenmeli reaktiw kuwwatyň ululyklary  her üç aý üçin ýüküň minimal we maksimal režimlerine düwünde ykdysady esaslandyrylan reaktiw ýükleriň esasynda, energiýa üpjünçilik guramasy tarapyndan hasaplamasy bilen optimal halk hojalyk effekti almak üçin kesgitlenilýärdi. Görkezmäniň ýerine ýetirilişine baglylykda sarp edijä aktiw energiýänyň tarifine  goşmaçalar ýüklenýärdi.
+Garaşsyz, baky Bitarap Türkmenistan Watanymyzda elektrik energiýany ulanmaklyk 2015-nji ýylda kabul edilen “Elektrik we ýylylyk energiýasyndan peýdalanmagyň kadalarynda” düzgünleşdirilýär [20]. Bu kadalaryň baplarynda energiýa üpjünçilik kärhanasynyň we sarp edijileriň jogapkärçiligi düzgünleşdirilýär.  Kadalaryň 111-nji bölüminde “Birikdirilen kuwwatlygy 100 kWt we şondan ýokary kabul edijileri ýa-da umumy kuwwatlylygy 100 kWA we şondan ýokary transformatorlary bolan we elektrik energiýanyň hususy ulgamyndan (blok-beketden), şol sanda subpaýlaýjylaryň we müşderileriň ulgamyndan alýan sarp edijiler bilen hasaplaşyklarda hereket edýän nyrhnama laýyklykda, eýeçiligiň görnüşine we pudaklaýyn degişliligine garamazdan, sarp edijileriň elektrik enjamlarynda reaktiw kuwwatlylygyň öwezini dolmak boýunça elektrik energiýanyň nyrhyny arzanlatmak we gymmatlatmak usullary ulanylýar”.
+“Energiýany tygşytlamagyň 2018-2024-nji ýyllar üçin Döwlet maksatnamasynda” [21] “Jemgyýet energiýanyň sarp edilýän möçberini azaltmak bilen, her adamyň energetika býujetiniň hil taýdan artmagyny üpjün etmelidir. Jemgyýetiň ösüşiniň bu nusgasynyň amala aşyrylmagy, esasan, şulardan ybarat:
+Jemi içerki önümiň birliginde energiýanyň sarp edilýän möçberiniň azalmagyndan;
+Senagat zerurlyklary we ýyladyş üçin ýylylygy tygşytly peýdalanmakdan;
+Energiýanyň ýokary hilli görnüşleriniň ulanylmagynyň kem-kemden peseldilmeginden;
+Gaýtadan peýdalanmak we abatlamak üçin has amatly önümleriň öndürilmegine geçmekden;
+Gaýtadan dikeldilýän energiýa çeşmelerini peýdalanmakdan we beýlekilerden” diýip bellenen. Maksatnamada esasy wezipeler hökmünde:
+Türkmenistanyň ykdysadyýetiniň pudaklarynda matematiki modelirlemegiň usulyýetini ulanmak arkaly energiýany tygşytlamagyň esasy ugurlary boýunça innowasion işläp taýýarlamalary we tehnologiýalary döretmek we ornaşdyrmak;
+Energiýanyň gaýtadan dikeldilýän çeşmeleri çygrynda innowasion tehnologiýalary işläp taýýarlamak we ornaşdyrmak;
+Ýurduň önümçiliginde energiýa tygşytlaýjy enjamlaryň, abzallaryň we serişdeleriň häzirki zaman görnüşleriniň peýdalanylmagyny giňeltmek, olary öz wagtynda ykdysadyýetiň pudaklaryna hem-de durmuş pudaklaryna ornaşdyrmak;
+Energetika serişdelerini netijeli peýdalanmak we energiýany tygşytlamagy giň gerimde ýaýbaňlandyrmak” diýip görkezilen.
+Ýokary naprýaženiýeli elektrik geçiriji liniýalar geçen asyryň 50-nji ýyllaryndan bäri dünýä ýüzünde köpçülikleýin ulanyşa girizilýär. Aşa ýokary naprýaženiýeli liniýalaryň gurluşygy we ulanyşa girizilmegi bilen birlikde, bu ugurda alnyp barylýan ylmy işleriň ýaýbaňlanmagy, nazary gazananlarynyň durmuşa ornaşdyrylmagy hem ösdürilýär.
+Aşa ýokary naprýaženiýeli elektrik geçiriji liniýalarda elektrik energiýanyň ululyklarynyň berlen bahadan üýtgemeginiň sebäpleri ylmy işlerde we okuw gollanmalarda çuňňur düşündirilýär (Идельчик В.И. Электрические системы и сети, 1989. Жак Куро. Современные технологии повышения качества электроэнергии при ее передаче и распределении. Internet maglumatlary).
+Türkmenistanyň şertleri üçin SSSR döwründe gurnalan Mary DES –  “Garaköl” podstansiýasynyň aralygyndaky hem-de 2015-nji ýylda gurnalyp ulanylmaga berlen Mary DES –  “Atamyrat” podstansiýasy aralygyndaky 500 kW naprýaženiýeli elektrik geçiriji howa liniýalary ulanylýar.
+Aşa ýokary naprýaženiýeli elektrik geçiriji howa liniýalarynda energiýa ýitgileri azaltmak we naprýaženiýäni durnukly saklamak üçin dolandyrylmaýan şuntirleýji reaktorlar ulanylýar. Elektrik üpjünçiligi liniýasyndan sarp edijilere geçirilýän elektrik energiýasynyň mukdarynyň üýtgemeginde dolandyrylmaýan şuntirleýji reaktorlaryň geçirilýän kuwwatyň mukdaryna we hiline täsiri Türkmenistanyň şertleri üçin öwrenilmedik.
+Aşa ýokary naprýaženiýeli elektrik geçiriji liniýalary ulanmagyň dünýä tejribesinde energiýa ýitgilerini azaltmak we durnukly işlemesiniň ygtybarlygyny ýokarlandyrmak üçin reaktiw kuwwaty sazlamaklygyň dolandyrylýan usullary köpçülikleýin ulanyşa girizilýär. Reaktiw kuwwaty sazlaýjy gurluşlaryň: dolandyrylýan şuntirleýji reaktor (Долгополов А.Г. Кондратенко Д.И. Управляемые шунтирующие реакторы. Новости  ЭлектроТехники  № 6 (72) 2011), awtotransformator görnüşli dolandyrylýan reaktor (Каленик В.А. Управляемый реактор-автотрансформатор, 2002), reaktiw kuwwatyň statiki kompensatorlary  (Кочкин В.И., Нечаев О.П. Применение статических компенсаторов реактивной мощности в электрических сетях энергосистем и предприятий) we ş.m. görnüşleri dünýä tejribesinde öwrenilip, energetiki ulgamyň işini durnuklaşdyrmakda peýdalanýarlar.
+Belli bolşy ýaly, aşa ýokary naprýaženiýeli liniýalar taslanylanda onuň geçiriljek meýdanyna, uzynlygyna, enjamlarynyň görnüşlerine, liniýanyň niýetlenilişine baglylykda biri-birine meňzeş bolmaýanlygy sebäpli, her liniýa üçin çylşyrymly hasaplamalar, ylmy-amaly işler geçirilmeli. Türkmenistanda gurnalan 500 kW naprýaženiýeli elektrik geçiriji howa liniýalarynyň taslamalarynda reaktiw kuwwaty kompensirlemegiň dolandyrylýan usullaryna seredilmeýär. Dünýä tejribesinde reaktiw kuwwaty kompensirlemek usullarynyň ýazgylarynyň gysgaça seljermesi dolandyrylmaýan şuntirleýji reaktoryň sarp edýän reaktiw toguny  goşmaça enjamlaryň kömegi bilen üýtgetmek mümkinçiliklerine seredilmänligini görkezdi.
+Ylmy işde elektrik üpjünçiligi liniýalarda energiýa tygşytlaýjy tehnologiýalary işläp taýýarlamak we ornaşdyrmak meselelerine seredilýär.
+500 kW naprýaženiýeli ulgamyň düzülişi
+we ýurduň ykdysadyýetindäki orny
+Ýurdumyzyň sarp edijileriniň düwüninde elektrik energiýanyň hil derejesiniň ygtybarlygyny ýokarlandyrmak üçin esasy elektrik stansiýalary we uly paýlaýjy podstansiýalary halkalaýyn liniýalaryň kömegi bilen birikdirmek meýilleşdirilýär. Bu çäreler şol bir wagtyň özünde stansiýalaryň ätiýaçlyk kuwwatlyklaryny has netijeli ulanmaklyga we daşary ýurtlara iberilýän elektrik energiýasynyň mukdaryny artdyrmaga mümkinçilik berer [1;7].
+Sarp edijileriň elektrik energiýasy bilen ygtybarly we bökdençsiz üpjünçiligini ýola goýmak bilen birlikde, elektrik energiýasynyň tygşytly ulanylmagyna gözegçilik etmek, elektrik energiýasyny uzak aralyklara ibermek üçin tehnologik harajatlary  azaltmak boýunça çäreleriň hem pudak üçin möhüm ähmiýeti bardyr. Tehnologiki harajatlary azaltmagyň  görkezijileriniň biri hem sarp edijileriň düwüninde ýokary hilli elektrik energiýanyň bolmaklygydyr.
+Ýurdy tutuşlygyna elektrikleşdirmegiň netijeli we ykdysady tygşytly ýoly uly elektrik stansiýalaryň esasynda elektrik energiýany öndürmekligi merkezleşdirmekden, energetiki ulgamlary ösdürmekden we birleşdirmekden, elektrik torlaryň gurluşygyny ösdürmekden we energetiki ulgama täze sebitleri birikdirmekden durýar. Olar ýylylyk we gazturbinaly elektrik stansiýalaryň işini tygşytly peýdalanmak bilen energetiki ýangyçlary tygşytlamak, gurnawlaryň we aýry elektrik stansiýalaryň kuwwatyny ýokarlandyrmagyň we doly kuwwatyna çaltlandyrylan depginde olary işe girizmek bilen düýpli çykdajylary azaltmaklyga mümkinçilik berýär [9].
+1.1-nji tablisa
+Elektrik üpjünçiligi liniýalaryň geçirijilik mümkinçilikleriniň ululyklary
+Liniýanyň  naprýaženiýesi, kW
+Fazadaky simleriň sany we olaryň kesimi, mm2
+Simiň  daşky diametri, mm
+Toguň  ykdysady dykyzlygy, A/ mm2
+Liniýanyň  ykdysady geçirijilik mümkinçiligi, MWt
+Geçiriji liniýanyň uzynlyk çägi, km
+110
+154
+220
+330
+380
+400
+500
+750
+1*70
+1*150
+1*240
+2*330
+2*480
+3*330
+3*480
+4*712
+11,4
+17,0
+21,6
+24,2
+30,2
+24,2
+30,2
+37,1
+1,1
+1,1
+1,0
+1,0
+0,75-1,0
+0,75-1,0
+0,75-1,0
+0,75-1,0
+14,6
+45,5
+92,0
+376,0
+474-630
+515-685
+940-1250
+2700-3000
+80 çenli
+150-250
+200-400
+600-700
+700-900
+800-1000
+1000-1200
+2000-2200
+Elektrik stansiýalarda öndürilýän elektrik energiýa uzak aralyklara ýokary naprýaženiýeli liniýalaryň kömegi bilen berilýär. Dürli naprýaženiýeli elektrik üpjünçiliginiň howa liniýasynyň bir zynjyrynyň geçirijilik mümkinçiliginiň ululyklary 1.1-nji tablisada görkezilen [81].
+Liniýanyň geçirijilik mümkinçiligi tehniki-ykdysady görkezijilerini, hususan-da 1 kWt*sag elektrik energiýasyny geçirmegiň çykdajysyny kesgitleýän esasy ululyklary bolup durýar.
+Energetiki ulgamlary birleşdirmek ätiýaçlyklary birikdirmegiň hasabyna elektrik stansiýalaryň umumy kuwwatyny kiçeltmeklige mümkinçilik berip, ol elektrik stansiýalaryň we ulgamlaryň kuwwatyny ulaltmak, umuman elektrik üpjünçiligi liniýalary boýunça geçirilýän kuwwat akymlarynyň ýokarlanmasy bilen geçýär. Kuwwatly ýokary naprýaženiýeli elektrik üpjünçiligi liniýasyz häzirki zaman uly elektrik stansiýasyndan energiýany geçirmeklik, birleşen energetiki ulgamlary döretmeklik mümkin däldir.
+Aşa ýokary naprýaženiýeli liniýalar ýurduň birleşen energetiki ulgamlarynyň çäginde aşakdaky wezipeleri ýerine ýetirýärler [78]:
+Kuwwatly elektrik stansiýalaryndan energiýanyň köp mukdaryny sarp edilýän ýerine geçirmek;
+Ýüküň gije-gündizki grafiginiň tapawudy bilen şertlendirilen kuwwaty geçirmeklik;
+Bejergi we awariýa şertleri bilen baglylykda ätiýaçlyk kuwwaty geçirmek.
+Eger, elektrik üpjünçiligi liniýasynyň energiýa ýitgilerini azaltmak we onuň PTK-syny berlen çäkde saklamak üçin liniýanyň geçirijilik mümkinçiligi, esasan, tehniki-ykdysady görkezijileri boýunça kesgitlense, üýtgeýän tokly geçirijilikde geçirijilik mümkinçiliginiň çägini kesgitleýän tehniki wezipeler hem bolup, elektrik üpjünçiliginiň uzyn liniýalary bilen birikdirilen elektrik stansiýalaryň parallel işlemeginiň durnuklylygyny saklamak meseleleri ýüze çykýar [81].
+Geçirijiniň işlemesiniň durnuklylygyny ýokarlandyrmak üçin liniýanyň başyndaky we ahyryndaky EHG ululygyny berlen bahada saklaýan we elektrik üpjünçiliginiň jemleýji reaktiw garşylygynyň bahasyny (parallel zynjyrlar, simleri dargatmak, keseleýin sygym kompensirleme, üýtgediji punktlar we ş.m.) azaldýan çäreler ulanylmaly.
+1.4. 500 kW liniýanyň we elektrik üpjünçiligi ulgamyň ulanyş şertleri
+Has ýokary naprýaženiýeli elektrik üpjünçiligi liniýalaryny gurmagyň esasy meselesi bolan kuwwatly elektrik stansiýalarda sarp edijilere elektrik energiýasynyň köp mukdaryny geçirmeden başga-da, energetiki ulgamlary birikdirme, ulgamara energetiki baglanyşyklary döretmek  talaplarynyň meseleleri hem oňyn çözülýär.
+500 kW naprýaženiýeli elektrik üpjünçiligi liniýasy bir energetiki ulgamyň bar bolan kuwwatynyň baryny ýa-da talap edilýän bölegini ikinji energetiki ulgamyň awariýa şertlerinde zerur bolsa geçirilmegini üpjün etmelidir. Energetiki ulgamlaryň geçirijilik mümkinçiliginiň taslama bahasyndan kiçi ululygynyň ulanylýandygy sebäpli tehnologiki harajatlara çykdajylaryny azaltma meselelerine üns berilmelidir. Ol ulgamdaky kuwwatyň zerur ätiýaçlygyny kesgitlemek we energetiki ulgamyň taslamasynda ony ýerleşdirmek bilen baglanyşykly goşmaça tehniki-ykdysady barlaglary ýerine ýetirmekligi talap edýär.
+Hemme naprýaženiýeleriň elektrik torlarynda aktiw we sygym geçirijilikleri bolýar [49].  Geçirijilikleriň bolmagy:
+Liniýalardaky izolýatorlardan syzma  toklarynyň, şeýle hem ululygy ýüke bagly bolman, liniýanyň  gurnalyşy, uzynlygy we onuň işçi naprýaženiýesi bilen kesgitlenýän sygym toklarynyň akmagyna getirýär.
+Uly bolmadyk nominal naprýaženiýeli we uly bolmadyk uzynlykly ýerli torlarda ýere geçirijilik toklary ýüküň toklaryndan kiçi bolýar. Şonuň üçin ýerli torlaryň elektrik hasaplamalarynda liniýalaryň ýere geçirijiligi hasaba alynmaýar.
+Ýerli torlara garanda ýokary naprýaženiýeli we uzyn aralykly sebit birikdiriji torlarynda ýagdaý başgaçadyr. Bu torlarda ýere geçirijilik toklarynyň ululygy ýüküň toklarynyň ululygy bilen deňleşýär, şonuň üçin elektrik hasaplamalarda hökman göz öňüne tutulmaly [23].
+Umuman, islendik elektrik enjamlarda bolşy ýaly, liniýalaryň hem aktiw, induktiw garşylyklary we sygym geçirijilikleri bolup, bu enjamlar hem-de iýmit çeşmesi aralygynda alyş-çalşygy bolup duran reaktiw kuwwat döreýär [72].
+Elektrik stansiýa elektrik üpjünçiligi liniýasyna birikdirilende (boş işlemede) döreýän reaktiw kuwwaty generatorlaryň sarp etmegi talap edilýär. Bu bolsa statoryň  sarymlarynyň çetki zolaklarynda magnit akymynyň ýaýramasynyň ulalmagyna, netijede, statoryň polatdan ýasalan enjamlarynyň güýçli gyzmasyna getirýär. Sinhron generatorlaryň nominal (cosφ) kuwwat koeffisiýenti 0.8-0,85 baha bilen kesgitlenýär, generatorlaryň ýüküniň peseldilmesi bolsa olaryň naprýaženiýeleriniň ýokarlanmasyna getirýär [9]. Ideal ýagdaýda, „elektrik stansiýa – elektrik üpjünçiligi liniýasy – podstansiýa“ ulgamynda elektrik energiýanyň minimal ýitgileri nukdaý nazaryndan stansiýanyň generatorlary nominal cosφ bilen işleme, liniýa boýunça reaktiw kuwwatyň goşmaça akymlarynyň bolmazlyk, sarp edijiler bolsa reaktiw kuwwaty sarp etmezlik (cosφ=1) şertlerini döretmek zerur.
+Energetiki ulgamyň aýry elektrik stansiýalarynyň kuwwatlaryny sarp ediliş merkezlerine geçirmek we bu kuwwatlary uly sarp edijileriň arasynda paýlamak üçin ýerli torlara garanda üýtgeýän toguň ýokary naprýaženiýesi, has takygy 110, 150 we 220 kW ulanylýar. Has ýokary –330 we 500 kW naprýaženiýeleri  elektrik üpjünçiligi liniýalaryndan uzakda ýerleşen uly senagat sebitlerine elektroenergiýany geçirmek, şeýle hem elektrik ulgamlaryny baglaşdyrmak we elektroenergiýanyň uly mukdaryny uzak aralyklara geçirmek üçin ulanylýar  [23].
+I bap boýunça netijeler
+Ýurduň elektrik stansiýalarynyň sebitler boýunça paýlanylyp ýerleşdirilmegi ätiýaçlyklaryny tygşytly ulanmak maksady bilen olary özara birleşdirmek zerurlygy ýüze çykýar.
+Elektrik stansiýalardan uzakda ýerleşen kuwwatly sarp edijilere elektrik energiýany az ýitgi bilen geçirmek üçin ýokary naprýaženiýeli elektrik liniýalary gurnamak zerur.
+Daşary ýurtlara elektrik energiýanyň eksporty üçin aşa ýokary naprýaženiýeli elektrik üpjünçiligi liniýasy zerur.
+Ýurdumyzyň elektrik energetika ulgamyny halkalaýyn birikdirmek üçin 500  kW naprýaženiýeli howa liniýasy amatly.
+II BAP. LINIÝA BOÝUNÇA NAPRÝAŽENIÝE ÜÝTGEMESINI HASAPLAMA USULY
+2.1. Elektrik üpjünçiligi liniýanyň induktiw garşylygy
+Elektrik üpjünçiligi liniýasynyň naprýaženiýesiniň ýokarlanmasy bilen onuň geçirijilik mümkinçiligi ýokarlanýar, şol bir kuwwat geçirilende bolsa simleriň bahasy arzanlaýar we elektroenergiýanyň ýitgileri azalýar. Ýöne,  naprýaženiýäniň ýokarlanmasy bilen liniýanyň, aýratyn hem podstansiýanyň enjamlarynyň bahasy gymmatlaýar.
+Şeýlelikde, ýerli elektrik torlaryň hasaplamasyndan tapawutlylykda, sebit ara torlarynyň  elektrik üpjünçiligi liniýalarynyň elektrik hasaplamalary diňe R we X garşylyklar däl-de, G we B geçirijilikleri hem hasaba almak bilen geçirilmeli [49].
+Aktiw R we reaktiw X garşylyklar ýaly aktiw G we reaktiw B geçirijilikler elektrik üpjünçiligi liniýasynyň ugry boýunça deňölçegli paýlanan. Ýöne, şeýle paýlanan garşylyklaryň we geçirijilikleriň täsirini takyk hasaba almak örän uzak liniýalaryň hasaplamasynda zerur. Adatça liniýany deňölçegli paýlanan däl-de, aktiw we reaktiw garşylyklaryň hem-de geçirijilikleriň toplumy görnüşinde seredilýär.
+Elektrik üpjünçiliginiň hasaplamasynda liniýanyň П-görnüşli çalşyrma shemasyny ulanmak amatly (2.1-nji surat).
+2.1-nji surat. Liniýanyň П-görnüşli çalşyrma shemasy
+Aşa ýokary naprýaženiýeli liniýanyň geçirijilik mümkinçiligini ýokarlandyrmak (reaktiw garşylygy azaltmak) we elektrik energiýasynyň täç zarýadsyzlanmasyna ýitgisini azaltmak maksady bilen fazalary «paýlamak», ýagny her fazada bir simiň ýerine biri-birinden uzak aralykda bolmadyk (~ 40 sm) liniýanyň tutuş uzynlygyna iki ýa-da üç sime bölýärler. Faza simleriň jemi kesimleri toklaryň ykdysady dykyzlygy boýunça saýlanylýar [69].
+Paýlanylan fazaly liniýalaryň induktiw garşylygy aşakdaky deňleme boýunça kesgitlenýär:
+bir faza)                               (2.1)
+bu ýerde re – bir fazanyň n simleriniň ekwiwalent radiusy :
+(2.2)
+r – bir simiň hakyky diametri, sm;
+aor – bir fazanyň simleriniň arasyndaky orta geometriki aralyk, sm;
+Dor – liniýanyň fazalarynyň oklarynyň aralygyndaky orta geometriki aralyk, sm.
+Fazasynda bir sim bolan liniýalara garanda, fazasynda  iki simli liniýalaryň induktiw garşylygy 20-21%, fazasynda üç sim bolan liniýalarda 32-33% azalýar (fazadaky simleriň kesimleri meňzeş liniýalar deňeşdirilen) [72].
+2.2. Elektrik üpjünçiligi liniýalaryň aktiw geçirijiligi
+Liniýanyň aktiw geçirijiligi izolýasiýanyň üstünden syzma toklary we simlerdäki täç zarýadsyzlanmalar sebäpli aktiw energiýanyň ýitgileri bilen düşündirilýär.
+Izolýasiýanyň üstünden syzma toklaryndan elektrik energiýanyň ýitgileri elektrik üpjünçiligi liniýasyny işe goýberip, naprýaženiýe astynda goýlanda ýüze çykýar. Bu ýitgiler howa liniýalarynda örän kiçi bolýar we olaryň döredýän aktiw geçirijiligi hem uly bolmaýar [81].
+Täç zarýadsyzlanma ýitgileri uly bolýar. Ol simleriň töweregindäki howanyň ionlaşmagy bilen bagly bolup, simiň üstündäki  elektrik meýdanynyň güýjenmesi (gradiýent) howanyň elektrik berkliginden ýokary bolanda ýüze çykýar. Bu ýagdaýda simiň üstünde elektrik zarýadlar döreýär. Köp gatlakly simleriň üstleriniň deňölçegsiz saralmagy, hapalanmagy, büdür-südürligi sebäpli zarýadsyzlanmalar ilki aýry nokatlarda döreýär. Oňa ýerli täç zarýadsyzlanmasy diýilýär. Naprýaženiýäniň ýokarlanmasy bilen täç zarýadsyzlanmasy uly meýdanlara ýaýrap, ahyrynda simiň tutuş uzynlygyny tutýar, ýagny umumy täç zarýadsyzlanmasy döreýär [72].
+2.3. Elektrik üpjünçiligi liniýalaryň reaktiw geçirijiligi we zarýad kuwwaty
+Howa liniýasynyň islendik jübüt simini, şeýle hem şol liniýanyň her simi bilen ýer (toprak) aralygyny degişli bölekleýin sygymly kondensator hökmünde seredip bolar. Liniýanyň işçi sygymy faza – faza hem faza – ýer bölekleýin sygymlardan durýar we berlen simiň zarýadynyň onuň potensialyna gatnaşygyna deň bolýar      (C = Q/U). Işçi sygym simiň diametrine, olaryň biri-birine görä ýerleşişine, aralygyna we gurşawynyň dielektriki syzdyryjylygyna bagly bolýar.
+Howa liniýalarynyň işçi sygymy kesgitlenende simiň sygymyna elektrik üpjünçiligi liniýalarynyň goňşy zynjyrlarynyň we ýyldyrymdan goraýjy troslaryň täsirini hasaba almaýarlar. Bu hasaba alynmadyk rugsat berilmeler iň çylşyrymly ýagdaýda hem 5%-den geçmeýär [72].
+Elektrik torlarynyň praktiki hasaplamalarynda her fazada  üç simli üçfaza liniýalaryň işçi sygymyny:
+(2.3)
+bilen kesgitleýärler.
+Bu ýerde Dor – simleriň arasyndaky orta geometriki uzaklyk;
+re – fazadaky simleriň ekwiwalent daşky radiusy.
+50 Hz ýygylygy bolan üýtgeýän tokda c0  sygymly howa liniýasynyň reaktiw (sygym) geçirijiligi:
+(2.4)
+Tutuş liniýanyň sygym geçirijiligi:  B = b0l (Om-1).
+Liniýa goýlan üýtgeýän naprýaženiýäniň täsirinde liniýanyň sygymynda üýtgeýän elektrik meýdany döreýär we elektrik zarýadlarynyň süýşürilmesi bolup geçýär, ýagny reaktiw üýtgeýän tok döreýär. Bu toga liniýanyň sygym ýa-da zarýad togy diýilýär.
+Deňölçegli paýlanan sygymda (b0 = const.) liniýanyň uzynlyk birliginde sygym togunyň ululygy liniýanyň her nokadyndaky naprýaženiýäniň ululygyna bagly. Ýüküň togy sebäpli naprýaženiýäniň peselmesi liniýanyň uzynlygy boýunça  ululygy hem-de fazasy boýunça üýtgeýänligi sebäpli, sygym togy hem üýtgeýär. Ýöne, praktiki hasaplamalarda bu ýagdaýy hasaba almaýarlar we uzynlyk birliginde sygym togy kesgitlenende naprýaženiýäniň hakyky bahasynyň ýerine liniýanyň orta işçi ýa-da nominal naprýaženiýesi ulanylýar [78]:
+(A/km).                                        (2.5)
+Bu ýerde Un— geçirmekligiň nominal naprýaženiýesi.
+Sygym togy 2.2-nji suratdan görnüşi ýaly, liniýanyň uzynlygyna  baglylykda onuň ugry boýunça ahyryndan başyna çenli üýtgeýär. Ýöne, liniýanyň П-görnüşli çalşyrma shemasynda liniýanyň hemme geçirijiligi shemanyň uçlarynda şertli jemlenen diýip kabul edilen, şeýlelikde, aktiw we induktiw garşylyklardan geçýän jemleýji tok ululygy we fazasy boýunça üýtgewsiz galar.
+IB
+U1                                                                         U2
+Ib0                  Ib0                   Ib0                       Ib0
+IB
+0            Liniýanyň uzynlygy                        l
+2.2-nji surat. Liniýanyň uzynlygy boýunça sygym togunyň ululygynyň üýtgemesi
+Çalşyrma shemanyň B/2 geçirijiligi bilen aňladylýan tutuş liniýanyň zarýad sygym toguny liniýanyň başyndaky we ahyryndaky naprýaženiýeler bilen kesgitlenýän iki toklaryň jemi ýaly tapylýar:
+(2.6)
+ýa-da liniýanyň nominal naprýaženiýesi boýunça takmynan:
+(2.7)
+ýagny bu ýagdaýda:
+.                                                     (2.8)
+Deňlemelerden görnüşi ýaly, sygym togunyň ululygy liniýanyň naprýaženiýesine, uzynlygyna we udel geçirijiligine göni bagly. Aşa ýokary naprýaženiýeli liniýalar üçin  Dor uly bolýanlygy sebäpli, udel geçirijilik kiçi bolmaly. Ýöne, Dor/re logarifma belgisiniň aşagynda bolany üçin we liniýanyň naprýaženiýesiniň hem-de geçirijiliginiň ýokarlanmasy bilen simleriň kesimleriniň hem ulalýandygy sebäpli, dürli naprýaženiýeli liniýalaryň udel geçirijiliginiň tapawudy uly bolmaýar. Diýmek, liniýanyň sygym togunyň ululygy, esasan naprýaženiýesi we uzynlygy bilen kesgitlenýär.
+Ýüke berilýän doly kuwwat aktiw we reaktiw düzüjiden durýar [26]:
+(2.9)
+Aktiw we reaktiw kuwwatlary elektrik üpjünçiligi liniýasynyň (Pl, Ql) kuwwat ýitgilerine we ýükde sarp edilýän (Pý, Qý) kuwwatlara bölüp bolar:
+(2.10)
+Ýüke berilýän iň uly aktiw kuwwat . ýagdaýda ýüze çykýar. Liniýanyň Pl aktiw kuwwat ýitgisi geçirijiniň häsiýetine, daşky gurşawyň şertine we ş.m. bagly bolan liniýanyň Rl aktiw kuwwatyna garaşly. Liniýanyň garşylygy garaşsyz ululyk diýip kabul edilýär. Onda geçirilýän aktiw kuwwatyň mukdaryny köpeltmek üçin ýükde sarp edilýän reaktiw kuwwatyň azaldylmagy, şeýle hem Xl reaktiw garşylyk bilen döredilýän liniýanyň reaktiw kuwwatyny azaltmak zerurlygy döreýär.
+U2 naprýaženiýede ýüküň doly kuwwaty sarp etmesinde aktiw kuwwatyň ýitgisi döreýär:
+(2.11)
+Kesgitlemeden görnüşi ýaly, elektrik üpjünçiligi liniýasyndaky aktiw kuwwatyň ýitgileri ýüke berilýän aktiw we reaktiw kuwwatlara bagly. Eger, ýük Pl = const hemişelik aktiw kuwwaty sarp edýän bolsa, ýüke berilýän aktiw kuwwaty indiki görnüşde otnositel birliklerde aňladyp bolar:
+(2.12)
+Bu ýerde P – energoulgamyň girişindäki aktiw kuwwat.
+Ýükde sarp edilýän aktiw we reaktiw kuwwatlaryň arasyndaky gatnaşyk tok we naprýaženiýäniň arasyndaky  burç süýşme bilen kesgitlenýär:
+(2.13)
+Ýükde sarp edilýän reaktiw kuwwat bilen bagly liniýanyň kuwwat ýitgileri kuwwat koeffisiýentiniň üstünden aňladyp bolar:
+(2.14)
+Häzirki wagtda dünýä ýurtlarynyň käbirinde reaktiw energiýanyň sarp edilmesiniň ölçegi hökmünde aktiw kuwwatyň doly kuwwata gatnaşygy bilen kesgitlenýän (cosφ) ulanylýar. Ýöne, reaktiw energiýanyň kesgitlenmesinde reaktiw kuwwatyň aktiw kuwwata gatnaşygynyň  koeffisiýenti ulanylsa takyklyk has ýokary bolýar [74]. (2.1-nji tablisa).
+2.1-nji tablisa
+Kuwwat koeffisiýentleriniň gatnaşygy
+cos φ
+1.0
+0.99
+0.97
+0.95
+0.94
+0.92
+0.9
+0.87
+0.85
+0.8
+0.7
+0.5
+0.316
+tg φ
+0.0
+0.14
+0.25
+0.33
+0.36
+0.43
+0.484
+0.55
+0.60
+0.75
+1.02
+1.73
+3.016
+RK,%
+0.0
+14
+25
+33
+36
+43
+48.4
+55
+60
+75
+102
+173
+301.6
+Ýüke berilýän aktiw kuwwat ýükdäki naprýaženiýä baglylygy sebäpli, liniýanyň aktiw Rl we reaktiw Xl garşylyklarynda döreýän naprýaženiýe ýitgilerini hem hasaplamaly. Liniýanyň bölegindäki  ΔU naprýaženiýe ýitgileri [78]:
+(2.15)
+Bu ýerde U2 – liniýanyň ahyryndaky naprýaženiýe. Onda liniýanyň başyndaky naprýaženiýe:
+(2.16)
+Ýüke berilýän kuwwat:
+(2.17)
+we   çalyşyp:
+(2.18)
+Deňlemeden aşakdaky şertleriň biriniň ýerine ýetmesinde ýüke berilýän kuwwatyň maksimal boljagy görünýär:
+Ýükde sarp edilýän   reaktiw kuwwat doly kompensirlenende mümkin bolan ;
+Liniýanyň Xl=0 reaktiw garşylygy doly kompensirlenende mümkin bolan
+Onda maksimal geçirilýän kuwwat [74]:
+(2.19)
+Standarta baglylykda toruň düwünindäki naprýaženiýäniň ýokary üýtgemesi ±10% geçmeli däl. Onda liniýanyň maksimal rugsat berlen iş düzgünleri   we elektrik üpjünçiligi liniýasynda naprýaženiýe ýitgileri  bolanda alyp bolar. Şeýle şertlerde maksimal geçirilýän kuwwat:
+(2.20)
+bahalarynyň dürli wariantlarynda geçirilýän kuwwatyň mümkin bolan üýtgemelerine seredeliň.
+Ýokarky kesgitlemede geçirilýän kuwwatyň maksimal bahasyna gabat geljek  =1 kabul edýäris. Onda  bahalara baglylykda ýüke geçirilýän aktiw kuwwatyň ülüşi:
+(2.21)
+2.3-nji suratda elektrik üpjünçiligi liniýasynyň tangens burçuna we ýüküň tangens burçuna görä, otnositel birliklerde liniýanyň geçirijilik mümkinçilikleriniň häsiýetnamalary görkezilen.
+2.3-nji surat. Elektrik üpjünçiligi liniýasynyň geçirijilik mümkinçiliginiň liniýanyň we ýüküň tangens burçlaryna baglylygy
+Grafikler ýüküň we liniýanyň ululyklarynyň üýtgeme çägini hakyky bahasy bilen gatnaşykda  kabul etmeli.
+Grafiklerden görnüşi ýaly  uly bahalarda ýüke geçirilýän kuwwat liniýanyň geçirijilik mümkinçiligine garanda 3 esse az bolup biler. Şol sebäpli kompensirleýji gurluşlary ulanmak wajyp bolup durýar.
+2.4. Elektrik üpjünçiligi liniýasynyň wektor diagrammasy
+Elektrik üpjünçiligi liniýasynyň toklarynyň we naprýaženiýeleriniň gatnaşyklaryny wektor diagrammanyň kömegi bilen seljermek amatly. Kadaly şertlerde täç zarýadsyzlanmasyna ýitgiler ýok diýip hasap edip, elektrik üpjünçiligi liniýasynyň hasaplamasy üçin П-görnüşli çalşyrma shemasyny (2.1-nji surat) ulanýar.
+Shemada R we X – tutuş liniýanyň aktiw we induktiw garşylygy;
+B – liniýanyň reaktiw sygym geçirijiligi;
+IB1  we IB2 – liniýanyň uçlaryndaky geçirijilige degişli liniýanyň başyndaky we ahyryndaky sygym zarýad toklary;
+U2, I2 we cosφ – liniýanyň ahyryndaky berlen naprýaženiýe, ýüküň togy we kuwwat koeffisiýenti.
+Liniýanyň başyndaky naprýaženiýäni, togy we kuwwat koeffisiýentini kesgitlemek talap edilende, meseläni 2.4-nji suratda görkezilen çalşyrma shemasynyň  toklarynyň we faza naprýaženiýeleriniň wektor diagrammasyny gurup, grafiki çözülýär [69].
+Liniýanyň ahyryndaky Uf2 faza naprýaženiýesi hakyky ululyklaryň okunda goýulýar. Ýüküň I2 toguny 0 nokatdan Uf2 naprýaženiýäniň wektoryna berlen φ burç bilen goýulýar. Liniýanyň ahyrynyň sygym geçirijiliginiň zarýad togunyň wektory      Uf2 naprýaženiýäniň wektoryndan  900 öňe gidýär, diýmek, hyýaly bahalaryň položitel ugry bilen gabat geler.
+2.4-nji surat. Doly ýükli elektrik üpjünçiligi liniýasynyň wektor diagrammasy
+R we X garşylyklaryň üstünden akýan liniýanyň togy ýüküň  we liniýanyň ahyrynyň geçirijiliginiň toguny geometriki goşmak bilen kesgitlener:
+(2.22)
+Diagrammadan görnüşi ýaly, ýüküň togunyň induktiw düzüjisiniň uly bolmagynda liniýanyň togy ululygy boýunça ýüküň I2 doly togundan kiçi bolar. Onuň sebäbi, liniýanyň ahyrynyň geçirijiliginiň sygym togy ýüküň togy bilen liniýadan geçip,  liniýadaky ýüküň togunyň induktiw düzüjisiniň degişli ululygyny kompensirleýär, diýmek, ýüküň togunyň bu bölegini liniýadan geçirmekden halas edýär.
+Şeýlelikde, çalşyrma shemasyndaky liniýanyň sygymyna diňe reaktiw sygym kuwwatynyň sarp edijisi hökmünde seredilmän, berlen nokada birikdirilen şol ululykdaky reaktiw kuwwatyň generatory we bu kuwwaty liniýa hem-de ýüke berýän gurluş hökmünde seredip bolar.
+Uf1 naprýaženiýe liniýanyň ahyryndaky Uf2 naprýaženiýäniň wektorynyň we liniýanyň R we X garşylygyndaky IL tok bilen döredilen ΔUf naprýaženiýe peselmesiniň wektorynyň geometriki jemi ýaly kesgitlener, ýagny:
+Uf1 = Uf2 + ΔUf                                               (2.23)
+Bu ýerde
+ΔUf = IL(R +jX) = (IB2+ I2)(R +jX)= IB2(R +jX) +I2 (R + jX) = ΔUf0 + ΔUf2   (2.24)
+deňlemeden görnüşi ýaly, ýükli liniýanyň naprýaženiýesiniň doly peselmesi, IB2 toguň döredýän liniýanyň boş işlemesindäki ΔUf0 naprýaženiýäniň peselmesinden we I2 ýüküň togunyň ΔUf2 naprýaženiýe peselmesinden jemlenýär.
+Grafiki çözmeklige geçip (2.4-nji surat), ilki IB2 tokdan liniýanyň boş işlemesinde liniýanyň naprýaženiýe peselmesi kesgitlenýär we soňra alnan netijä ondaky ýüküň I2 togunyň naprýaženiýe peselmesini geometriki goşulýar.
+Uf2 wektoryň ahyrynda IB2 toguň aktiw we induktiw garşylykdaky naprýaženiýäniň peselmesiniň abç üçburçlugy gurulýar. aç naprýaženiýäniň doly peselmesiniň wektoryny Uf2 wektor bilen geometriki goşup, boş işlemede liniýanyň başyndaky Uf01 naprýaženiýe alynýar. Soňra, bu wektoryň ahyryna I2 ýüküň togundan R we X garşylyklarda çde naprýaženiýe peselmesiniň üçburçlugynyň wektoryny gurup, ýükde liniýanyň başyndaky başlangyç naprýaženiýäniň Uf1 wektory alynýar.
+Şeýlelikde, If  tokdan R we X garşylyklarda  naprýaženiýäniň doly peselmesiniň wektory ae deň bolar, onuň uzaboýna we keseligine düzüjileri degişlilikde  ∆Uf  = af we σUf=ef bolar.
+Liniýanyň başyndaky I1 başlangyç toguň wektoryny Il wektory we 0 nokatdan  Uf1 naprýaženiýäniň wektoryna perpendikulýar  alnan  IB1=Uf1  B/2 sygym toguň wektory bilen geometriki jemlemek bilen tapylýar. Uf1 we I1 wektorlaryň  arasyndaky başlangyç φ1 faza süýşmesi diagrammada görkezilen.
+2.4-nji suratdaky wektor diagrammadan görnüşi ýaly, IB2 sygym togy liniýanyň naprýaženiýe peselmesiniň  uzaboýuna düzüjisini ac ululyga  kiçeldýär we keseligine düzüjisini fb ululyga ulaldýar. Onuň netijesinde liniýada naprýaženiýäniň ýitgileri kiçelýär we liniýanyň başyndaky we ahyryndaky naprýaženiýeleriniň we fazalarynyň  arasyndaky süýşmeleri ulalýar.
+Birinji netije – naprýaženiýäniň ýitgisiniň azalmasy liniýanyň iş režimine, aýratyn hem uly we orta ýüklerde oňaýly täsir edýär, ol liniýanyň uçlarynda  naprýaženiýäni kadaly saklamaga ýardam edýär. Käbir kiçi ýüklerde ýüküň I2 togy bilen döredilýän liniýanyň naprýäženiýesiniň ýitgisi liniýanyň IB2 sygym togundan  döreýän naprýaženiýäniň otrisatel ýitgisi bilen doly kompensirlener. Bu ýagdaýda kuwwatyň geçirilmegi liniýanyň başyndaky we ahyryndaky naprýaženiýeleriniň deňliginde geçer (2.5-nji surat ).
+2.5-nji surat . Naprýaženiýe ýitgileri kompensirlenen liniýanyň wektor  diagrammasy
+Ýüküň ýene peselmesinde  IB2 tokdan naprýaženiýäniň otrisatel ýitgisi ýüküň togunyň naprýaženiýe ýitgilerinden uly bolar, şonuň üçin liniýanyň başyndaky naprýaženiýe ahyryndakyndan kiçi bolar (Uf1<Uf2).
+Liniýanyň boş işlemesinde (I2=0)  IB2 sygym togundan naprýaženiýäniň diňe otrisatel ýitgisi bolar, liniýanyň ahyryndaky naprýaženiýe başyndakydan ad~al ululyga – liniýanyň induktiw garşylygynda döredilen naprýaženiýäniň ýitgisiniň ululygyna ýokary bolar (2.6-njy surat).
+2.6-njy surat. Liniýanyň boş işlemesinde wektor diagramma
+Liniýanyň sygymy bilen döredilýän reaktiw kuwwat stansiýanyň generatorlaryna tarap ugrukdyrylyp, elektrik stansiýanyň şinalaryna birikdirilen generatorlaryň we torlaryň naprýaženiýesini ýokarlandyrýar.
+Bu aýdylanlardan görnüşi yaly, uly we orta ýüklerde sygym togy položitel faktor bolup, kiçi ýüklerde we boş işlemede ters täsir edip biler. Mysal üçin, ýükler birden aýrylanda ýokary naprýaženiýeli uzyn liniýalarda liniýanyň ahyryndaky naprýaženiýe kabul ediji bekediň enjamlarynyň, izolýasiýasynyň hasaplanmadyk ululygyna ýetip biler. Şonuň üçin liniýanyň sygymyny kompensirleme usullaryny göz öňüne tutmaly [81].
+II bap boýunça netijeler
+Sarp edijileriň kuwwatynyň ýokarlanmasy energetiki ulgamyň düzüm bölegi bolup durýan geçiriji liniýalaryň kuwwatynyň ýokarlanmasyny talap edýär.
+Liniýanyň reaktiw garşylyklary geçirilýän kuwwatlaryň ýitgileriniň ýokarlanmagyna getirýär.
+Energiýa ýitgilerini, naprýaženiýäniň üýtgemesini azaltmak üçin goşmaça çäreler göz öňüne tutulmaly.
+III BAP. 500 KW NAPRÝAŽENIÝELI LINIÝALARDA REAKTIW KUWWATYŇ SAZLANYLYŞY
+3.1. Elektrik üpjünçiligi liniýasynyň shemasy we esasy ululyklary
+Işde L-511 liniýanyň dürli iş düzgünlerde geçirijilik mümkinçiligi we energiýa ýitgileriniň ululyklarynyň hasaplamasy geçirilýär.
+271 км     L -511
+Mary DES-nin 500 кW  p/st.
+3.1-nji surat. L-511 we L-512 elektrik geçiriji howa liniýalaryň prinsipial shemasy
+Mary DES-i bilen „Serdar“ podstansiýasyny birikdirýän  L-511 liniýanyň uzynlygy 271 km. Seredilýän liniýanyň naprýaženiýesini kadaly saklamak üçin ol uzynlygy 100 km deň bolan „Serdar“ podstansiýasy bilen „Garaköl“ podstansiýasynyň aralygyndaky L-512  liniýa baglaşdyrylan (3.1-nji surat). Häzirki döwürde „Serdar“  podstansiýasyndan sarp edijilere elektrik energiýasy 220 kW liniýa bilen paýlanylyp, „Garaköl“ podstansiýasy bilen aralykdaky liniýa naprýaženiýe astynda saklanylýar.
+L-511 bilen L-512 liniýalary umumy bir ulgam diýip kabul edýäris we kuwwatlary hasaplamak üçin Π-görnüşli çalşyrma shemasyny peýdalanýarys. (2.1-nji surata seret).
+Seredilýän liniýanyň  1 kilometriniň aktiw, induktiw garşylyklary we sygym geçirijilikleri degişlilikde : [9]
+Aktiw garşylygy       r0 = 0,034 Om/ km;
+Induktiw garşylygy   x0 = 0.31 Om/ km;
+Sygym geçirijiligi     b0 = 3,97*10-6  1/ (Om km).
+Tutuş liniýa üçin aktiw we induktiw garşylyklary hem-de sygym geçirijilikleri degişlilikde:
+R = r0 l = 0.034*371=12.64 Om.
+X = x0 l =0.31*371 =115.01 Om.
+B = b0 l = 3.97*10-6*371 =14.7*10-4Om-1.
+Elektrik geçiriji howa liniýalaryň aktiw we induktiw häsiýetli reaktiw garşylyklaryndaky ýitgileri geçirilýän toga bagly bolýar. Liniýanyň sygym häsiýetli reaktiw kuwwaty [9]:
+Mwar                              (3.1)
+Calşyrma shemasyndan görnüşi ýaly, sygym geçirijiligi jemlenen görnüşde hasaba almak mümkin we liniýanyň başyndaky we ahyryndaky reaktiw kuwwatlar:
+(3.2)
+ýagny, liniýanyň her tarapyna 183,5 Mwar reaktiw kuwwat jemlenýär diýip hasaplanylýar.
+3.2. Liniýanyň boş iş düzgüninde reaktiw energiýanyň
+sazlanylmadyk ýagdaýy
+Seredilýän ýagdaý üçin liniýanyň ahyryndaky kuwwat:
+(3.3)
+Şol ýagdaýda liniýanyň  başyndaky kuwwat:
+(3.4)
+(3.5)
+(3.6)
+Bu ýerde ΔP we ΔQL— boş iş düzgüninde liniýanyň aktiw we induktiw häsiýetli reaktiw garşylyklardaky energiýanyň ýitgileri (ýagny, shemanyň ahyryndaky QB2 reaktiw kuwwatyň stansiýanyň generatorlarynyň induktiw garşylyklary bilen energiýa çalşygynyň netijesinde döreýän ýitgiler). Boş iş düzgüninde ΔP we ΔQL ýitgileriň ululyklarynyň QB2 sygym häsiýetli reaktiw kuwwatyň mukdaryndan kiçi (ΔP<< QB2 >> ΔQL) bolýandygy sebäpli, olar  hasaba alynmasa hem bolýar. Şeýlelikde, liniýanyň başyndaky kuwwat:
+Netijede, elektrik stansiýanyň şinasyndaky kuwwat liniýadaky energiýa çalşygynyň we onuň başyndaky sygym häsiýetli reaktiw kuwwatlaryň jemine deňdir:
+Hasaplamada elektrik stansiýadan liniýa berilýän naprýaženiýe 500 kW diýip kabul edýäris we liniýanyň  ahyryndaky naprýaženiýäni kesgitleýäris. Bu ýagdaýda:
+(3.7)
+Hasaplamadan görnüşi ýaly, liniýanyň ahyryndaky naprýaženiýe elektrik stansiýadan liniýa berilýän nominal naprýaženiýeden ≈ 8,5% ýokary bolýar.     Standart boýunça 500 kW naprýaženiýeli liniýalardaky enjamlaryň izolýasiýasy  525 kW naprýaženiýä hasaplanandyr [78]. Hasaplamadan alnan netijelerden görnüşi ýaly, bu naprýaženiýe enjamlar üçin howpludyr. Liniýanyň boş iş režiminiň naprýaženiýeleriniň wektor diagrammasy 3.2-nji suratda görkezilen.
++j
+QB2
+900         U1                         UL/
+Ur/
+U2
+-j
+3.2-nji surat. Liniýanyň naprýaženiýeleriniň wektor diagrammasy
+(3.8)
+L-511 liniýanyň ahyrynda sygym häsiýetli reaktiw kuwwaty kompensirleýji gurluşyň ýoklugy sebäpli, liniýanyň boş iş düzgüninde QB1 + QB2 reaktiw kuwwatlar elektrik stansiýanyň şinalaryna düşýär. Elektrik geçiriji liniýanyň şeýle optimal däl iş düzgüniniň otrisatel netijeleri aşakdakylardan ybarat:
+1)  sygym toklary stansiýanyň sinhron generatorlarynyň esasy magnit meýdanyny güýçlendirýär [81]. Bu hadysa öz gezeginde generatorlaryň we transformatorlaryň izolýasiýasyna täsir edýär;
+2) elektroenergiýanyň goşmaça uly ýitgileri döreýär;
+3) elektrik torlarynda deňagramlaşdyrylmagy talap edilýän reaktiw  kuwwat
+ýokarlanýar;
+4) enjamlaryň iş ygtybarlylygyny peseldýän  naprýaženiýer ýüze çykýar.
+3.3. Boş iş düzgüninde liniýanyň başlanýan ýerinde induktiwligi sazlanylmaýan reaktor ýerleşdirilen ýagdaýy
+Reaktoryň ululyklary:
+РОДЦ- 60000/500 birfaza, ýagly şuntirleýji, ýagy mejbury sirkulirlenýän [52].
+Tehniki maglumatlary:
+Nominal naprýaženiýesi                                               525000 W
+Nominal togy                                                                200 A
+Ýygylygy                                                                      50 Hz
+Nominal naprýaženiýedäki kuwwaty                            60000 kWA
+Nominal naprýaženiýedäki kuwwat ýitgisi                   205 kWt.
+Başlangyjynda reaktor ýerleşdirilen liniýanyň çalşyrma shemasy 3.3-nji suratda görkezilen.
+3.3-nji surat. Başlangyjynda reaktor ýerleşdirilen liniýanyň
+çalşyrma shemasy
+Seredilýän ýagdaýda stansiýanyň generatorlarynyň şinalaryna düşýän kuwwat:
+Bu reaktiw kuwwatyň belli bir bölegi stansiýadaky generatorlaryň we transformatorlaryň induktiw häsiýetli reaktiw kuwwatlary bilen kompensirlenýär. Galan bölegi energetiki ulgamyň durnuklylygyna oňaýsyz täsir edýär.
+3.4. Boş iş düzgüninde liniýanyň iki tarapynda hem induktiwligi sazlanylmaýan reaktor ýerleşdirilen ýagdaýy
+Sazlanylmaýan reaktorlaryň ikisi hem РОДЦ–60000/500 diýip kabul edýäris. Seredilýän ýagdaýyň çalşyrma shemasy 3.4-nji suratda görkezilen.
+3.4-nji surat. Liniýanyň çalşyrma shemasy
+Liniýanyň boş iş düzgüninde generatoryň şinalaryna düşýän kuwwat:
+(3.9)
+ýagny bu ýagdaýda reaktorlar liniýanyň sygym häsiýetli reaktiw kuwwatyny doly kompensirleýär. Induktiw we sygym häsiýetli reaktiw kuwwatlaryň özara deň bolan ýagdaýynda liniýa generatordan hiç hili kuwwat almaýar. Kuwwatlaryň akymynyň bolmadyk ýagdaýynda liniýanyň başyndaky we ahyryndaky naprýaženiýeler özara deň bolýar.
+3.5. L-511 liniýanyň ahyryndaky „Serdar“ podstansiýasyndan Pp aktiw kuwwaty kabul edýän, L-512 liniýa bolsa diňe naprýaženiýäni saklamak üçin ulanylýan, shemanyň iki tarapynda hem kompensirleýji reaktor bolan ýagdaýynda elektrik stansiýa düşýän ýüküň hasaplanylyşy
+Mary DES-niň dispetçer maglumatlarynyň uzak wagtyň dowamynda seljerilmesi liniýa köplenç Lebap welaýatynyň sarp edijilerine kiçi kuwwatlary geçirmek üçin ulanylýandygyny görkezdi. Bu ýagdaý üçin çalşyrma shemasy     3.5-nji suratda görkezilen.
+3.5-nji surat. Aralykda ýükli liniýanyň çalşyrma shemasy
+Liniýanyň ululyklary degişlilikde:
+R1 = r0 l1 = 0,034*271 =9,21 Om.
+X1 = x0l1 = 0.31*271 = 84.01 Om.
+R2 = r0l2 = 0.034*100 = 3.4 Om.
+X2 = x0l2 = 0.31*100= 31 Om.
+Bu ýerde: l1 – elektrik stansiýa bilen “Serdar” podstansiýanyň (271 km) aralygy; l2 – “Serdar” we “Garaköl” podstansiýalaryň (100 km) aralygy;  R1 we Χ1 – degişlilikde l1 liniýanyň aktiw we reaktiw garşylyklary; R2 we Χ2 – degişlilikde l2 liniýanyň aktiw we reaktiw garşylyklary.
+l2 liniýanyň ahyryndaky kuwwat:
+Bu liniýadaky kuwwat ýitgileri:
+ΔP2 we ΔQ2 ýitgileriň san bahasynyň l2 liniýadaky QB2 sygym häsiýetli reaktiw kuwwatyň mukdaryndan (ΔP2<<QB2>>ΔQ2) kiçi bolýanlygy sebäpli, olary hasaba almaýarys. Netijede, QB2 kuwwat „Serdar“ podstansiýasyndan sarp edýän kuwwatynyň üstüne goşulýar. Meselem, „Serdar“ podstansiýasyndan 150 MWt aktiw kuwwat (cosφ=1) sarp edilende, l1 liniýanyň başyndaky kuwwat:
+Bu liniýadaky kuwwat ýitgileri:
+Liniýanyň başyndaky kuwwat onuň ahyryndaky kuwwat bilen liniýadaky ýitgileriň jemine deňdir:
+Elektrik stansiýanyň şinalaryndaky kuwwat liniýadan geçirilýän kuwwatyň, liniýanyň sygym häsiýetli reaktiw kuwwatynyň we reaktoryň kompensirleýji kuwwatynyň jemine deňdir:
+Şeýle hasaplamalary „Serdar“ podstansiýadan kabul edilýän kuwwat  P2 = 400 MWt-a deň bolan ýagdaýy üçin hasaplaýarys. l1 liniýanyň başyndaky kuwwat:
+Liniýadaky kuwwat ýitgiler:
+Seredilýän ýagdaý üçin liniýanyň başyndaky kuwwat:
+Elektrik stansiýanyň şinalaryndaky kuwwat:
+3.1-nji tablisa
+cosφ=1,0 bolanda ýitgileriň sarp edilýän kuwwata baglylygy
+P, MWT
+S2, MWA
+ΔP, MWt
+ΔQ, MWA
+S1, MWA
+S1/, MWA
+50
+50-j3.75
+0.1
+0,8
+50.1-j2.95
+50.1-j6,7
+100
+100-j3.75
+0.4
+3,4
+100.4-j0.35
+100.4-j4,1
+150
+150-j3.75
+0,8
+7,6
+150,8+j3,85
+150,8+j0,1
+200
+200-j3.75
+1,47
+13,45
+201,47+j9,7
+201,47+j5,95
+300
+300-j3.75
+3,32
+30,25
+303,32+j26,5
+303,32+j22,75
+400
+400-j3.75
+5,9
+53,75
+405,9+j50,02
+405,02+j46,27
+Seredilýän Pp kuwwatyň dürli bahalary üçin liniýanyň başyndaky we ahyryndaky kuwwatlaryň hem-de liniýada ýüze çykýan ýitgileriň san bahalary
+3.1-nji tablisada, onuň grafigi 3.6-njy suratda (1-nji egri) görkezilen.
+3.6-njy surat. Liniýanyň P=f(Q) gatnaşyklar grafigi
+Sarp edijiniň kuwwat koeffisiýenti (cosφ=0,8) bolan ýagdaýynda «Serdar» podstansiýasynyň şinalaryndaky kuwwat:
+Pp = 150 MWt           Qp= 112,5 Mwar
+Liniýadaky kuwwat ýitgileri:
+Seredilýän ýagdaý üçin liniýanyň başyndaky kuwwat:
+Elektrik stansiýanyň şinalaryndaky kuwwat:
+Kuwwat koeffisiýent (cosφ=0,8) bolanda  Pp kuwwatyň dürli bahalary üçin liniýanyň başyndaky we ahyryndaky kuwwatlaryň hem-de liniýada ýüze çykýan ýitgileriň san bahalary 3.2-nji tablisada, onuň grafigi 3.6-njy suratda (2-nji egri) görkezilen.
+3.2-nji tablisa
+cosφ=0,8 bolanda ýitgileriň sarp edilýän kuwwata baglylygy
+P, MWT
+Q, Mwar
+S2,
+MWA
+ΔP, MWt
+ΔQ, MWA
+S1,
+MWA
+S1/,
+MWA
+50
+37,5
+50+j33,45
+0.13
+1,22
+50.13+j34,67
+50.13+j30,92
+100
+75
+100+j71,25
+0.55
+5,1
+100.55+j76,35
+100.55+j72,6
+150
+112,5
+150+j108,75
+1,26
+11,53
+151,26+j120,28
+151,26+j123,03
+200
+150
+200+j146,25
+2,26
+20,63
+202,26+j166,88
+202,26+j163,13
+300
+225
+300+j221,25
+5,1
+46,69
+305,1+j267,94
+305,1+j264,19
+400
+223,6
+400+j219,85
+9,15
+83,45
+409,15+j303,3
+409,15+j299,25
+Tablisalardan we grafiklerden görnüşi ýaly, L-511 liniýada ulanylýan sazlanylmaýan ýagly şuntirleýji reaktor  doly ýüklenilmedik liniýanyň sygym reaktiw kuwwatyny kompensirleýär, aşa naprýaženiýeleri we liniýanyň öçürijileriniň awtomatiki täzeden işe goýbermelerinde polýus kontaktlarynyň arasynda ýüze çykýan dugany peseldýär [43]. Ýöne, howaly öçürijileriň kommutirleme ätiýaçlygynyň sanynyň azlygy sebäpli, sazlanylmaýan şuntirleýji reaktor liniýadaky geçirilýän kuwwatyň üýtgäp durmagynda zerur talaby ödänok. Şeýlelikde, alnan netijelerden görnüşi ýaly (3.6-njy surat),  bu reaktorlar ýüküň häsiýetiniň we ululygynyň üýtgäp durmagynda reaktiw kuwwatlary doly kompensirläp bilmeýär.
+Eger-de, ulanylýan reaktoryň induktiwligi sygym häsiýetli reaktiw kuwwatyň mukdaryna laýyklykda awtomatiki sazlanylsa, ýokarda agzalan meseleleriň oňyn çözülmegine getirer. Meselem, MDES-iň şinasyna birikdirilen reaktoryň induktiwligi sazlanylan ýagdaýynda, liniýadan uly aktiw kuwwat geçirilende, generatorlaryň kuwwat koeffisiýentiniň (cosφ≈1,0) takmynan bire deň (3.2-nji tablisa, 3.6-njy surat 2-nji egri) işlemegi üçin reaktoryň kuwwaty 50 Mwar-a çenli  azaldylsa ýeterlik bolardy.
+Indi, L-512 (Mary DES – Serdar podstansiýasy)  liniýanyň umumy shemadan bölünen ýagdaýyna seredeliň. Seredilýän ýagdaý üçin liniýanyň çalşyrma shemasy 3.3-nji suratda görkezilen.  Shemanyň ululyklary l1 liniýanyň aktiw we induktiw garşylyklaryna deň. Liniýanyň sygym geçirijiligi:
+B = b0 l = 3.97*10-6*271 =10,6*10-4Om-1.
+Calşyrma shemasyndan görnüşi ýaly, liniýanyň başyndaky we ahyryndaky  reaktiw kuwwatlar:
+Liniýanyň boş iş düzgüninde reaktoryň reaktiw energiýasynyň sazlanmadyk ýagdaýynda liniýanyň ahyryndaky kuwwat:
+Şol ýagdaýda liniýanyň  başyndaky kuwwat:
+Bu ýerde ΔP we ΔQL – boş iş düzgüninde liniýanyň aktiw we induktiw häsiýetli reaktiw garşylyklardaky energiýanyň ýitgileri. Boş iş düzgüninde ΔP we ΔQL ýitgileriň ululyklarynyň QB2 sygym häsiýetli reaktiw kuwwatyň mukdaryndan kiçi (ΔP<< QB2 >> ΔQL) bolýanlygy sebäpli, olar  hasaba alynmaýar. Şeýlelikde,   liniýanyň başyndaky kuwwat:
+Netijede, elektrik stansiýanyň şinasyndaky kuwwat:
+Elektrik stansiýanyň şinasyndaky sazlanylmaýan reaktoryň kuwwatyny         180 Mwar deň diýip hasaba alnanda şina düşýän kuwwat:
+Alnan netijeden görnüşi ýaly, L-511 liniýanyň boş iş düzgüninde, onuň başynda sazlanylmaýan reaktor (Qr= const) ulanylanda 85 Mwar sygym häsiýetli reaktiw kuwwaty generatorlar kompensirlemeli bolýar.
+Boş iş düzgüninde liniýanyň ahyryndaky naprýaženiýe:
+L-511 liniýanyň ahyryndaky „Serdar“ podstansiýasynda sygym häsiýetli (QB2=132,5 Mwar) reaktiw kuwwaty sazlanylýan reaktor (QLr-war)  bilen kompensirlenen ýagdaýynda elektrik stansiýanyň şinalaryna düşýän kuwwat:
+Hasaplamadan görnüşi ýaly,  generatorlar induktiw häsiýetli 47,5 Mwar reaktiw kuwwaty kompensirlemeli bolýar. Seredilen ýagdaýda liniýanyň başyndaky we ahyryndaky naprýaženiýeler özara deňdir.
+„Serdar“ podstansiýasyndan 150 MWt aktiw kuwwat (cosφ=1) sarp edilen ýagdaýynda, liniýanyň ahyryndaky kuwwat:
+Bu liniýadaky kuwwat ýitgileri:
+Liniýanyň başyndaky kuwwat:
+MWA
+Elektrik stansiýanyň şinalaryndaky kuwwat:
+Podstansiýadan alynýan P kuwwatyň dürli bahalary üçin liniýanyň başyndaky we ahyryndaky kuwwatlaryň hem-de liniýada ýüze çykýan ýitgileriň san bahalary      3.3-nji tablisada, onuň grafigi 3.7-nji suratda  görkezilen.
+3.3-nji tablisa
+L-512 liniýanyň ýitgileriň sarp edilýän kuwwata baglylygy
+P, MWT
+S2, MWA
+ΔP, MWt
+ΔQ, MWA
+S1, MWA
+S1/, MWA
+50
+50
+0.09
+0,8
+50.1+j0,84
+50.1+j48,3
+100
+100
+0.4
+3,4
+100.4+j3,4
+100.4+j50,9
+150
+150
+0,8
+7,6
+150,8+j7,6
+150,8+j55,1
+200
+200
+1,47
+13,45
+201,47+j13,45
+201,47+j60,9
+300
+300
+3,32
+30,25
+303,32+j30,2
+303,32+j87,9
+400
+400
+5,9
+53,75
+405,9+j53,8
+405,02+j101,3
+3.7-nji surat. Şuntirleýji reaktorly liniýanyň P=f(Q) gatnaşyklar grafigi
+Alnan netijelerden görnüşi ýaly (3.3-nji tablisa, 3.7-nji surat), bu reaktor ýüküň häsiýetiniň we ululygynyň üýtgäp durmagynda özi induktiw häsiýetli reaktiw kuwwaty sarp ediji bolýar. Sygym we induktiw häsiýetli reaktiw kuwwatlaryň deňliginiň saklanylmaýanlygy sebäpli, liniýanyň başynda induktiw garşylygy sazlanylýan reaktor ýerleşdirilse maksada laýyk bolardy (3.8-nji surat).
+3.8-nji surat. Sazlanylýan reaktorly liniýanyň çalşyrma shemasy
+Ýurdumyzyň elektroenergetika ulgamynyň shemasynda belli bolşy ýaly, “Serdar-500” podstansiýasyndan Lebap welaýatynyň Dänew etrabynyň çägine çenli 500 kW naprýaženiýä niýetlenen liniýa gurnalyp, häzirki döwürde ol 220 kW naprýaženiýede işledilýär. Şeýle hem, 500 kW naprýaženiýeli reaktoryň ýa-da awtotransformatoryň bejergä çykarylyp, liniýanyň 220 kW naprýaženiýede işletmek zerurlygy ýüze çykmagy mümkin. L-511 liniýada şuntirleýji reaktoryň bejergä çykarylyp,  220 kW naprýaženiýede işledilmeginde dürli iş düzgünleri üçin reaktiw energiýany optimal kompensirleme mümkinçiligine seredilýär.
+Mary DES-i bilen „Serdar“ podstansiýasyny birikdirýän  L-511 liniýanyň uzynlygy 271 km.
+Seredilýän liniýanyň  1 kilometriniň aktiw, induktiw garşylyklary we sygym geçirijilikleri degişlilikde: [69]
+Aktiw garşylygy       r0 = 0,034 Om/ km;
+Induktiw garşylygy   x0 = 0.31 Om/ km;
+Sygym geçirijiligi     b0 = 3,97*10-6  1/ (Om km).
+Tutuş liniýa üçin aktiw we induktiw garşylyklary hem-de sygym geçirijilikleri degişlilikde:
+R = r0 l = 0.034*271=9,214 Om.
+X = x0 l =0.31*271 =84,01 Om.
+B = b0 l = 3.97*10-6*271 =10,76*10-4Om-1.
+Liniýanyň sygym häsiýetli reaktiw kuwwaty:
+QB=Un2B=2202*10,76*10-4= 52,1 Mwar.
+Çalşyrma shemasyndan görnüşi ýaly, liniýanyň başyndaky we ahyryndaky  reaktiw kuwwatlar:
+ýagny, liniýalaryň bölünmesinde hem belli bir derejede sygym häsiýetli reaktiw kuwwat bolar.
+3.6. Liniýanyň boş iş düzgüninde reaktiw energiýanyň sazlanmadyk ýagdaýy
+Seredilýän ýagdaý üçin liniýanyň ahyryndaky kuwwat:
+Şol ýagdaýda liniýanyň  başyndaky kuwwat:
+Bu ýerde ΔP we ΔQL – boş iş düzgüninde liniýanyň aktiw we induktiw häsiýetli reaktiw garşylyklardaky energiýanyň ýitgileri (ýagny, shemanyň ahyryndaky QB2 reaktiw kuwwatyň stansiýanyň generatorlarynyň induktiw garşylyklary bilen energiýa çalşygynyň netijesinde döreýän ýitgiler). Şeýlelikde,   liniýanyň başyndaky kuwwat:
+.
+Netijede, elektrik stansiýanyň şinasyndaky kuwwat liniýadaky energiýa çalşygynyň we onuň başyndaky sygym häsiýetli reaktiw kuwwatlaryň jemine deňdir:
+Hasaplamada elektrik stansiýadan liniýa berilýän naprýaženiýe 220 kW diýip kabul edýäris we liniýanyň  ahyryndaky naprýaženiýäni kesgitleýäris.
+Bu ýagdaýda:
+Hasaplamadan görnüşi ýaly, liniýanyň ahyryndaky naprýaženiýe elektrik stansiýadan liniýa berilýän nominal naprýaženiýeden ≈ 4,5% ýokary bolýar.     Standart boýunça 500 kW naprýaženiýeli liniýalardaky enjamlaryň izolýasiýasy  525 kW naprýaženiýä hasaplanandyr [72]. Hasaplamadan alnan netijelerden görnüşi ýaly, bu naprýaženiýe enjamlar üçin howply däldir. Liniýanyň boş iş režiminiň naprýaženiýeleriniň wektor diagrammasy 3.9-njy suratda görkezilen.
++j
+QB2
+900         U1                         UL/
+Ur/
+U2
+-j
+3.9-njy surat. Liniýanyň naprýaženiýeleriniň wektor diagrammasy
+L-511 liniýanyň ahyrynda sygym häsiýetli reaktiw kuwwaty kompensirleýji gurluşyň ýoklugy sebäpli, liniýanyň boş iş düzgüninde QB1 + QB2 reaktiw kuwwatlar  elektrik stansiýanyň şinalaryna düşýär. Elektrik geçiriji liniýanyň şeýle optimal däl iş düzgüniniň otrisatel netijeleri:
+1)  sygym toklary stansiýanyň sinhron generatorlarynyň esasy magnit meýdanyny güýçlendirýär [9]. Bu hadysa öz gezeginde generatorlaryň we transformatorlaryň izolýasiýasyna täsir edýär;
+2)    elektrik energiýanyň goşmaça uly ýitgileriniň döremegi;
+3) elektrik torlarynda deňagramlaşdyrylmasy talap edilýän reaktiw                 kuwwatyň ýokarlanmasyna;
+4) enjamlaryň iş ygtybarlylygyny peseldýän  naprýaženiýeleriň ýüze çykmagy.
+„Serdar“ podstansiýasyndan 150 MWt aktiw kuwwat (cosφ=1) sarp edilende,
+l1 liniýanyň başyndaky kuwwat:
+Bu liniýadaky kuwwat ýitgileri:
+Liniýanyň başyndaky kuwwat onuň ahyryndaky kuwwat bilen liniýadaky ýitgileriň jemine deňdir:
+Elektrik stansiýanyň şinalaryndaky kuwwat liniýadan geçirilýän kuwwatyň we liniýanyň sygym häsiýetli reaktiw kuwwatynyň  jemine deňdir:
+Bu kuwwat üçin naprýaženiýäniň üýtgemesi:
+Seredilýän Pp kuwwatyň dürli bahalary üçin liniýanyň başyndaky we ahyryndaky kuwwatlaryň hem-de liniýada ýüze çykýan ýitgileriň san bahalary
+3.4-nji tablisada, onuň grafigi 3.10-njy suratda (1-nji egri) görkezilen.
+3.4-nji tablisa
+cosφ=1,0, Liniýanyň bölünmesinde ýitgileriň sarp edilýän kuwwata baglylygy
+P, MWT
+S2, MWA
+ΔP, MWt
+ΔQ, Mwar
+S1, MWA
+S1/, MWA
+50
+50-j26,04
+0.6
+5,5
+50.6-j20,56
+50.6-j46,6
+100
+100-j26,04
+2,01
+18,5
+102,01-j7,54
+102,01-j33,58
+150
+150-j26,04
+4,4
+40,2
+154,4+j14,16
+154,4-j11,88
+200
+200-j26,04
+7,7
+70,6
+207,7+j44,56
+207,7+j18,52
+250
+250-j26,04
+11,9
+109,7
+261,9+j83,66
+261,9+j57,62
+3.10-njy surat. Liniýanyň bölünmesinde P=f(Q) gatnaşyklar grafigi
+Sarp edijiniň kuwwat koeffisiýenti (cosφ=0,8) bolan ýagdaýynda «Serdar» podstansiýasynyň şinalaryndaky kuwwat:
+Pp = 150 MWt           Qp= 112,5 Mwar
+Liniýadaky kuwwat ýitgileri:
+Seredilýän ýagdaý üçin liniýanyň başyndaky kuwwat:
+Elektrik stansiýanyň şinalaryndaky kuwwat:
+Bu ýagdaý üçin naprýaženiýe:
+Kuwwat koeffisiýent (cosφ=0,8) bolanda  Pp kuwwatyň dürli bahalary üçin liniýanyň başyndaky we ahyryndaky kuwwatlaryň hem-de liniýada ýüze çykýan ýitgileriň san bahalary 3.5-nji tablisada, onuň grafigi 3.10-njy suratda (2-nji egri) görkezilen.
+3.5-nji tablisa.
+cosφ=0,8, Liniýanyň bölünmesinde ýitgileriň sarp edilýän kuwwata baglylygy
+P, MWT
+Q, Mwar
+S2, MWA
+ΔP, MWt
+ΔQ, MWA
+S1, MWA
+S1/, MWA
+50
+37,5
+50+j11,46
+0,4
+4,6
+50.4+j16,06
+50.4-j10
+100
+75
+100+j48,96
+2,3
+21,5
+102,3+j70,46
+102,3+j44,42
+150
+112,5
+150+j86,46
+5,6
+52,03
+155,6+j138,49
+155,6+j112,45
+200
+150
+200+j123,96
+10,4
+96,1
+210,4+j220
+210,4+j193,96
+250
+187,5
+250+j161,46
+16,7
+153,7
+266,7+j315,16
+266,7+j289,12
+III bap boýunça netijeler
+Boş iş düzgüninde naprýaženiýe astyndaky liniýanyň reaktiw kuwwaty uly derejelere ýetýär.
+Boş iş düzgüninde naprýaženiýäniň ululygy liniýanyň enjamlary üçin howply derejelere ýetýär.
+Kompensirleýji reaktor ulanylanda liniýanyň sygym häsiýetli reaktiw kuwwaty reaktoryň induktiwligi bilen kompensirlenýär.
+Sarp edijiniň ýüküniň ýokarlanmasynda dolandyrylmaýan şuntirleýji reaktor reaktiw kuwwaty doly kompensirlemeýär.
+Liniýanyň başyndaky we ahyryndaky reaktorlaryň induktiwligi awtomatiki usulda sazlanylanda energiýa ýitgileriniň azaldylmagyna ýardam berer.
+IV BAP. REAKTIW KUWWATY SAZLAMA USULLARY WE OLARY TÜRKMENISTANYŇ ENERGETIKI ULGAMYNDA ULANMA MÜMKINÇILIGI
+Elektrik energiýasy geçirilende esasy üç mesele ýüze çykýar [56]:
+Esasan reaktiw we aktiw kuwwatlaryň gatnaşyklarynyň ululygyna bagly          geçirmegiň durnuklylygyň bozulmasy;
+Naprýaženiýä gözegçilik we ýüküň bolmazlygynda naprýaženiýäniň          ýokarlanmasy;
+Elektrik stansiýalaryň hatardan çykmasyna getirip biljek asinhron režim.
+Täze elektrik üpjünçiligi liniýalaryny gurnamak uly çykdajylar bilen bagly we köplenç ekologiýa şertleri boýunça mümkin hem däl. Şonuň üçin bar bolan liniýalardan tok güýjüni ulaltmagyň hasabyna sarp edijilere berilýän energiýany ýokarlandyrmaly bolýar. Bu bolsa aşakdaky şertlerde mümkin:
+ýylylyk çäkleriniň bolmazlygy;
+kesgitli sebiti iýmitlendirýän liniýalaryň arasynda energiýa akymlarynyň paýlanylmasynyň ygtybarly dolandyryşynyň bolmagy;
+Bu şertler ýerine ýetirilende maksimal ygtybarlyk režiminde geçirilýän kuwwaty rugsat berilýän durnuklylyk çäginde galmak bilen, ýagny 400 geçmeýän transport burçunda ýokarlandyryp bolar. Transport burçunyň ululygyny dolandyrmak üçin dürli gurluşlar, mysal üçin uzaboýuna we keseligine (şuntirleýji) kompensatorlar  ulanylýar.
+4.1. Uzaboýuna kompensirleme
+Ýokary naprýaženiýeli liniýalaryň induktiw garşylygynda naprýaženiýe peselmesi ýokary boldugyça transport burçy (reaktiw kuwwatyň aktiw kuwwata gatnaşygy) ulalýar [30]. Geçirilýän kuwwaty ulaltmak  ýönekeý usulda, ýagny induktiw garşylygyň ululygyny yzygider birikdirilen sygym bilen kompensirläp çözüp bolar. Onuň üçin häzirki döwürde birnäçe çözgütler ulanylýar.
+4.1-nji surat. Uzaboýuna kompensirleýji kondensatoryň birikdirilişi
+Hemişelik sygymly kondensatorda (4.1-nji surat) kompensirleme derejesi hemişelik bolýar. Bu usul ýylylyk bölüjilik boýunça çäklendirmä ýetilýänçä liniýadan geçirilýän kuwwaty ýokarlandyrmaga mümkinçilik berýär. Şeýle ulgamlar elektrik stansiýanyň generatorlarynyň asinhron yrgyldylarynyň döremesini basman, tersine olaryň döremegine amatly şertler döredip biler.
+b)
+4.2-nji surat. Uzaboýuna kompensirlemäniň dolandyryş shemalary
+Tiristorly üýtgedilýän kondensator batareýalarynda kompensirleme derejesi basgançaklaýyn üýtgeýär (4.2-nji a surat). 4.1-nji suratdaky çözgütler bu ýagdaýa hem degişlidir.
+Tiristorly dolandyrylýan kondensator batareýalarynda (4.2-nji b surat) sygymy islendik çäkde sazlap bolýar. Bu çözgüt geçirmegiň durnuklylygyny dolandyrmaga we asinhron yrgyldylaryň döremesiniň öňüni almaklyga mümkinçilik berýär.
+Tiristorlar fazany sazlama iş düzgüninde işleýärler. TCSC (Thyristor Controlled Series Capacitor – tiristorly dolandyryşly kondensator batareýalary) işleme düzgüninde enjam üýtgeýän sygymly kondensator ýa-da üýtgeýän induktiwlikli drossel bolup durýar. Ýöne sygym düzgüninden induktiw we tersine, üýtgetmeklik rezonans hadysalary sebäpli deslapky öçürmesiz mümkin däldir. Bu gurluşlaryň asinhron yrgyldylary aýyrmakda dinamikasy ýeterlikdir.
+Türkmenistanyň şertlerinde liniýalardan geçirilýän kuwwatyň natural kuwwatdan az mukdarda geçirilýändigi sebäpli [52], keseleýin sazlama usulyna has giňişleýin seredilse amatly bolar.
+4.2. Sinhron generatorlary reaktiw kuwwaty
+sazlamakda ulanma mümkinçiligi
+Iýmit çeşmesinden reaktiw kuwwaty sinhron generatorlaryň ululyklaryny üýtgetmek bilen sazlamak bolar. Üýtgeýän toguň elektrik energiýasyny öndürýän sinhron generatorlaryň işleýiş usuly, haýsy hem bolsa bir mehaniki güýç bilen herekete getirilýän rotordaky döredilýän hemişelik magnit meýdanynyň onuň statorynyň sarymlaryny kesip geçmeginde elektrik hereketlendiriji güýjüniň indusirlenmegine esaslanandyr [72]. Şu ýerden görnüşi ýaly, sinhron generatorlarda öndürilen elektrik energiýa hökmünde statoryň sarymlaryndaky indusirlenen elektrik hereketlendiriji güýç peýdalanylýar we onuň naprýaženiýesi rotoryň magnit meýdanynyň induksiýasynyň ululygyna, rotoryň aýlaw tizligine, statoryň sargylarynyň netijeli uzynlygyna we onuň sarym sanyna hem-de ýüküň garşylygyna bagly bolýar. Sarp edijileriň ýüküniň üýtgemeginde energoblokdan berilýän elektroenergiýanyň naprýaženiýesiniň kesgitlenen bir bahada durnukly bolmagy talap edilýär. Ony sazlamak üçin bolsa şol ululyklaryň haýsy hem bolsa birini üýtgetmek zerurdyr.
+Energobloklarda çykyş naprýaženiýäni durnuklaşdyrmak üçin rotoryň magnit meýdanynyň induksiýasyny üýtgetmek, has takygy ony döredýän togy üýtgetmek arkaly sazlamak usuly ulanylýar. Ýokarda belleýşimiz ýaly, bu magnit meýdan hemişelik bolmaly we ony döretmek üçin rotoryň sarymyna hemişelik tok (ýa-da oňa köplenç oýandyryjy tok hem diýilýär) berilýär. Oýandyryjy togy bermegiň hem iki usuly, ýagny tiristorly dolandyrylýan göneldijili ýa-da elektromaşynly oýandyrylyş usullary peýdalanylýar. [26]
+TГВ-200 kysymly bug turbinaly sinhron generatorlaryň oýandyryjy toguny üpjün etmek üçin ВТС-4602/2-3200/96-24 kysymly tiristorly oýandyryjy ulgam ulanylýar [44]. Bu ulgamyň esasy wezipesi generatoryň statoryndan alynýan çykyş naprýaženiýäniň ululygyny (15,75 kW), onuň rotoryndaky oýandyryjy sarymyň  toguny üýtgetmek arkaly durnukly saklamak bolup durýar, ýagny oýandyryjy sarymyň togy dolandyrylýan wentiller bolan tiristorlaryň kömegi arkaly göneltmek bilen birwagtda ululygy boýunça hem çykyş naprýaženiýä baglylykda awtomatiki usulda sazlanylýar. Ulgam kadaly režimde  1950 A oýandyryş toguny we 420 W oýandyryş naprýaženiýesini üpjün edýär. Bu tiristorly oýandyryjy ulgam                APB-CД-02-1 kysymly awtomatlaşdyrylan oýandyryşy sazlaýjy bilen bilelikde turbogeneratoryň ähli ulanylyş düzgünlerinde oýandyryş toguny sazlamaga ukyplydyr. Ol oýandyryşy çykyş naprýaženiýäniň üýtgemesi ΔU, naprýaženiýäniň üýtgemesiniň tizligi U', ýygylygyň gyşarmasy Δf, ýygylygyň gyşarmasynyň tizligi f' we rotoryň togunyň üýtgemesiniň tizligi I'r boýunça awtomatiki sazlamaklygy ýerine ýetirýär.
+Bu oýandyryş ulgamy boş işleme, kadaly iş režimleri, şeýle hem forsirlemek režiminde, ýagny 0,85 Pkad kiçi bolmadyk aktiw ýük ýagdaýynda, energoblogyň ýokary naprýaženiýeli tarapynda gysga utgaşma ýüze çykan pursatynda we ýokary naprýaženiýeli tarapynda durnuklaşan gysga utgaşma režiminde kadaly görkezijileri 2 essä çenli ulaltmagy üpjün edýär.
+Oýandyryjy ulgamda rotoryň toguny sazlamakdan başga-da, birnäçe funksiýalar göz öňüne tutulýar. Olara mysal edip, öwranlaýyn arabaglanyşyk, rotory aşa ýüklenmeden çäklendirme, ýüküň birden peselmesinde ýygylyk boýunça we naprýaženiýäniň ösmeginden generatory goramak, oýandyryjy toguň minimal bahasyny çäklendirme we ş.m. görkezmek bolar.
+Sinhron generatorlar elektrik stansiýalarda ulanmak üçin taslananda berlen kuwwatlylygyna baglylykda, töweregindäki ähli kömekçi enjamlary bilen toplanylýar we öndüriji zawod tarapyndan barlaglaryň netijesinde iş çägi berilýär (4.3-nji suratda generatoryň doly iş çägi). Şol sanda oýandyryjy ulgam we onuň düzüm bölekleri hem sazlanylyp goýulýar. Adatça energetiki ulgamlaryň sarp edijileri reaktiw, has takygy induktiw häsiýetde bolýandygy üçin generatorlaryň oýandyryş ulgamlarynda oýandyryjy toguň minimal bahasyny çäklendiriji gurluş (4.3-nji suratda 1-nji çäklendiriji liniýa) onuň iş nokadyny dürli režimlerdäki iş zonasynyň aşaky bölegine (sygym häsiýetli) düşmez ýaly edip ýerine ýetirilipdir, ýagny sygym häsiýetli ýük az bolýar we ol režimiň zerurlygy ýok hasaplanypdyr.
+4.3-nji surat. Taslama boýunça generatoryň iş çäginiň grafigi
+Ýöne biziň energiýa ulgamymyzda sarp edijileriň köp böleginiň arassa aktiw häsiýetde (ilatyň yşyklandyryş üçin ulanýan nakal lampalary), 500 kW liniýada bolsa ol sygym häsiýete hem geçýänligi sebäpli çäklendirijiniň täsiri duýulýar. Olardan başga-da, gije-gündiziň dowamynda induktiw häsiýetdäki reaktiw kuwwaty sarp edijileriň ýüküniň üýtgäp durmagy hem çäklendirijiniň işlemegine getirýär, ýagny ol şunuň ýaly režimlerde generatorlary doly kuwwatynda işletmäge mümkünçilik bermeýär. Çäklendirijiniň şu shemasynda işlenende çykyş kuwwaty ýokarlandyrmak üçin emeli usulda reaktiw kuwwaty artdyrmaly bolýar. Ony bolsa diňe çykyş naprýaženiýäni üýtgetmekligiň hasabyna gazanyp bolýar. Ol bolsa öz gezeginde, elektrik geçiriji liniýalaryň we transformatorlaryň nominaldan ýokary naprýaženiýede işlemegine we ýitgileriň ulalmagyna getirýär. Bu mesele esasan hem sarp edijileriň kuwwatynyň maksimal baha ýetýän wagtlary has hem duýulýar.
+Şu meseläniň çözgüdini gözlemek bilen, çäklendiriji shemany kämilleşdirmeli diýen netijä gelindi. Bu mesele diňe bizde däl, häzirki wagtda ulanylýan 1970-1980-nji ýyllarda taslanan energobloklaryň köpüsinde ýüze çykýanlygy anyklandy. Gözlegleriň netijesinde, biziň energobloklarymyzy kämilleşdirmek üçin iň amatly we arzan düşjek çäklendiriji gurluş hökmünde Russiýa Federasiýasynyň elektroenergetika pudagynyň ylmy-barlag institutynda işlenip taýýarlanylan çäklendiriji shemany ulanmak teklip edildi. Onuň iň amatly taraplary, elektrik görkezijileriniň öňki ulanylýan bilen meňzeşligi, gurluşyny üýtgetmezden ornaşdyrmak mümkinçiligi, element bazasynyň ýönekeýligidir. Bu shemada häzirki zaman tehnologiýanyň giňişleýin peýdalanylmagynyň hasabyna ýokary takyklylyk, ygtybarlylyk ýokarlanýar we çäklendiriji blogyň funksional mümkinçilikleriň has hem giňeldilmegi gazanylypdyr.
+Grafikden görnüşi ýaly (4.3-nji suratda 2-nji çäklendiriji liniýa), täze ulanylan oýandyryjy toguň minimal bahasyny çäklendiriji shemanyň çäklendiriji liniýasy üç bölekden düzülýär  we ol generatoryň kadaly iş zonasyny has giňeldýär. Gurluşy ornaşdyrmak we sazlamak proseslerinde bu kesimleriň uzynlygyny hem-de ýapgytlygyny kesgitlenen bir çäklerde  saýlap almaga mümkinçilik berýär.
+Oýandyryşyň minimal toguny çäklendiriji täze blogy ornaşdyrmaklygyň artykmaçlyklary:
+Bu çäklendiriji bilen enjamlaşdyrylan energoblok ýüküň islendik häsiýetlerinde göz öňüne tutulan nominal kuwwaty üpjün edip bilýär;
+Gurluşyň energobloklara ornaşdyrylmagy özara parallel işleýän generatorlaryň statiki durnuklylygyny ýokarlandyrýar;
+3. Bir energoblok ulgama aýratyn işläninde bloguň göz öňüne tutulan aktiw     kuwwatyny öndürmekligi üpjün edýär;
+4. 500 kW naprýaženiýeli elektrik geçiriji howa liniýalarda döreýän sygym häsiýetli reaktiw kuwwaty komensirlemäge mümkinçilik döredýär;
+5. Elektrik stansiýanyň ýükleriniň gije-gündiziň dowamynda üýtgäp durmagynda naprýaženiýäniň optimal bahasyny saklamaklyga mümkinçilik berýär.
+Elektroenergetiki ulgamda geçiş prosesler çalt bolup geçýär. Ulgamyň durnuklylygyny ýokarlandyrmak üçin öňdebaryjy firmalar asinhronlaşdyrylan generatorlary (4.4-nji surat) hödürleýärler [89].
+4.4-nji surat. Asinhronlaşdyrylan generatoryň prinsipial shemasy
+Olaryň aýratynlygy – rotorynda özara perpendikulýar iki oýandyryjy sarymyň ýerleşdirilmegidir. Adaty iş düzgüninde sinhron ýygylyk bilen işläp, kadadan çykma gozgalaňlarda we oýandyryş ulgamynyň näsazlyklarynda asinhron iş düzgünine geçip bilýär. Liniýalaryň ahyryndaky iş düzgünleri sazlamaga mümkinçilik berýär. Onuň artykmaçlygy:
+Reaktiw kuwwaty uly sarp etmek režimi hem hasaba almak bilen iş düzgünleriniň hemme çäginde generatoryň gyzma şertleri boýunça statiki durnuklylygyň ýokary derejesini üpjün etmek;
+Naprýaženiýäni sazlamagyň ýokary çalt täsirliligi;
+Reaktiw kuwwaty öndürme we sarp etme düzgünlerinde dinamiki durnuklylygyň deň derejeli ýokarlandyrylan çägini üpjün etmek;
+Energetiki ulgamda we energoblokda gozgalaňlarda öndürilýän elektroenergiýanyň ýokary hilini saklamak;
+Nominala ýakyn ýüki we elektroenergiýanyň ýokary hilini üpjün etmekde oýandyryjysyz uzak wagtlaýyn asinhron režimleriň mümkinçiligi;
+Oýandyryş ulgamynyň bölekleýin hatardan çykmasynda we oýandyryşyň doly ýitmesinde (ätiýaçlyk oýandyryş ulgamy talap edilmeýär) işjeňligiň ýokary derejesi;
+Taýýarlygyň ýokary koeffisiýenti;
+Oýandyryş ulgamynyň abatlaýşa ýokary mümkinçiligi;
+Oýandyryş we dolandyryş ulgamynyň ýeňilleşdirilen tehniki hyzmaty.
+Ýöne sinhron we asinhronlaşdyrylan generatorlary ulgamyň reaktiw kuwwatyny kompensirlemek üçin ulanmaklyk tehniki-ykdysady taýdan oňaýsyz netijeleri berýär. Şonuň üçin hem dünýä tejribesinde reaktiw kuwwaty kompensirlemekligiň statiki enjamlarynyň birnäçe görnüşleri ulanylýar. Dissertasiýa işde olaryň birnäçesine seredilip geçilýär.
+4.3. Dolandyrylýan şuntirleýji reaktoryň iş aýratynlygy we artykmaçlyklary
+Dolandyrylýan şuntirleýji reaktor täze görnüşli enjam bolup, XX asyryň 90-njy ýyllaryndan başlap magistral we paýlaýjy torlarda, şeýle hem uly senagat sarp edijileriň derejesinde naprýaženiýäni durnuklaşdyrmak we reaktiw kuwwatlaryň akymyny dolandyrmak üçin giňden ulanylýar [60]. Dolandyrylýan şuntirleýji reaktorlaryň ulanyşa giň ýaýramagynyň sebäpleri ygtybarlygynyň, tehniki-ykdysady görkezijileriniň ýokarylygy, gurluşynyň adaty transformator enjamy bilen meňzeşligi, ulanyşda ýönekeýligi we bahasynyň arzanlygy bilen düşündirilýär.
+Dolandyrylýan reaktory ulanmak üçin işgärleri ýörite taýýarlama we podstansiýalarda goşmaça iş şertlerini döretme, mysal üçin suw bilen sowadyşy ulanmaklyk ýa-da enjamlary ýapyk gurluşlarda ýerleşdirme zerurlygy bolmaýar.      Dolandyrylýan şuntirleýji reaktorlaryň ýene bir aýratynlygy ony ýokary naprýaženiýeli şina gönümel birikdirme mümkinçiligi we peseldiji transformatory ulanma zerurlygynyň bolmazlygy. Bu elektrik torunyň iş režimi üçin zerur naprýaženiýe synpynda reaktoryň sazlama diapazonynyň üpjün edip bilýänligini aňladýar. Dolandyrylýan reaktor ulanylan ýagdaýynda naprýaženiýäni sazlama prosesine köp gatnaşýan transformatorlaryň we kommutasion gurluşlaryň ulanyş we bejergi hyzmatlaryna çykdajylaryň gowy azalmagyna getirer.
+Onuň iş prinsipi. Dolandyrylýan şuntirleýji reaktor magnit ulgamynyň çuňňur doýgunlaşma çäkde işlemesiniň hasabyna ýarymgeçiriji açar abzalynyň funksiýasyny ýerine ýetirip bilýän transformator gurluşy bolup durýar (4.5-nji surat) [88]. Onuň iş prinsipi transformator gurluşygynda, şeýle hem kuwwat elektronikasynda bar bolan oýlap tapylmalary optimal ulanmaklyga mümkinçilik berdi. Birfaza dolandyrylýan şuntirleýi reaktoryň magnit ulgamy dik we kese ýarmoly sarymlar ýerleşdirilen iki sterženden durýar. Her steržende garşylykly birikdirilen dolandyryş sarymlar we ugurdaş birikdirilen toryň (güýç) sarymlary ýerleşdirilen.
+4.5-nji surat. Dolandyrylýan şuntirleýji reaktoryň shemasy
+Reaktoryň sterženleriniň magnit ulgamynda magnit däl aralyk bolmaýar, şol sebäpli reaktor tora birikdirilende ol boş işleme ýagdaýynda bolar. Bu ýagdaýda tordan sarp edilýän reaktiw kuwwatyň ululygy nominal bahanyň 3%-den geçmeýär [65]. Reaktiw kuwwat boýunça reaktoryň ýüklenmesini ýokarlandyrmak üçin onuň işçi zolagy gisterezis häsiýetnamasynyň gönüçyzykly däl çägine süýşürilmegi zerur bolup, ol magnit ulgamynyň goşmaça magnitleşdirilmegi bilen ýerine ýetirilýär. Dolandyryjy saryma hemişelik naprýaženiýäniň sazlanylýan çeşmesi birikdirilen ýagdaýynda magnitleşdiriji akymyň ösmesi bolýar. Magnitleşdiriji akym toruň sarymynyň üýtgeýän akymyna goşulýanlygy sebäpli, jemleýji akym magnitgeçirijiniň sterženleriniň doýgunlaşma çäge süýşmegine getirýär. Öz gezeginde sterženleriň doýgunlaşmagy toruň sarymynda toguň döremegine getirýär. Dolandyryş zynjyryň energiýasyny üýtgetmek bilen toruň togunyň ulalma ýa-da kiçelme geçiş prosesi, şoňa baglylykda reaktoryň sarp edýän reaktiw kuwwatynyň üýtgemesi bolup geçýär.
+4.6-njy surat. Dolandyrylýan şuntirleýji reaktoryň tiristorlary
+dolandyrmaklygyň shemasy
+Reaktoryň tor sarymynyň toguny sazlamak proporsional kanun boýunça ýerine ýetirilip (4.6-njy surat), onda göneldilen toguň çeşmesiniň tiristorlarynyň dolandyryş burçy berlen naprýaženiýe bilen reaktoryň birikdirilen nokadyndaky naprýaženiýäniň arasyndaky tapawuda baglylykda gönüçyzykly kanun boýunça üýtgeýär [57]. Reaktoryň bir durnuklaşan ýagdaýdan beýlekä çalt geçirilmesi zerur bolanda forsirleme/çalt peseltme shemasy ulanylýar. Bu ýagdaýda boş iş düzgüninden doly ýüklenme ýagdaýyna çenli sarp edilýän wagt 0,3 sekunda çenli bolýar. Islendik transformator enjamy ýaly, dolandyrylýan şuntirleýji reaktor hem 120-130%-e çenli tok boýunça uzak wagt, 200% gysga wagt aşa ýüklenilip bilner.
+4.4. Dolandyrylýan reaktor-awtotransformator
+Dolandyrylýan reaktor-awtotransformator (4.7-nji surat) 1 esasy sterženden, 2 gapdal ýarmodan, 3 öň we yz ýarmodan düzülen ýapyk magnit geçirijiden, halkalaýyn magnit şuntlardan, esasy sarymyň 5 ýokary böleginden, esasy sarymyň 6 aşaky böleginden, kompensirleýji sarymdan (shemada görkezilmedik) we 7 dolandyryjy sarymdan durýar [38].
+4.7-nji surat. Dolandyrylýan reaktor-awtotransformatoryň shemasy
+Esasy sarymyň 5 ýokary bölümi tutuşlygyna oňa deň bolan seksiýalara bölünen dolandyryjy sarym bilen gurşalan. Bu seksiýalara gysga utgaşma toklaryny çäklendirmek üçin zerur 9 tok çäklendiriji drossel bilen yzygider birikdirilen 8 dolandyrylýan tiristor blogy parallel berkidilen. Şeýle hem b) suratda 10 kompensirleýji sarym, (DS) dolandyryjy sarym we 11 orta çykyşly 5 ýokary hem 6 aşaky böleklerden durýan esasy sarym görkezilen.
+Dolandyryjy sarym dolandyrylýan reaktor-awtotransformatoryň  (DRA) doly kuwwatyna hasaplanan tiristor blogy bilen ýapylýar. Tiristorlar ýapylanda dolandyryjy sarymda tok bolmaýar we reaktoryň kuwwaty minimaldyr (boş işleme režimi) [25]. Doly açyk tiristorlarda esasy we dolandyryjy sarymyň toklary maksimal (DRA-nyň maksimal kuwwaty). Bu režimde esasy sarymdaky naprýaženiýe boş iş režimdäki ýaly nominala deň.
+Dolandyrylýan reaktor-awtotransformator uzak elektrik üpjünçiliginiň liniýadaky naprýaženiýesi we bu liniýa tarapyndan generirlenýän artykmaç  reaktiw kuwwatynyň sarp edilmesi boýunça režimlerini optimal dolandyrmaklyga niýetlenen. Sazlama prosesiniň optimallygy liniýa boýunça geçirilýän aktiw kuwwatyň ýokarlanmasynda bir wagtda liniýanyň naprýaženiýesiniň ýokarlanmasy bilen ahyrky düwünlerde reaktiw kuwwatyň sarp edilmesi ýokarlananda ýerine ýetiriler.
+4.5. Tiristorlaryň kömegi bilen reaktiw kuwwaty sazlamak
+Torlarda ýa-da elektrik üpjünçiligi liniýalarynda sygym häsiýetli reaktiw kuwwatlary kompensirlemeli bolsa garşylykly-parallel birikdirilen tiristorlar bilen sazlanylýan reaktor görnüşli induktiw reaktiw kuwwatyň kompensatoryny ulanmak mümkin [34]. Şeýle kompensirleýjiniň shemasy 4.8-nji a suratda, sazlamaklygyň α burçunyň iki bahasy üçin onuň toklarynyň diagrammasy 4.8-nji b suratda görkezilen.
+4.8-nji surat. Tiristorlar bilen sazlanylýan reaktor görnüşli induktiw reaktiw kuwwatyň kompensatorynyň shemasy
+α burç endigan sazlanylanda, şoňa baglylykda kompensirleýjiniň togunyň birinji garmonikasy gönüçyzykly däl üýtgeýär, toguň täk hatardaky (3, 5, 7, 9, 11,..) ýokary garmonikalary peýda bolýar.
+Üçfaza torlarda toklardaky ýokary garmonikalary aýyrmak üçin bu kompensatorlary nol simsiz ýyldyz görnüşli birikdirýärler. Bu ýagdaýda kompensirleýjiniň togunyň formasy her ýarym tolkunda iki impulsly bolýar (4.9-njy surat).
+4.9-njy surat . Goşmaça garmonikalaryň döreýşi
+Reaktordaky naprýaženiýäni, şonuň bilen birlikde togy hem dolandyrmagyň ýene bir mümkinçiligi reaktory suratda görkezilişi ýaly, göneldijiniň çykyşyndaky hemişelik toguň zynjyryna dakmaklykdyr (4.10-njy surat). Hemişelik toguň zynjyrynda bir reaktor ýerleşdirmek üýtgeýän toguň zynjyrynda üç reaktor gurnamadan arzan düşýär, ýöne bu ýagdaýda hem üçfaza torlardaky reaktiw kuwwatlary fazalar boýunça aýratyn sazlama mümkinçiligi ýitýär [40].
+Şeýle kompensirleýjiniň giriş togy induktiw ýüke işleýän üçfaza köpri görnüşli göneldijiniň giriş toguna meňzeş. Reaktordaky göneldilen toguň üznüksizlik şertinde, göneldijiniň ýükünde reaktoryň sarymynyň kiçi aktiw garşylygyndan we göneldijiniň içki garşylygyndan başga aktiw garşylygyň bolmazlygy göneldijiniň sazlama häsiýetine baglylykda, bu garşylyklarda ýitgileriň üstüni dolmak üçin kiçi göneldilen naprýaženiýäni (göneldilen naprýaženiýäniň sazlama derejesi ) almak üçin göneldijiniň sazlama burçy α ≈ 900 töweregi bolmaly.
+4.10-njy surat. Induktiwligi  hemişelik toguň zynjyryna dakmaklyk
+Bu ýagdaýda α burç bilen kesgitlenýän göneldijiniň giriş togy hem 900 deň bolýar. Göneldiji bu ýerde tordan reaktiw kuwwaty sarp edýär, onuň ululygy göneldilen togy α burçuny 900 töwereginde uly bolmadyk üýtgetmeler bilen sazlap bolýar. Eger, reaktoryň zynjyrynyň wagt hemişeligi göneldilen naprýaženiýäniň pulsirleme çäginden has uly bolsa, göneldijiniň giriş togunyň ululygyny sazlamak onuň şekilini üýtgetmesiz diýen ýaly geçýär, ýagny üçfaza köpri göneldijileriň giriş toklarynyň ýokary 5, 7, 9, 11 garmonikalaryna görä goşmaça garmonikalary generirlemeýär [38].
+4.11-nji surat. Sazlamaklygyň faza usulyny ulanýan sazlaýjylar
+Çykyş naprýaženiýäniň hilini gowulandyrmak üýtgeýän naprýaženiýäniň üçfaza sazlaýjylarynda  4.11-nji suratda görkezilen esasy shemalar bilen ýerine ýetirilýär.
+4.11-nji a suratda görkezilen shemada üç sany birfaza sazlaýjylar birikdirilýär we nol simiň bolmazlygynda alty pulsly shema ýaly çykyş faza naprýaženiýesiniň hiliniň ýokarylygy bilen häsiýetlendirilýär. 4.11-nji b suratda görkezilen sazlaýjynyň has ýönekeý shemasy hemişelik düzüjisi bolmadyk faza naprýaženiýeleriniň ýarym tolkunlarynyň birmeňzeş bolmazlygyndan gelip çykýan çykyş naprýaženiýesiniň pesligi bilen häsiýetlendirilýär. 4.11-nji ç we d suratlardaky sazlaýjylaryň shemasyny üçfaza ýüküň hemme alty çykgytlary elýeterli bolan şertlerinde ulanyp bolýar.
+4.6. Reaktiw kuwwaty kompensirlemegiň innowasion gurluşlary
+Liniýanyň orta nokadyna birikdirilen reaktiw kuwwaty sarp edip ýa-da öndürip bilýän gurluş bu nokatda naprýaženiýäniň hemişeligini üpjün edýär. Bu ýagdaýda transport burçy iki esse peselip, geçirilýän kuwwaty ýokarlandyrmaga mümkinçilik berýär [56].
+Şeýle gurluşlar 30 ýyl mundan ozal ulanylyp başlandy. Düzülende liniýa sygym, oňa parallel birikme nokadynda naprýaženiýäniň hemişelik bahasyny saklamak üçin artykmaç reaktiw kuwwaty kompensirläp bilýän sazlanylýan gurluş birikdirilýär.
+4.12-nji surat. Reaktiw kuwwaty kompensirlemäniň gurluşlarynyň birikdirilişi
+I(t)Frms – toguň täsir bahasy;
+Urms – naprýaženiýäniň täsir bahasy;
+L – reaktoryň induktiwligi;
+Ç – kondensator batareýalarynyň sygymy;
+w – burç ýygylygy;
+b – togy geçirme burçy;
+QC – kondensator batareýalarynyň kuwwaty;
+QL – reaktoryň kuwwaty;
+Qsvc – statiki tiristorly kompensirleýjiniň kuwwaty
+Reaktordaky tok güýjüni dolandyrýan statiki kontaktor tora garmonika generirleýär. Bu süzgüçler ulgamyna sygym ornaşdyrmak üçin birinji sebäp bolup durýar. Şeýle hem bu gurluşlarda sygymyň bolmagy bilen baglanyşykly parallel rezonansyň döreme howpy sebäpli toruň düzüminiň aýratynlyklary bolýar. Shema reaktory dolandyryş zynjyry TCR (Thyristor Controlled Reactor – tiristorly dolandyrylýan reaktor) we kondensator batareýalaryň elementlerini basgançaklaýyn birikdirmegiň TSC (Thyristor Switched Capasitor – tiristorly üýtgedilýän kondensator batareýalar) zynjyry girýär. Tehniki-ykdysady görkezijilere baglylykda uly sygymly gurluşlary ornaşdyrmak kyn bolýar. Şonuň üçin birnäçe kondensator batareýalaryny ulanýarlar.
+4.13-nji surat. Tiristorly dolandyrylýan reaktoryň we kondensatoryň birikdirilişi
+Induktiwlik tiristorlary ulanmagyň hasabyna üýtgeýär. Şeýle ulgama SVC (Static VAR Compensator) RKKSU (reaktiw kuwwaty kompensirlemegiň statiki ulgamy diýilýär.
+TSC aýratynlykda işe goýberilýär ýa-da öçürilýär, TCR bolsa reaktiw kuwwatyň hemişelik dolandyrylyşyny üpjün etmek üçin üznüksiz sazlama şertinde işleýär. Toruň SVC-larynyň asinhron yrgyldylaryň döremesini basmak üçin ýeterlik dinamikasynyň barlygyny bellemelidiris. Torda ýük bolmasa liniýanyň paýlanan sygymy sebäpli naprýaženiýe ýokarlanýar. Ony çäklendirmek üçin reaktiw kuwwaty sarp etmeli. Şol sebäpli SVC  sarp ediji gurluş hökmünde hem taslanylýar [67].
+4.7. Faza süýşüriji transformator
+Naprýaženiýeleriň arasyndaky Δ burç kuwwaty sazlamagyň esasy ululygy bolup durýar.
+4.14-nji surat. Naprýaženiýeleriň süýşmesiniň düşündirilişi
+Faza süýşüriji transformatorlary (4.15-nji surat) XX asyryň 80-nji ýyllaryndan başlap torlardaky energiýa akymlaryny dolandyrmak üçin ulanýarlar. Energiýa torlaryny dolandyrmaklyga dünýä ýurtlrynda döwletiň gatnaşygynyň azalmasy, elektrik energiýasynyň söwdasynyň ösmegi we dürli ýurtlaryň energiýa ulgamlarynyň baglanyşmagy sebäpli häzirki döwürde energiýa akymlaryny dolandyrmak wajyp mesele bolup durýar [45].
+4.15-nji surat. Faza süýşüriji transformatoryň shemasy
+Geçirilýän kuwwatyň faza süýşüriji transformatoryň üpjün edýän fazalaryň burç süýşmesine baglylygy indiki görnüşde aňladylýar:   P=V2/X(sinδ)σ .
+Faza süýşme burçuny sazlamaklyk aktiw kuwwaty dolandyrmaga mümkinçilik berýär. Geljekde tehnologiýanyň kämilleşmegi bilen reaktiw kuwwaty dolandyrmaga mümkinçilik berjek amplitudany sazlamaga hem mümkinçilik dörär.
+4.8. FACTS (Flexible AC Transmission System) – üýtgeýän togy
+geçirmekligiň çeýe ulgamy
+FACTS  ulgamlary – liniýa boýunça kuwwatyň akymlaryny dolandyryp bilýän güýç elektronikasyny ulanmaga esaslanan statiki sazlaýjylary we beýleki statiki sazlaýjylary özünde saklaýan üýtgeýän toguň elektrik geçiriji ulgamy [51].  Bu ýerde beýleki statiki sazlaýjylar diýip aýratyn bellenmesi güýç elektronikasyny ulanmaga esaslanmadyk, mysal üçin faza sazlaýjy transformatorlary, dolandyrylýan reaktorlary we ş.m. bu ulgamda peýdalanyp boljaklygyny aňladýar.  Çeýe elektrik üpjünçiliginiň sazlaýjysy (FACTS Controller) – elektrik üpjünçiligi liniýasynyň iş düzgüniniň bir ýa-da birnäçe ululyklarynyň dolandyrylmasyny üpjün edýän güýç elektronikasy ýa-da başga statiki enjam. FACTS  ulgamlary XXI asyryň başyndan bäri önümçilige ornaşdyrylyp başlandy. Olaryň döredilmegine ýokary kuwwatlykly IGBT, GTO, IEGT elektron gurluşlaryň taýýarlanmasy sebäp boldy. Häzirki döwre çenli tiristorlary (tok boýunça dolandyryş) ulanmaga esaslanan adaty FACTS ulgamlar ulanylýar. Täze ulgamlar naprýaženiýe boýunça buýruklar bilen dolandyrylýan bölekleri ulanýar. FACTS esasy häsiýetleri – olaryň reaktiw kuwwaty sarp etme ýa-da yzyna gaýtarmak mümkinçilikleri – 4.16-njy suratda görkezilen.
+4.16-njy surat. FACTS  ulgamynyň shemasy we iş düzgüni
+Çyzgyda V0 – transformatoryň ikilenji sarymynyň naprýaženiýesi;
+Vq – özgerdijiniň çykyşyndaky naprýaženiýäniň esasy garmonikasy
+Özgerdiji PWM (Pulse Width Modulation – giňlik impuls modulýasiýa – GIM) režimde dolandyrylýar.
+Toruň naprýaženiýesi bilen özgerdijiniň çykyşyndaky naprýaženiýe fazada bolýar. Bu naprýaženiýeleriň arasyndaky islendik tapawut uzaboýuna kompensirlemegiň degişli reaktorynda toruň naprýaženiýesi (UL) fazasy boýunça gabat gelýän naprýaženiýe peselmesini döredýär. Bu naprýaženiýäniň belgisi V0-Vq tapawudyň belgisine gabat gelýär. Jemleýji IL tok bu naprýaženiýä görä 90o süýşmede bolýar. Vq<V0 ulgam induktiw iş düzgüninde, Vq>V0 sygym iş düzgüninde işleýär. Bu strukturalara baglylykda kompensirlemegiň uzaboýuna we keseleýin gurluşlary taslanylyp ulanyşa girizilýar.
+4.9. Keseleýin kompensirleme – STATCOM (STATic synchronous COMpensator-statiki sinhron kompensirleýji)
+STATCOM  kompensirleýjiler  reaktiw  kuwwaty  sarp  etmeklige  ýa-da
+öndürmeklige niýetlenen hem bolsalar, olaryň ulanylmasy ykdysady görkezijiler sebäpli statiki kompensirleme bilen çäklendirilýär [61].
+Adatça max=QF+QSTATCOM we Qmin=QF-QSTATCOM,  özem QSTATCOM torda ýüküň ýok wagty hem reaktiw kuwwaty sarp etme mümkinçiligini üpjün etmek maksady bilen QF-den uly alynýar.
+Birikme nokadynda naprýaženiýe hemişelik bolanynda STATCOM kompensirleýjiler özüni SVC kompensir- leýji  ýaly  alyp  barýar.  Ýöne  kuwwaty
+4.17-nji surat. STATCOM shemasy
+çäklendirme režiminde STATCOM kompensirleýjiler tok çeşmesi bolýan bolsa SVC kompensirleýjiler kondensator häsiýetnama geçýär. STATCOM kompensirleýjileri şeýle hem aktiw süzgüçler hökmünde hem ulanyp bolar. Bu kompensirleýjileriň köp dürli funksiýalaryndan:
+Reaktiw kuwwaty sarp etme ýa-da öndürme ýoly bilen naprýaženiýäni sazlama;
+Asinhron yrgyldylary basmaklyk ýaly görnüşlerini görkezmek bolar.
+Naprýaženiýe peselmesinde SVC kondensator ýaly işläp, reaktiw kuwwat naprýaženiýäniň derejesine baglylykda peselýär. STATCOM ulgamlar bu ýagdaýda hemişelik toguň çeşmesi iş düzgünine geçýär. Kondensatoryň çykyşlaryndaky naprýaženiýe hemişelik saklanyp bilner.
+4.10. Reaktiw kuwwatyň tiristorly statiki kompensatorlary (TSK)
+Ulgam (4.18-nji surat) reaktiw kuwwatyň uly we çalt üýtgemeleri bilen baglanyşykly elektrik energiýasyny geçirmek we paýlama dürli meselelerini çözmek üçin giňden ulanylýar.
+4.18-nji surat. Tiristorly statiki kompensatorlaryň liniýa birikdiriliş shemasy
+TSK-nyň esasy shemasy buýrujynyň talabyna baglylykda tora hemişelik dakylan ýa-da öçürijiler bilen kommutirlenýän ýokary garmonikalaryň süzgüçleri ýaly sazlanan kondensator batareýalary – süzüji-kompensirleýji zynjyry (SKZ) we tiristorlar bilen dolandyrylýan üç fazanyň üçburçlugynda kondensator batareýalaryna parallel dakylan reaktorlary – tiristorly-reaktor topary (TRT) öz içine alýar [88].
+Tiristorlaryň açylma burçy energetiki ulgamdaky reaktiw kuwwaty ýa-da ýüküň toguny reaktorda yzarlar ýaly çalt üýtgedilip bolýar.
+TSK-nyň nominal kuwwaty we shemasy her takyk obýekt üçin elektrik üpjünçiliginiň shemasyna, kompensirlenýän ýüküň görnüşine we elektroener-giýanyň hil boýunça talabyna baglylykda saýlanylýar. Her aýry ýagdaý üçin TRT-niň we SKZ-niň talap edilýän kuwwaty hasaplanylýar we olaryň düzümi kesgitlenýär.
+TSK-nyň awtomatiki dolandyryş ulgamy ýüküň reaktiw kuwwatynyň çalt kompensirlenmegini we berlen baha baglylykda sazlanylýan ululygyň saklanylmagyny üpjün edýär, TSK-nyň goragyny, bozulmalaryň gözegçiligini we signalizasiýasyny ýerine ýetirýär we buýrujynyň kesgitli talaplaryna görä özgertmek mümkinçiligi bar.
+Tiristor wentilleriň dolandyryjy şkafy: tiristorlaryň dolandyryjy elektriki impulslaryny ýagtylyga özgerdýär we olary optiki-süýüm geçirijileriň kömegi bilen ýokary potensiala geçirýär, her tiristor ýaçeýkadan gözegçilik ýagtylyk impulsyny kabul edýär we zaýalanan tiristorlaryň mukdaryny we ýerleşen ýerini bellige alýar. TSK elektrik üpjünçiligi liniýalarynda:
+- geçirmegiň statiki we dinamiki durnuklylygyny ýokarlandyrmak;
+- ulgamyň uly gozgalaňlarynda naprýaženiýäniň üýtgemelerini kiçeltmek;
+- naprýaženiýäni durnuklaşdyrmak;
+- içki aşa naprýaženiýeleri çäklendirmek;
+- geçirilýän uly kuwwatlarda durnuklylygyň gowulanmagynyň hasabyna elektrik üpjünçiliginiň geçirijilik mümkinçiligini ýokarlandyrmak;
+- toguň ýokary garmonikalarynyň süzülmek ýaly wezipeleri ýerine ýetirip biler.
+4.11. Uniwersal kompensirleýji UPFC (Unified Power Flow Controller –energiýa akymlaryny dolandyrmagyň unifisirlenen ulgamy)
+STATCOM ulgamynyň we SSSC beýleki görnüşleriniň kuwwaty gaty uly bolup, ýeterlik sygymy bolan energiýa toplaýjysyz olary ulanmak kyn bolýar. Şeýle mümkinçilik bolmadyk ýagdaýynda faza süýşüriji transformator ulanylandaky ýaly transport burçunyň ululygyny has çalt dolandyrar ýaly şert döretmeli. UPFC ulgam energiýa toplaýjysyz ony ýerine ýetirmäge mümkinçilik döredýär. UPFC  ulgam STATCOM we SSSC ulgamlaryň birikmesi bolup durýar [51].
+4.19-njy surat. Uniwersal kompensirleýjiniň struktura shemasy
+Ol aşakdaky wezipeleri ýerine ýetirmäge mümkinçilik berýär:
+Naprýaženiýäni gönümel dolandyrmak. Keseleýin kompensirleme bilen kadalaşdyrylan naprýaženiýeleri goşmak we aýyrmak. Bu täsirler reaktiw kuwwatyň üstünde ýerine ýetirilýär;
+Keseleýin kompensirleýji reaktiw kuwwaty sarp etme ýa-da gaýtarma düzgünine geçirme bilen keseleýin özgerdijini dolandyrmak. Bu ýagdaýda naprýaženiýe hemişelik saklanmaly;
+Uzaboýuna kompensirleýji – aragatnaşyk toguna görä 90o süýşürme bilen yzygider naprýaženiýäni goşmak esasynda ýitgileri azaltmak;
+Fazasüýşüriji gurluş – girişe görä faza süýşmesiniň ululygyny çykyşda naprýaženiýäniň fazasyny we ululygyny uzaboýuna saklamak.
+Şeýle hem bu gurluş reaktiw we aktiw kuwwaty bile dolandyrmaly bolanda hemme wezipeleri ulanmaga mümkinçilik berýär. Häzirki döwürde ulanyşda bu gurluşlar az hem bolsa, geçirilýän kuwwaty ýokarlandyrmada bu innowasion tehnologiýa bolup durýar.
+IV bap boýunça netijeler
+Türkmenistanda häzirki döwürde ulanylýan 500 kW ulgamlardan kuwwatyň az mukdarynyň geçirilýändigi sebäpli, liniýanyň induktiw garşylygyny kompensirleýji kondensatorlary ornaşdyrmak zerurlygy ýok.
+Reaktiw kuwwaty kompensirlemek üçin elektrik stansiýalaryň sinhron ýa-da asinhronlaşdyrylan generatorlaryny ulanmak öndürilýän aktiw kuwwatyň azalmasynyň hasabyna ýerine ýetirilýär.
+Reaktiw kuwwaty kompensirlemegiň innowasion tehnologiýalary dünýä tejribesinde hem doly öwrenilmändigi, her sebit üçin aýratyn tehniki-ykdysady taslamalaryň zerurlygy uly çykdajylary talap edýär.
+Tiristorly ýa-da tranzistorly dolandyryş ulgamlaryny ulanmagyň şertlerini kesgitlemek üçin modelirleme usulyny ulanmaly.
+V BAP. REAKTIW KUWWATY KOMPENSIRLEÝJI GURLUŞLY ELEKTRIK ÜPJÜNÇILIGI LINIÝALARYNY MODELLERDE DERŇEMEK
+5.1. Elektrik energetiki ulgamlary matematiki modelirlemäniň esasy usullary
+HL uzaboýuna udel ululyklaryny hasapalamada ulanylýan esasy çeşme hökmünde 1926-njy ýylda J. Karson tarapyndan düzülen usul ulanylýar. Bu usul häzirki döwürde hem elektrik gurnawlary saýlamak we gysga utgaşma toklary hasaplamak boýunça Ugrukdyryjy gözükdirmelere baglylykda gysga utgaşma toklary hasaplamak üçin HL çalşyrma shemasynyň garşylyklary kesgitlenilende ulanylýar.  HL uzaboýuna garşylyklary kesgitlenende J. Karson tarapyndan dereje hatary bilen ýakynlaşdyrma esasynda integral özgertme ulanylan. Bu usul bilen alnan HL garşylygynyň induktiw we aktiw bahalary 50 Hz ýygylykly liniýalarda hasaplamalar üçin deňlemelerde ulanarlyklydyr.
+Islendik häzirki zaman EEU uly, çyzykly däl, dinamiki ulgam bolup durýar. Şeýle ulgamlary taslamak, derňemek we ulanmak durnukly görnüşlerden tapawutlylykda kadaly, awariýa we awariýadan soňky iş düzgünlerinde prosesleriň geçişi barada takyk maglumaty almagyň çylşyrymlylygy sebapli kyn mesele bolup durýar. Şeýle hem EEU öwrenmekde hakyky barlaglary geçirmek mümkin bolmaýanlygy kynçylyk döredýär. Netijede, EEU barada zerur maglumaty almagyň esasy usuly matematiki modelirleme bolup durýar. Şeýlelikde, kompensirleýji gurluşlary öwrenmek üçin EEU modelinde ulanmaklyga uýgunlaşdyrylan gurnawyň matematiki modelini döretmeli. Matematiki modelirlemäniň ýaramlylygy iki esasy meselä bagly bolar [98]:
+EEU esasy gurnawlarynyň matematiki modelleriniň dolulygy we takyklygy;
+Ýokary takyklykda we zerur wagt çäginde ulanylýan serişdeleriň deňlemeler ulgamynyň hasaplamasyny  ýerine ýetirme mümkinçiligi.
+Häzirki döwürde prosesleri görkezmegiň fiziki-matematiki derejesi EEU gurnawlarynda kadaly we kadaly däl iş düzgünlerinde bolup geçýän prosesleriň hemme spektrini ýazmaga mümkinçilik berýär. Ýöne, alnan matematiki model differensial deňlemeleriň ýokary derejeleriniň berk ulgamy bilen ýazylar. Differensial deňlemeleriň berlen ulgamyny çözmek üçin programma toplumlarynyň köpüsi matematiki modelleri ýönekeýleşdirmäge we olary çözmegiň  şertlerini çäklendirmäge getirýän sanly usullary ulanýarlar. Ygtybarly we takyk netijeleri almak üçin modelirleme serişdeleri aşakdaky talaplary kanagatlandyrmaly:
+EEU esasy we kömekçi gurnawlarynyň ýokary hilli matematiki modelleri;
+Çäksiz wagtda gurnawyň kadaly we kadadan çykma prosesleriniň mümkin bolan dürli spektrinde görkezmegiň ýaramlylygy;
+Real wagtda EEU hemme düzgünlerini modelirleme mümkinçiligi.
+Dolandyrylýan gurnawlaryň çylşyrymlylygy sebäpli, EEU düzgünlerini dolandyrmak diňe energetiki ulgamyň hasaplama modelini ulanmak bilen ýerine ýetirilip bilner. EEU dolandyrmagyň hili onuň hakyky ýagdaýyna ulanylýan modeliň gabat gelmesine we onuň esasynda çözülýän meselelerine baglydyr. Şoňa baglylykda dolandyrylýan gurnawa EEU hasaplama modelini ýakynlaşdyrmak we onuň ululyklaryny periodiki sazlamak energetiki ulgamyň dolandyryş ulgamyny döretmek wajyp mesele bolup durýar.
+Matematiki model – gurnawyň kesgitleýji häsiýetleriniň arasyndaky baglanyşygy gurnaýan, matematiki gatnaşyklaryň (deňlemeleriň, deňsizlikleriň) kömegi bilen real gurnawy suratlandyrmakdyr.
+Matematiki modelirleme usulynyň manysy matematiki modelleri gurnap, olaryň häsiýetlerini öwrenmek we onuň esasynda real gurnawyň esasy kanuna laýyklyklaryny we funksionirleme aýratynlyklaryny tapmaklyga düşünilýär.
+Üýtgeýän toguň üçfaza elektrik torunyň (senagat ýygylygy) çalşyrma shemasy DD (durnuklaşan düzgünde) hasaplamada gurluşlary berlen takyklyk bilen modelirlemäge mümkinçilik berýän toruň topologiýasy we faza geçirijilikleriniň we garşylyklarynyň kompleks ululyklaryny görkezýär.
+DD hasaplamasy üçin ulanylýan matematiki modeli elektrik tory üçin Kirhgofyň kanunyna gabat gelýän aýdyň däl ulgamlar bilen görkezilýän akym paýlanma deňlemeleri (5.1) bilen ýazyp bolar [48]:
+W(X,Y)=0                                         (5.1)
+Bu ýerde W – wektor-funksiýa; Y – düzgüni kesgitleýän garaşsyz ululyklaryň wektory; X – Y fiksirlenensoň (5.1) deňlemeden kesgitlenýän düzgüniň garaşsyz ululyklarynyň wektory.
+DD hasaplamada (5.1) deňleme hökmünde düwünlerdäki toklaryň deňligi hökmünde ýazylan düwün naprýaženiýeleriň deňlemesi ulanylýar:
+(5.2)
+Bu ýerde  – kompleksleýin düwün togy;  – i düwünden j düwne akýan tok, ýa-da düwündäki aktiw we reaktiw kuwwatlaryň deňliginiň deňlemesi.
+X garaşly we Y garaşsyz ululyklaryň wektorlary başlangyç maglumatlary berme usulyna we meseläniň goýluşyna baglylykda, düzgüniň dürli ululyklaryny özünde saklap biler. DD operatiw hasaplamalary ýerine ýetirilende käbir düwünler üçin garaşsyz üýtgeýjiler – aktiw we reaktiw kuwwatlar (P-Q düwünler) berilýär, beýleki düwünlerde aktiw kuwwat we naprýaženiýäniň moduly (P-U düwünler) görkezilip, şeýle düwünler reaktiw kuwwatlar boýunça deňagramlaşdyrylan diýilýär. Düwün naprýaženiýeleriň kompleksi – polýar ýa-da dekart koordinata-larda ýazylýan garaşly üýtgeýjilerdir.
+EEU durnuklaşan düzgüniň çyzykly däl deňlemeleri üçin çözgüdiň ýeke-täk iterasiýa usuly bar. Berlen meseläni çözmek üçin Nýuton usuly we onuň kämilleşdirmeleri oňaýly hasaplanýar, sebäbi onuň giňden ýaýramasyna ýardam berýän çalt kwadratiki ýakynlaşmany ulanýar.
+Nýuton usuly adaty görnüşde täsirliginiň tizligi pes bolýar we DD operatiw hasaplamalaryny ýerine ýetirmek üçin durnuklaşan düzgüniň modeline ýa-da hasaplama usullaryna girizilýän dürli ýönekeýleşdirmelere esaslanan hasaplamanyň has çalt täsirli usullary taýýarlanylan. Bu rugsat bermeler ahyrky netijä kän täsir etmeýär. Hasaplamalar üçin elektrotehnikanyň esasy kanunlaryny ulanmaly [28].
+Senagat torunyň elektrik togy sinusoidal kanun boýunça wagtda üýtgeýär:
+(5.3)
+Sinusoidal üýtgeýän togy mukdar taýdan görkezmek üçin ýarym periodda onuň orta bahasyny ulanýarlar:
+(5.4)
+Şeýle hem başgaça orta kwadratiki ýa-da netijeleýji diýip atlandyrylýan sinusoidal üýtgeýän ululygyň täsir bahasy düşünjesi-de ulanylýar:
+(5.5)
+Sarp edijä berilýän energiýa wagtyň kesgitli periodynda kuwwatyň orta bahasy bilen kesgitlenýär, şonuň üçin elektrotehnikada kuwwatyň periodda orta bahasy wajyp ululyk bolup durýar:
+(5.5)
+Bu kesgitlemä aktiw kuwwat, başgaça aýdylanda – wagt birliginde peýdaly iş edýän we energiýanyň talap edilýän görnüşlerine özgerdilýän kuwwat diýip aýdylýar.
+Reaktiw kuwwat diýip peýdaly iş etmeýän, ýöne reaktiw ýükleriň işlemegi üçin zerur düzüji bolup duran kuwwata aýdylýar:
+(5.7)
+Reaktiw kuwwatyň fiziki manysy: reaktiw kuwwat reaktiw elementleriň üýtgeýän elektrik we magnit meýdanlaryny döretmek üçin çeşmeden sarp edijä berilýän energiýanyň dörtden bir periodyna ortaça proporsional. Şeýlelikde, reaktiw kuwwat generator bilen sarp edijiniň arasynda periodda iki gezek aýlanýar. Şol sebäpli reaktiw kuwwat manysy boýunça “aktiw däl” kuwwat bolmak bilen elektrik energiýany geçirmegiň we özgertmegiň gurluşlaryny goşmaça ýüklendirýär, simleriň goşmaça gyzmasyna getirýär we umumy ýagdaýda elektrik energiýanyň hiliniň mukdar görkezijisi bolan kuwwat koeffisiýentini ýaramazlaşdyrýar.
+Sinusoidal däl düzgün üçin naprýaženiýäni we togy Furýe hatary bilen görkezip bolar:
+(5.8)
+Öz gezeginde elektrik üpjünçiliginiň üç faza ulgamy üçin toguň naprýaženiýä köpeldilmesinden kesgitlenýän doly kuwwatyň deňlemesi:
+(5.9)
+Bu ýerde  – toguň we naprýaženiýäniň garmonikalarynyň täsir bahalary;
+I – garmonikanyň tertip belgisi.
+Bu ýagdaýda doly kuwwatyň aktiw düzüjisi (5.5) kesgitlemä baglylykda periodyň dowamynda naprýaženiýäniň toga köpeltme hasylynyň orta bahasy ýaly tapylýar. Onda sinusoidal däl toguň aktiw kuwwaty aýry garmonikalaryň aktiw kuwwatlarynyň jemine deň bolar.
+(5.10)
+Umuman, peýdaly iş etmeklige toguň diňe I1 birinji garmonikasy däl-de, Ui iýmitlendiriji naprýaženiýe bilen garmoniki düzümi gabat gelýän i>1 bolanda ýüküň togunyň Ii ýokary ýygylykly düzüjileri hem gatnaşýar. Bu ýagdaýda, toguň garmonikasy iýmitlendiriji naprýaženiýäniň garmonikasy bilen däl-de, çyzykly däl ýük bilen döredilse, ol peýdaly iş ýerine ýetirmän, elektrik üpjünçiligi ulgamy boýunça reaktiw kuwwat bilen periodiki gaýtalanýan akym kuwwatlaryna gatnaşýar.
+5.1-nji surat. Sinusoidal naprýaženiýe çeşmesini we çyzykly däl
+aktiw ýüki modelirleme
+Bu ýerde u – toruň naprýaženiýesi; iý – ýüküň togy; ij – ýüküň togunyň esasy garmonikasy.
+Sarp edilýän toguň çyzykly däl häsiýeti bolan aktiw ýüküň we sinusoidal naprýaženiýe çeşmesi üçin (5.1-nji surat), peýdaly işi diňe toguň I1 birinji garmonikasy ýerine ýetirýär, şol wagtda i>1 bolanda Ii toguň ýokary garmonikalary U1 bilen ortogonallygy sebäpli kuwwatyň orta bahasy nol berip peýdaly iş etmeýär.
+5.2-nji a suratda naprýaženiýäniň suraty 1-nji we 5-nji garmonikalardan döredilen, aktiw ýükdäki tok naprýaženiýäniň sinusoidal däl suratyny gaýtalaýar, toguň we naprýaženiýäniň garmoniki düzüjileri meňzeş (5.2-nji b surat).
+5.2-nji surat. Sinusoidal däl naprýaženiýe çeşmesi we aktiw ýüküň modelirlenmesi
+Şeýlelikde, bu ýagdaýda (5.10) baglylykda esasy I1 garmonika bilen  ýokary ýygylykly I5 garmonika hem peýdaly iş edýär.
+5.2. S. Fruze boýunça reaktiw kuwwat düşünjesi
+XX asyryň 30-njy ýyllarynda nemes alymy S. Fruze elektrik togunyň funksiýasyny aktiw we “aktiw däl” düzüjiler görnüşde kesgitlemekligi hödürleýär:
+(5.11)
+Bu ýerde ip – aktiw garşylygyň toguna deň bolan, aktiw tok; iq – ýüküň çyzykly däl gyşarmalary bilen bilelikde reaktiw tok.
+5.3-nji surat. S. Fruze çalşyrma shemasy
+Ýüküň togunyň aktiw düzüjisi:
+(5.12)
+Reaktiw düzüji doly we aktiw toklaryň tapawudy ýaly kesgitlenýär:
+(5.13)
+Soňra orta bahalaryň matematiki apparatyny ulanyp, indiki deňlemeler alynýar:
+(5.14)
+Ortogonallygy hasaba almak bilen
+(5.15)
+S. Fruze indiki deňlemäni alýar:
+(5.16)
+Ony naprýaženiýä köpeldilende belli gatnaşyk alynýar:
+(5.17)
+Şeýlelikde, S. Fruze doly kuwwaty orta kwadratiki bahalary hasaplamagyň kömegi bilen aktiw we reaktiw düzüjilere bölmekligi hödürledi we reaktiw düzüjini kompensirleme zerurlygyny görkezdi.
+S. Fruze nazaryýetine esaslanan algoritm boýunça işleýän häzirki zaman reaktiw kuwwaty kompensirleýji gurluşyň işlemesinde orta bahalaryň matematiki apparatynyň ulanylmagy sebäpli, kompensirleýji gurluşlaryň pes dinamiki häsiýetleri ýüze çykýar.
+Liniýanyň dürli iş ululyklaryny modelirlemek üçin “MultiSim”, “MatLab” programma paketlerini ulanyp bolar.
+5.3. MultiSim programmasynda liniýany modelirlemek
+MultiSim programmasynyň kömegi bilen liniýanyň statiki ýagdaýynda ýüküň ululyklaryny üýtgetmek bilen kuwwaty sazlama mümkinçiliklerine seredip bolar (5.4-nji surat). Programma paketinde standart iýmit çeşmeleri, garşylyklar ýarymgeçiriji enjamlar, gözegçilik abzallar berilýär [37]. Seredilýän ýagdaý üçin bir faza iýmit çeşmesini almak amatly. Programma paketinden alnan standart enjamlary liniýanyň hasaplanan ululyklaryna çenli bahasyny üýtgedip, berlen suratdaky yzygiderlikde birikdirmeli. Shema işe goýberlende ýüküň bahasyny üýtgedip, liniýadan geçýän toguň üýtgemesine, ýükdäki naprýaženiýäniň üýtgemesine gözegçilik edip bolýar.
+5.4-nji surat. Liniýanyň ululyklaryny dolandyrmagyň MultiSim
+programmasyndaky ýönekeýleşdirilen shemasy
+Reaktor hökmünde alnan induktiwlige birikdirilen tiristorlaryň dolandyryş impulsyny üýtgetmek bilen ýükdäki naprýaženiýäniň sazlanylyşyna gözegçilik edip bolar. Programmada naprýaženiýe bilen toguň faza tapawudyna gözegçilik üçin ossilografy ulanmak bolar. Multimetriň we grafik gurnaýjynyň kömegi bilen aktiw we reaktiw kuwwatlaryň görkezmelerini alyp bolýar. Bu programmanyň esasy kemçilikleri geçiş prosesleri görkezmeýänligi we iş takyklygynyň pesligidir. Şeýle hem tiristorlara dolandyryş signallary diňe proporsional kanun esasynda taýýarlamaklyk pes netijäni berýär. Dolandyryşyň ýokary takyklygyny gazanmak üçin modelirlemäniň täze usullaryna seretmeli.
+5.4. H. Akagi asyl we kämilleşdirilen nazaryýetleri
+XX asyryň ahyrlarynda ýarymgeçirijili tehnikanyň ösmesi kompensirleýji gurluşlaryň taslamasyna täze çözgütleriň girizilmesine getirdi. H. Akaginiň ýolbaşçylygynda ýapon alymlarynyň topary tarapyndan 1980-nji ýylda pursat kuwwatynyň nazaryýeti ýa-da p-q nazaryýet (p-q Theory) ady bilen belli “üç faza ulgamlarda pursat reaktiw kuwwatyň umumylaşdyrylan nazaryýetiniň” esasy ýagdaýlary döredilýär [97].
+Soňra ol goşmaça işlenilip, kämilleşdirilen p-q nazaryyeti (Modified p-q Theory) ady bilen ýaýrady. H. Akagi derňewleriniň esasynda toklaryň we naprýaženiýeleriň pursat bahalarynyň (a-b-ç) koordinatalar ulgamyny E. Klarkyň çyzykly-ortogonal özgertmesiniň kömegi bilen 0-α-β koordinatalar ulgamyna özgertmekligi ulanýar.
+(5.18)
+(5.19)
+5.5. Asyl p-q nazaryýet
+1983-nji ýylda üç faza dört simli ulgamda pursat aktiw p0, pαβ kuwwatyny we qαβ pursat reaktiw kuwwaty kesgitlemek üçin kesgitleme hödürlenýär:
+(5.20)
+Bu ýerden pursat aktiw we reaktiw kuwwatlar:
+(5.21)
+(5.22)
+Nol yzygiderligiň pursat bahasy:
+(5.23)
+Şeýle hem ters özgertme hödürlenen:
+(5.24)
+Bu ýerde
+Şonlukda, toklary α-β-0 koordinatalarda gönümel görkezme mümkinçiligi döreýär:
+(5.25)
+Bu ýerde iαp – a ok boýunça pursat aktiw tok;
+iaq – a ok boýunça pursat reaktiw tok;
+iβp – β ok boýunça pursat aktiw tok;
+iβq – β ok boýunça pursat reaktiw tok.
+Bu ýagdaýda kuwwaty hasaplamak boýunça kesgitlemeler indiki görnüşde bolar:
+(5.26)
+5.6. Kämilleşdirilen p-q nazaryýet
+Kämilleşdirilen nazaryýete baglylykda pursat p aktiw kuwwat we pursat reaktiw kuwwatyň q0, qα, qβ üç düzüjisi kesgitlenýär.
+(5.27)
+Onda toguň kesgitlemesi:
+(5.28)
+Bu ýerden α-β-0 koordinatalarda toklar:
+(5.29)
+Bu ýerde
+i0p – pursat aktiw toguň nol yzygiderligi;
+i0q – pursat reaktiw toguň nol yzygiderligi.
+H. Akagi nazaryýetiniň esasynda kompensirleýjini dolandyrmagyň strategiýasy asyl p-q nazaryýet kompensatoryň   toklaryny kesgitleýär:
+(5.30)
+Soňra kompensirlenmeli kuwwatyň , ,  düzüjilerini kesgitlemeli, mysal üçin:
+(5.31)
+ýagdaýda kompensirlenme toklary indiki usulda hasaplanýar:
+(5.32)
+Soňra üýtgeýjileri tersine a-b-ç koordinatalar ulgamyna özgertmeli:
+(5.33)
+Öz gezeginde kämilleşdirilen p-q nazaryýet kompensirleme  toklary kesgitleýär:
+(5.34)
+Kompensirlenmeli kuwwatlaryň indiki düzüjilerini saýlap:
+(5.35)
+Kompensirlemäniň toklary üçin kesgitleme indiki görnüşe geçýär:
+(5.36)
+Kompensirleme toklaryny a-b-ç ulgama özgertmek üçin Klarkyň ters özgertmesini ýerine ýetirmeli.
+Doly kuwwatyň kompensirlenmeli düzüjisiniň mukdaryny saýlamak toruň togunyň suratyny kesgitleýär.
+Original we giňeldilen p-q nazaryýetiň aýratynlyklary:
+nazaryýetiň maglumatlary islendik üç faza ulgama (üç ýa-da dört simli, deňagramlaşdyrylan ýa-da simmetriki däl, tok we naprýaženiýäniň garmoniki düzüjisi bolan ýa-da onsuz) ulanmak bolar.
+p-q nazaryýetiň iki görnüşi boýunça hem döredilen dolandyryş kuwwatlaryň pursat bahalaryny hasaplamaga esaslanan, şonuň üçin hem orta bahalaryň abzallaryna esaslanan dolandyryş ulgamyna garanda has gowy dinamikasy bolýar;
+hödürlenýän usul bilen pursat bahalaryň hasaplanmasy dolandyryş ulgamynyň mikroprosessorlaryna ýokarlandyrylan talaplary bildirmeýär;
+dolandyryşyň birnäçe: ýüküň pursat kuwwatynyň hemişeligini saklamak boýunça, ýüküň toguny korrektirleme boýunça we beýleki görnüşleri ulanylyp bilner.
+H. Akagi nazaryýeti boýunça gurnalan dolandyryş ulgamlarynyň esasy kemçiligi: kompensirleýji toklar döredilende çeşmäniň toklary we kuwwatyň pursat wektorlary bilen göni aragatnaşygynyň bolmazlygydyr.
+5.7. Pursat kuwwatyň d-q nazaryýeti
+d-q koordinatalar (d kese ok, q onuň kwadratuasy) ýokarda seredilen nazaryýetlerde ulanylan α-β koordinatalara görä θ burç bilen kesgitlenýär. α-β-0 koordinatalar ulgamyny d-q-0 koordinatalar ulgamyna özgertmeklige R. H. Park özgertmesi ady bilen belli:
+(5.37)
+Eger, d-ok naprýaženiýe wektory bilen ugry boýunça gabat gelýän bolsa, nol yzygiderliginiň düzüjisi hemişelik we özgertme indiki şekilde bolýar:
+(5.38)
+(5.39)
+d-q nazaryýetiň kompleks kuwwaty doly kompleks kuwwatyň analogy bolup durýar:
+(5.40)
+Bu ýerde pp, qp – R. H. Park hakyky we hyýaly kuwwatlar:
+(5.51)
+(5.52)
+Liniýanyň ýa-da ýüküň ululyklarynyň üýtgemesinde ýüke berilýän hakyky we maksimal kuwwatlaryň bahasyny täzeden hasaplamaly bolýar.
+Liniýanyň girişindäki we çykyşyndaky naprýaženiýe Klark özgertmesiniň (82) kömegi bilen ortogonal koordinatalar ulgamynyň tekizliginde tekizlik wektoryna getirilýär:
+(5.53)
+Bu ýerde  – αβ koordinatalar ulgamynyň okuna naprýaženiýeleriň proýeksiýasy, ua, ub, uç – toruň faza naprýaženiýeleriniň pursat bahalary, u0 – diňe simmetriki däl ulgamda bolýan nol yzygiderligiň komponenti.
+ua, ub proýeksiýasynyň esasynda toruň naprýaženiýesiniň U amplitudasy we θ fazasy hasaplanýar:
+i                                   (5.54)
+Tekizlik wektoryny ulanma usuly sinusoidal naprýaženiýeleriň simmetriki ulgamlary üçin wagtyň her pursatynda gijä galmalaryň bolmadyk ýagdaýynda faza naprýaženiýeleriň amplitudasyny bahalandyrmaga mümkinçilik berýär. Hasaplama gijä galmalar onuň orta kwadratiki ululygyny bahalandyrma algoritmi ýa-da Furýe özgertmesi ulanylanda goşulyp bilner.
+Alnan aktiw we reaktiw kuwwatlaryň ululyklary boýunça girişdäki naprýaženiýäniň hasaplanan amplitudasynda ýükde sarp edilýän aktiw we reaktiw toklaryň pursat bahalary hasaplanýar:
+(5.55)
+Ýokarky deňleme boýunça hasaplanan toklaryň pursat bahalary dolandyrylýan tok çeşmeleri üçin buýruk signallary ýaly ulanylýar. Şeýlelikde aktiw we reaktiw kuwwatlary sarp etmäni dolandyrma mümkinçiligi bilen ýük modelirlenýär.
+5.8. Sazlama häsiýetnamalary we awtomatiki sazlamagyň esaslary
+Üýtgeýän naprýaženiýäniň sazlaýjylary üçin ýüküň häsiýetine baglylykda sazlama häsiýetnamalaryň iki esasy görnüşi ulanylýar [50].
+Sazlaýjy aktiw-induktiw ýüke işläninde çykyş naprýaženiýäniň birinji garmonikasynyň täsir bahasynyň α burça baglanyşygy esasy görkeziji bolup durýar. Birfaza sazlaýjy üçin bu sazlama häsiýetnamany çykyş naprýaženiýäniň egriligini Furýe hataryna dargatmak bilen alynýar, birinji garmonikanyň sinus düzüjisi bolsa aşakdaky görnüşde bolar:
+(5.56)
+Birinji garmonikanyň täsir bahasynyň kosinus düzüjisi:
+(5.57)
+Şeýlelikde, sazlaýjynyň çykyş naprýaženiýesiniň birinji garmonikasynyň täsir bahasy giriş naprýaženiýäniň täsir bahasyna baglylykda, ýagny sazlaýjynyň birinji garmonika boýunça sazlama häsiýetnamasy:
+(5.58)
+Bu ýerde sazlama häsiýetnama sazlaýjynyň kesip işleme režimi sebäpli diňe dolandyryşa (α burça) däl-de, ýüküň zynjyrynyň ululyklaryna (λ) hem bagly bolar.
+Süýşmekligiň giriş koeffisiýenti we kuwwat koeffisiýenti. Naprýaženiýäni sazlaýjynyň ikinji esasy häsiýetnamasy onuň giriş energetiki häsiýetnamasy – giriş kuwwat koeffisiýentiniň çykyş naprýaženiýäni sazlama derejesine baglylygy bolup durýar. Giriş kuwwat koeffisiýenti süýşme koeffisiýentiniň giriş toguň gyşarma koeffisiýentine köpeltme hasylyna deňligi sebäpli görkezilen köpelijiler üçin aýry baglanyşyklary tapmaklyk amatly [74].
+Sazlaýjynyň giriş togunyň gyşarma koeffisiýentini hasaplamak üçin onuň pursat bahalarynyň analitiki ýazgysy zerur. Toguň ýarymtolkunynyň ýazgysy:
+(5.59)
+Bu deňlemäniň çylşyrymlylygy sebäpli giriş toguň hiliniň ýakynlaşan bahasyny ulanýarlar. Netijede sazlaýjynyň giriş togunyň gyşarma koeffisiýenti:
+(5.60)
+Kuwwatly tiristorly dolandyrylýan gurluşlar we tiristorly öçürijiler bilen degişlilikde reaktorlaryň kuwwatyny üznüksiz dolandyrmak we kondensator gurluşlaryň kuwwatyny diskret üýtgetmek mümkinçilikleri aýlanýan mehanizmli sinhron kompensatorlara garanda has ygtybarly, çalttäsirli we arzan rewersiw dolandyrylýan statiki kompensatorlary (STK) gurnamaga mümkinçilik berýär.  Seksionirlenen kondensatorlaryň kommutirlenmesinde ýüze çykýan aýratynlyk-laryna baglylykda, STK-lary üznüksiz dolandyrylýan reaktor böleginden durýan we hemişelik birikdirilen ýa-da bölekleýin öçürilip, işe girizilýän gurluşly ýasamaklyk maksadalaýyk bolýar.
+Üznüksiz dolandyrylýan reaktorlar (STK) sarp edýän reaktiw kuwwatynyň az ýükünde (tiristorlaryň işe girme burçlarynyň uly bolmagynda π/6<ά<2π/3) toguň we naprýaženiýäniň garmoniki düzüjilerini generirleýänligi sebäpli, olary seksionirlemeli we kuwwatlaryny diskret-üznüksiz dolandyrmaly bolýar, ýagny kondensator gurluşlary bölekleýin öçürmek bilen tiristorlaryň işe girme burçuny π/6<ά<π/2 saklamak zerur.
+Rewersiw STK-lar üçin diskret täsirli elementleri bolan reaktiw kuwwatyň analog awtomatiki sazlaýjysy we kompleksleýin dolandyryşyň we goragyň mikroprosessorly awtomatiki ulgamy (DGAS) ulanylyp (5.5-nji surat) bilner [36].
+5.5-nji surat. Dolandyrmaklygyň struktura shemasy
+Awtomatiki sazlaýjylaryň analog we sanly sazlaýjy täsirleri naprýaženiýäniň ΔU üýtgemesi, onuň birinji hem-de ikinji önümleri we Elektrik stansiýanyň generatorlarynyň sinhron yrgyldylarynyň köşeşdirilmegine ýardam edýän liniýanyň kuwwat akymynyň Δ/PL üýtgemesiniň signaly boýunça  formirlenýär.
+Analog sazlaýjynyň we mikroprosessorly DGAS-yň sazlaýjy täsiriniň suraty degişlilikde, ölçeg we hasaplaýjy bölekleriniň funksionirlemesini görkezýän aşakdaky p- we z- operator deňlemeler bilen kesgitlenýär:
+Analog awtomatiki sazlaýjy:
+(5.61)
+DGAS sanly sazlaýjylar:
+(5.62)
+Ýokardaky deňlemä baglylykda sanly DGAS-yň hasaplaýjy böleginiň çykyş signaly diskret wagtda Us(nT) funksiýa bolup durýar:
+(5.63)
+bu ýerde Δ/P(nT-T) – sanly real differensiatoryň diskretleşdirmäniň geçen interwalyndaky çykyş signalynyň (kuwwatyň üýtgeme signaly) diskret bahasy.
+Bu deňlemäniň ΔU naprýaženiýäniň üýtgemesine proporsional düzüjisi STK-nyň generirlenýän ýa-da sarp edilýän reaktiw kuwwat bilen ýüklenilişini kesgitleýär. Naprýaženiýäniň birinji we ikinji önümleriniň signallary naprýaženiýäniň üýtgemesi boýunça ýokary güýçlendirme koeffisiýentlerde işleýän awtomatiki sazlama ulgamyny durnuklaşdyrýar. Elektrik üpjünçiligi liniýasynyň aktiw kuwwatynyň üýtgemesini ΔPL boýunça real differensirleýji zynjyr bilen formirlenýän signal elektrik üpjünçiligindäki elektromehaniki geçiş prosesleriniň köşeşdirmelerini üpjün edýär. Olary gowy netijeli dempfirleme şertleri boýunça real differensirleýjiniň TD.R wagt hemişeligi saýlanylýar [85]. Shemany we sazlama funksiýalaryň netijelerini programma üpjünçiligini ulanmak bilen derňemek bolar.
+5.9. Elektrik üpjünçiligi liniýasyny MATLAB/Simulink
+programmasynda modelirlemek
+Elektrik geçiriji liniýanyň ýa-da ýüküň ululyklarynyň üýtgemesinde energoulgamyň işini optimallaşdyrmak üçin ýüke berilýän hakyky we maksimal kuwwatlaryň bahasyny täzeden hasaplamak zerurlygy döreýär. Ylmy işde Mary DES-ni Özbegistan Respublikasynyň “Garaköl” podstansiýasy bilen birikdirýän      L-511 500 kW naprýaženiýeli elektrik üpjünçiligi liniýasynyň iş prosesi bölekleýin derňelýär. Derňewde MATLAB/Simulink imitirleýji modelirleme programmasyn-da ýükli elektrik üpjünçilik liniýasynyň modeline seredilýär. Ol Pý ýüküň ululygynyň berlen bahalarynda U2 – ýükdäki naprýaženiýäni, ΔU – zynjyrdaky naprýaženiýe peselmesini, liniýanyň başyndaky Pl – aktiw we Ql – reaktiw kuwwatyň ululyklaryny kesgitlemäge mümkinçilik berýär.
+Seredilýän elektrik üpjünçilik liniýasyny modelirlemek üçin degişli programmanyň SimPowerSystems kitaphanasynyň bloklary ulanylýar. Hasaplamalary ýerine ýetirmek üçin deslapky ýagdaýda ulgamyň boş iş düzgünindäki reaktiw kuwwatynyň ululygy kesgitlenýär. Ýüksiz liniýanyň modeliniň struktura shemasy 5.6-njy suratda görkezilen [94].
+5.6-njy surat. Ýüksiz elektrik üpjünçilik liniýasynyň kompýuter modeliniň struktura shemasy
+Model indiki elementlerden düzülýär:
+Üçfazaly elektrik çeşmesi;
+Scope - derňelýän ululyklaryň wagta görä funksiýasyny gurýar;
+Üçfazaly ölçeýji - üçfazaly zynjyrlarda toklary we naprýaženiýeleri ölçeýär;
+Ýaýraýan parametrli elektrik üpjünçilik liniýasy – ýaýraýan parametrli elektrik üpjünçiliginiň üçfazaly liniýasyny modelirleýär;
+RLC Branch üç faza simmetriki ýüki modelirleýär. Ýüküň talap edilýän häsiýetine baglylykda ululyklary sazlap bolýar.
+Düzülen modeliň kömegi bilen 500 kW naprýaženiýeli elektrik üpjünçilik liniýanyň ýüksiz ýagdaýynda sygym geçirijiliginiň hasabyna naprýaženiýäni ýokarlandyryjy reaktiw kuwwaty generirleýändigini görmek bolýar. Ýurdumyzda öňden bar bolan, şeýle hem täze gurulan aşa ýokary naprýaženiýeli elektrik üpjünçilik liniýalarynda sygym häsiýetli reaktiw kuwwatyň jemleýji bahasyna deň bolan dolandyrylmaýan şuntirleýji reaktorlar ornaşdyrylan. Reaktorlar liniýanyň boş iş düzgüni üçin hasaplanyp, olar liniýanyň başynda we ahyrynda ýerleşdirilen.
+Bu reaktorlaryň induktiw bahasyny saýlamagyň hasabyna boş iş düzgüninde hem liniýanyň uzaboýuna naprýaženiýäniň nominal bahasyny saklamak bolar. Emma, ýüküň ululygynyň üýtgemegi bilen liniýadaky reaktiw kuwwatyň mukdary hem üýtgeýär. Şoňa baglylykda reaktorlary dolandyrmak zerurlygy döreýär.
+5.7-nji surat. Reaktiw kuwwatyň üýtgeme grafigi
+5.7-nji suratda elektrik energiýanyň sarp edijileriniň ýüküniň ulalmasynda reaktorsyz (1-nji egri), ahyrynda reaktorly (2-nji egri), başynda we ahyrynda reaktorly (3-nji egri) hem-de dolandyrylýan reaktorly (4-nji egri) liniýanyň reaktiw kuwwat boýunça ýitgileriniň üýtgeme grafigi görkezilen. Grafiklerden görnüşi ýaly, dolandyrylmaýan şuntirleýji reaktorlar sygym häsiýetli reaktiw kuwwatlary kompensirlemäge mümkinçilik berýän bolsa hem aktiw kuwwatyň sarp edilmesiniň ýokarlanyp, grafigiň induktiw häsiýetli bölege geçmesinde reaktor goşmaça ýük bolup durýar. Şeýlelikde, reaktoryň induktiw garşylygy ýüke berilýän toga baglylykda üýtgedilse, liniýanyň reaktiw energiýa boýunça ýitgisini azaltmaga mümkinçilik dörär. Modelde bu prosesi derňemek üçin statiki kompensirleýji (SVC) gurluş ulanylýar (5.8-nji surat).
+5.8-nji surat. Üýtgeýän ýük we SVC birikdirilen liniýanyň modeli
+Model üçin goşmaça elementler:
+Scope – derňelýän ululyklaryň wagta görä funksiýasyny gurýar;
+XY Graph – iki sany üýtgeýän ululygyň özara baglanyşygynyň grafigini gurýar;
+Display – sanly displeý (signalyň bahasyny san görnüşinde suratlandyrýar);
+Gain – güýçlendiriji blok;
+Dynamic Load – berlen programma boýunça aktiw we reaktiw garşylyklary üýtgeýän ýük;
+SVC – dolandyryjy buýruga baglylykda tiristorlaryň açylmasynyň/ ýapylmasynyň hasabyna kondensator batareýalary basgançaklaýyn ýa-da reaktoryň garşylygy endigan dolandyrylýan gurluş;
+Ground – ýere birikmäni şekillendiriji blok;
+TV – naprýaženiýäniň täsir bahasyny ölçeýji blok.
+Reaktiw kuwwatyň statiki kompensirleýji (SVC) gurluşy kuwwat akymlaryny dolandyrmak we ulgamyň durnuklylygyny ýokarlandyrmak üçin kuwwatly elektronikanyň elementlerini ulanýan, üýtgeýän togy geçirmegiň çeýe ulgamlaryna (FACTS) degişli häzirki zaman gurluşdyr. SVC ulgamyň reaktiw kuwwatynyň üýtgemesine baglylykda naprýaženiýäni sazlaýar. Ýagny, ulgamyň naprýaženiýesi peselende SVC reaktiw kuwwaty generirleýär (sygym bölegi işe girýär), naprýaženiýäniň ýokarlanmasynda bolsa reaktiw kuwwaty siňdirýär (induktiw bölek işe girizilýär). Kondensator batareýalary tiristorly açarlar bilen basgançakly, reaktor bolsa tiristorlaryň açylmasyny üýtgetmegiň hasabyna endigan sazlanylýar.
+5.9-njy suratda SVC-nyň liniýa birikdirilişiniň we dolandyryşynyň funksional shemasy görkezilen.
+5.9-njy surat. SVC-nyň liniýa birikdirilişiniň we dolandyryşynyň
+funksional shemasy
+Dolandyryjy zynjyr:
+Dolandyrylmaly naprýaženiýäniň göni yzygiderligini ölçeýän, orta bahanyň bir siklini ulanýan  ölçeg ulgamyndan;
+Ölçenilen Vm we berlen  Vref naprýaženiýeleriň tapawudynyň esasynda ulgamyň naprýaženiýesiniň hemişeligini üpjün edýän naprýaženiýe sazlaýjydan;
+Kondensator batareýalaryň ýa-da reaktoryň işe girmesini kesgitleýän we tiristorlaryň açylma ululygyny kesgitleýän paýlaýjy gurluşdan;
+Ikilenji naprýaženiýäniň fazasynyň ýapyk siklini ulanýan sinhronlaşdyryjy zynjyrly tiristorlara dolandyryjy impulslary berýän impuls generatoryndan durýar.
+SVC  blok phasor model bolup uzak wagtyň dowamynda bolup geçýän prosesi modelirleýär, Powergui blokda aktiwleşdirilen phasor imitirleýji usul ulanmaly. Bu blogy elektrik energiýany generirlemede we paýlamada SVC-nyň sinhron generatorly, elektrik hereketlendirijili we dinamiki ýükli üç fazaly ulgamlaryň durnuklylygyna täsirini derňemekde ulanyp bolýar. Seredýän modelimiz kuwwat elektronikasynyň, ölçeg ýa-da sinhronlaşdyryjy zynjyrlaryň täsirlerini doly derňemeýär. Bu ulgamlary esasy ulgamlaýyn ýygylykda oňyn netijäni berýän ýönekeý geçirijilik funksiýalary bilen approksimirleýärler.
+SVC iki dürli usulda işläp bilýär:
+Berlen naprýaženiýe boýunça (naprýaženiýe aşakda düşündirilen çäklerde sazlanylan);
+Var dolandyryş usuly (SVC reaktiw hemişelik).
+Berlen naprýaženiýe usuly boýunça SVC işläninde wolt-amper häsiýetnamasy aşakdaky ýaly bolar.
+5.10-njy surat. SVC wolt-amper häsiýetnamasy
+SVC Vref buýruk naprýaženiýesine baglylykda B induktiwligi kondensator batareýalaryň we reaktoryň jemleýji reaktiw kuwwatlarynyň  maksimal we minimal çäklerinde saklap bilýär. Şeýle hem bolsa, naprýaženiýe nominaldan pes (adatça maksimal reaktiw kuwwatyň 1–4% çäginde) bolýar we WAH eňňitligi görünýär. WAH indiki üç deňleme bilen ýazylýar:
+SVC  sazlanma çägi
+SVC arassa sygym
+SVC arassa induktiw
+Bu ýerde:
+V – naprýaženiýäniň göni düzüjisi (pu);
+I – Reaktiw tok (pu/Pbase) (I>0 induktiw togy görkezýär)
+XS – Eňňitlik ýa-da reaktiw garşylyk (pu/Pbase)
+Bcmax – TSC hemmesinde maksimal sygym häsiýetli reaktiw (pu/Pbase), TSR ýa-da TCR ýok.
+Blmax – TSC ulanmasyz TSR ýa-da TCR ulanyp maksimal induktiw reaktiw (pu/Pbase)
+Pbase – dialog ýaşşik blogunda kesgitlenen üçfaza baza kuwwat
+SVC dinamiki täsiri SVC berlen naprýaženiýe boýunça sazlama usulynda işläninde ulgamyň naprýaženiýesiniň üýtgeme tizligine täsiri sazlaýjynyň naprýaženiýe tapawudy duýmasyna (Kp güýçlendirijä proporsional we Ki güýçlendirijä integral), Xs reaktiw garşylyga we ulgamyň güýjenmesine (gysga utgaşma derejesine) bagly.
+(Kp = 0) integral-tipli naprýaženiýe sazlaýjy üçin eger naprýaženiýäniň Tm ölçeg wagty hemişelik bolup, dolandyryjy impulsyň berilmesiniň Td orta wagt saklamasyny hasaba almasaň SVC we güýç böleginden durýan öwranlaýyn baglanyşyk indiki wagt hemişeligi bolan birinji derejeli ulgam bilen approksimirlenip bilner:
+Bu ýerde
+Tc – ýapyk sikliň wagt hemişeligi
+Ki – naprýaženiýe sazlaýjynyň proporsional ösmesi  (pu_B/pu_V/s)
+Xs – pu/Pbase reaktiw häsiýetiň eňňitligi
+Xn – (pu/Pbase) güýç bölegiň ekwiwalent reaktiwligi
+Bu deňleme sazlaýjynyň ösme çäginden geçmede ýa-da ulgamlaýyn gysga utgaşma derejesi peselende (Xn ululykdan ýokary) täsiriň çaltlygyny görkezýär. Eger, naprýaženiýäni ölçemegiň we dolandyryjy impulsy berme wagt saklamasy hasaba alynsa yrgyldyly signal alnyp, netijede ulgamyň durnuksyzlygy ýokarlanyp, sazlaýjynyň uly täsiri alnar.
+5.10. Reaktiw kuwwaty dolandyrmak üçin shema saýlamak
+Modelde alynan netijeleri Mary DES-niň uzak wagtyň dowamynda gije-gündiziň dowamyndaky maglumatlary (goşundy 1-3) bilen deňeşdirme geçirildi. Elektrik stansiýanyň açyk paýlaýjy gurnawyndan birnäçe naprýaženiýede dürli kuwwatly köp sanly geçiriji liniýalaryň elektrik energiýany sarp edijilere geçirýänligi sebäpli, bu ululyklary hasaba almak çylşyrymlaşyp, modeliň diagrammalaryndan belli bir derejede tapawutlanýar.
+Modeliň netijeleri nazary hasaplamalaryň netijeleri bilen gabat gelýär.
+Hasaplamalar, modelirleme we önümçiligiň maglumatlarynyň seljermeleriniň görkezişi ýaly, dolandyrylýan kompensatorlar ulanylsa çykdajylaryň azaljakdygy görünýär. Ýöne ýokarda agzalan kompensatorlaryň hemmesi başlangyç uly  çykdajyny talap edýär.
+Tehniki edebiýatlaryň [94] we internet saýtlaryň [102] maglumatlaryna baglylykda, dolandyrylmaýan şuntirleýji reaktoryň bahasyny 2000000 $, şuntirleýji reaktoryň dolandyrylýan görnüşini bolsa 2635000 $ diýip şertli kabul edip bileris. Eger-de, reaktiw kuwwaty liniýada doly kompensirlemek üçin iki reaktory hem çalyşmaly bolsa, 5270000 $ çykdajy etmeli bolar. Bu ýagdaýda hasaplamalaryň we modelirlenmäniň grafiklerinden ortaça 75 Mwar kompensirlenýär diýip çaklaýarys.
+Liniýadan geçirilýän 400 MWt aktiw kuwwatda umumy kuwwat:
+Ýurdumyzda elektrik energiýanyň sarp edijilere berilýän 100 kWt∙sag minimal bahasy 2,5 manat (0,71 $) deň. Dolandyrylýan şuntirleýji reaktorlaryň kömegi bilen sagatda 7 MWt  ýa-da 49,7 $ tygşytlanýar diýsek,  bir ýylda 435372 $ tygşytlanar. Ýagny, iki dolandyrylýan şuntirleýji reaktoryň bahasy başga çykdajylary hasaba almasaň hem takmynan 12 ýylda özüni ödär.
+Häzirki döwürde Türkmenistanda ulanylýan dolandyrylmaýan şuntirleýji reaktorlar her faza üçin aýratyn gurluş görnüşde ornaşdyrylyp, neýtrallary özara birikdirilip, ýere utgaşdyrylan. Bu gurluş üçin awtomatiki dolandyryjy ulgamy 635000 $ çaklananda, ikisi üçin 1270000 $ çykdajy bolar. Ýokarky hasaplamalar bilen deňeşdirilende takmynan 3 ýylda özüni ödeýär.
+Dissertasion işde hödürlenýän shemada häzirki döwürde 500 kW naprýaženiýeli L-511 liniýada ulanyşda bolan dolandyrylmaýan şuntirleýji reaktora berilýän togy tiristorlaryň kömegi bilen dolandyrmaklyk mümkinçiligine seredilýär. Eger-de tiristorlary reaktordan öň liniýa birikdirsek  häzirki döwürde bar bolan 3.5 kA, 4.5 kW parametrli tiristorlary ulanylanda hem 115 sanysyny yzygider birikdirmek zerur bolardy. Bir faza reaktorlar liniýa ýyldyz görnüşli birikdirilip, neýtraly ýere utgaşdyrylan. Reaktoryň sarymlarynda naprýaženiýäniň nola çenli düşýänligini hasaba alyp, tiristorlary neýtralyna birikdirsek, diňe üstünden geçýän 200 A toga niýetlenen enjamlary almak ýeterlik bolar (5.11-nji surat).
+5.11-nji surat. Sazlanylmaýan reaktory kämilleşdirmegiň shemasy
+Ony kompýuter programmalarynda modelirlemede shemanyň oňyn netije berýänligi görünýär. Şu ýagdaýda kompensirleýji gurluşynyň toplumyny däl-de, tiristorlar bloguny we awtomatiki dolandyryjy gurluşy hasaplamak we taýýarlamak ýeterlik bolar.
+V bap boýunça netijeler
+1. 500 kW aşa naprýaženiýeli liniýanyň elektrik ululyklaryny hasaba almak bilen modeli düzüldi.
+2. Reaktiw energiýany kompensirleýji gurluşlaryň netijeliligini MatLab programmanyň kömegi bilen derňemek bolýar.
+3. Önümçilikde ulanylýan elektrik üpjünçilik liniýalaryň optimal iş režimini kesgitlemekde MatLab programmasyny ulanmak oňyn netijeleri berýär.
+4. Ýüküň kuwwatyna baglylykda liniýada reaktiw kuwwaty sazlamagyň çägi anyklandy.
+5. Modelde alnan netijeleriň nazary hasaplamalaryň netijeleri bilen gabat gelýändigi anyklandy.
+6. Elektrik üpjünçiligi liniýalaryň maglumatlaryna gözegçilik gije-gündiziň dowamynda we ýüküň üznüksiz üýtgäp durmagynda reaktiw kuwwatyň, şoňa baglylykda naprýaženiýäniň üýtgeýändigini görkezýär.
+7. Hasaplamalar we modelirleme dolandyrylmaýan şuntirleýji reaktory uly çykdajysyz dolandyrma mümkinçiligini görkezýär.
+JEMLEME
+Dissertasiýanyň esasy ylmy netijeleri
+Türkmenistanyň energoulgamynyň tehniki-ulanyş häsiýetnamalarynyň derňewini dürli iş şertlerinde geçirip ulgamyň iň amatly, ýagny has oňyn iş režimlerini kesgitlemek, energoulgamyň tehniki-ulanyş häsiýetnamalarynyň  energiýa ýitgiler bilen arabaglanyşygyny anyklamak, aşa ýokary naprýaženiýeli elektrik üpjünçiligi liniýalardan geçirilýän kuwwatlaryň ululygy we hili üýtgäninde ýitgileriň mukdaryny kesgitlemek, elektrik üpjünçiligi liniýalaryň peýdaly täsir koeffisiýentini we ulanmaklygyň netijeliligini ýokarlandyrmak mümkinçiliklerini modellerde derňemek, ýurdumyzda ulanylýan aşa ýokary naprýaženiýeli elektrik üpjünçiligi liniýasynyň tehniki-ulanyş häsiýetnamalarynyň derňewini geçirmek ylmy-barlag işiniň esasy wezipesi bolup durýar.
+Türkmenistanyň energoulgamy aýry energobirikmelerden düzülip, her energobirikmäniň merkezi kuwwatly elektrik stansiýalar bolup durýar. Her welaýatyň sarp edijileri şol energobirikmedäki elektrik stansiýadan iýmitlenýär. Energobirikmeleri birikdiriji ýokary we aşa ýokary naprýaženiýeli elektrik geçiriji howa liniýalary uzak wagtlap boş iş düzgüne ýakyn ululyklarda işleýär. Bu ýagdaý liniýalarda sygym häsiýetli reaktiw kuwwatlaryň ýokary derejede bolmagyna getirýär. Liniýalary boş iş düzgüninde öçürip goýmaklyk tutuş energoulgamyň iş ygtybarlygyny peseldýär. Şonlukda ýükli liniýalaryň induktiw häsiýetli reaktiw energiýasy bilen kompensirlenmedik sygym häsiýetli reaktiw kuwwatyň galan bölegi elektrik stansiýalaryň sinhron generatorlaryny goşmaça ýüklendirýär.
+Ylmy işde Mary Döwlet elektrik stansiýasyny “Serdar-500” podstansiýasynda şahalanma bilen Özbegistanyň “Garaköl-500” podstansiýasyna birikdirýän 500 kW aşa ýokary naprýaženiýeli elektrik geçiriji howa liniýasynyň tehniki-ulanyş häsiýetnamalarynyň derňewi ýylyň dowamynda dürli ulanyş şertlerinde amala aşyryldy. Alnan netijeler boýunça “Serdar-500” podstansiýasyndan alynýan kuwwata baglylykda, liniýadan geçirilýän aktiw we reaktiw kuwwatlaryň ululyklarynyň, netijede liniýanyň başynda ýerleşdirilen dolandyrylmaýan şuntirleýji reaktoryň hem-de elektrik stansiýanyň kuwwat ululyklarynyň üýtgeýändigi kesgitlenildi. Önümçiligiň üznüksizligi sebäpli liniýanyň reaktiw energiýasyny azaltmagyň mümkinçilikleri hasaplamalaryň we  modelleriň kömegi bilen derňeldi. Amaly hasaplamalary ýüküň kuwwat koeffisiýentleriniň dürli bahalary üçin geçirildi. Ýüküň ulalmasynda liniýanyň reaktiw energiýalarynyň özara kompensirlenýändigi, kuwwaty sarp etmegiň kesgitli bahasyndan liniýa birikdirilen dolandyrylmaýan şuntirleýji reaktoryň goşmaça ýüke öwrülýändigi delillendirildi.
+Ylmy işde elektroenergetiki ulgamyň durnukly iş düzgüniniň bolmaýandygy sebäpli matematiki modeli düzmek üçin birnäçe ýönekeýleşdirmeler ulanyldy. Şeýle hem, awtomatiki sazlanylýan gurluşlaryň çylşyrymly gurnaw bolup durýandygy, olary modelirlemek üçin çylşyrymly differensial deňlemeleri ulanmaly bolýandygy göz öňüne tutulyp, ýönekeýleşdirmeler ulanyldy.
+Dissertasiýa işinde kompýuter modelleriniň elýeterlisi hökmünde MultiSim we MatLab programma paketlerine seredildi.
+MultiSim programma paketinde düzülen elektrik liniýanyň modeli diňe durnukly ýagdaýlara seretmeklik üçin ulanyp boljakdygyny, liniýanyň garşylyklarynyň üýtgemesiniň çykyş ululyklaryň uly ýalňyşlyklara getirýändigini görkezdi.
+MatLab programma pakedinde düzülen modellerde elektrik üpjünçiligi liniýasynda reaktiw kuwwaty dolandyryjy gurluş ulanylanda energiýa ýitgilerini azaltma mümkinçiliginiň bardygyny subut edýär. Bu bolsa energoulgamyň tehniki-ykdysady görkezijileriniň ýokarlanjakdygyny görkezýär. Häzirki döwürde Türkmenistanyň energoulgamynda ulanylýan 500 kW aşa ýokary naprýaženiýeli elektrik geçiriji howa liniýalarynyň ikisinde hem ulanylýan dolandyrylmaýan şuntirleýji reaktorlary dolandyrylýan görnüşe geçirmekligiň elektriki shemalary işlenip düzüldi. Şeýle hem täze gurnaljak ýokary naprýaženiýeli liniýalaryň enjamlaryny saýlamakda kompýuter modelini ulanmak teklip edilýär.
+Dissertasiýanyň netijeleriniň amaly taýdan ulanylyşy
+Ilkinji gezek Türkmenistanyň energoulgamy üçin ýokary naprýaženiýeli elektrik geçiriji howa liniýalarynda energiýa ýitgileriniň toplumlaýyn derňewi geçirildi. Onuň üçin elektrik üpjünçiligi liniýasynyň iş režimlerine uzak wagtyň dowamynda gözegçilik edildi we nazary hasaplamalar hem-de kompýuter modelinde derňewler geçirildi. Nazary hasaplamalar we kompýuter modelinde derňewler iň amatly ýagdaý, ýagny arassa aktiw ýükde we aktiw-induktiw ýüküň dürli gatnaşyklarynda geçirildi. Hasaplamalaryň we derňewleriň netijeleriniň 10-15% bilen gabat gelýändigi anyklandy. Mary DES-niň gije-gündiziň dowamynda bellige alýan maglumatlary bilen deňeşdirmeler reaktoryň öňündäki maglumatlaryň hasaplamalaryň we kompýuter modelirlemäniň netijelerine ýakyndygy kesgitlenildi.
+Nazary hasaplamalaryň we kompýuter modelirlemäniň netijesinde reaktiw energiýa ýüke baglylykda sazlanylsa elektrik üpjünçiligi liniýasynyň energiýa ýitgileriniň azalýanlygy subut edildi. Alnan netijeleri ýokary naprýaženiýeli liniýanyň iş režimini optimallaşdyrmakda ulanmak bolar.
+Ylmy maglumatlary gözden geçirmäniň netijesinde L-511 liniýa üçin tehniki-ykdysady taýdan reaktiw energiýany azaldyjy gurluşyň iň amatly görnüşi kesgitlenilip, onuň awtomatiki dolandyryş shemalaryna sazlama kanunlaryna seljerme berildi. Maglumatlaryň seljermesinde “Serdar-500” podstansiýasynda naprýaženiýäniň liniýanyň başyndaky we ahyryndaky bahalaryna garanda ýokary bolýandygy anyklandy we bu podstansiýada hem reaktiw energiýany sazlaýjy gurluş gurnalanda energoulgamyň iş ygtybarlygyna oňyn täsir etjekdigi delillendirildi.
+Ylmy barlaglaryň esasynda alnan maglumatlary Türkmenistanda gurnaljak ýokary naprýaženiýeli elektrik geçiriji howa liniýalarynyň taslamalaryny işläp taýýarlamakda ulanmak bolar.
+NETIJELER:
+Howa liniýalarynyň aktiw we induktiw garşylyklarynda hem-de sygym geçirijiliginde sarp edijileriň kuwwatyna baglylykda goşmaça energiýa ýitgileriniň döreýändigi öwrenildi. Liniýanyň boş iş düzgüninde sygym häsiýetli reaktiw kuwwatyň we naprýaženiýäniň enjamlar üçin howply uly derejelere ýetýändigi kesgitlenildi.
+Ýurdumyzyň aşa ýokary naprýaženiýeli elektrik geçiriji liniýalarynda reaktiw kuwwaty we naprýaženiýäni kompensirlemek üçin ulanylýan sazlanylmaýan şuntirleýji reaktor ýüküň üýtgäp durmagynda talaby doly ödemeýändigi tejribe maglumatlarynyň netijesinde anyklanyldy.
+Geçirilen barlaglaryň netijelerinde liniýadan sarp edilýän ýüküň üýtgäp durmagynda sinhron generatorlarda reaktiw kuwwaty kompensirlemek öndürilýän aktiw kuwwatyň azalmagynyň, enjamlaryň goşmaça ýüklenmeginiň hasabyna amala aşyrylýandygy seljerildi. Reaktiw kuwwaty awtomatiki usulda sazlaýan kompensirleýjileri ornaşdyrmagyň tehniki-ykdysady çykdajylary öwrenildi. Liniýada häzirki döwürde ulanylýan sazlanylmaýan şuntirleýji reaktoryň neýtralyna togy dolandyryjy tiristorlary uly çykdajysyz ornaşdyrmagyň tehnologiki yzygierligi işlenip düzüldi.
+Taýýarlanylan shemanyň kompýuter modeli “MatLab” programmasynda işlenip düzüldi we ony häzirki döwürde ulanylýan hem-de täze taslanylýan liniýalaryň ululyklaryny hasaplamada ulanyp bolmak mümkinçiliginiň bardygy anyklanyldy.
+Nazary hasaplamalaryň we kompýuter modelirlemäniň netijesinde reaktiw energiýa ýüke baglylykda sazlanylsa elektroenergetiki ulgamda energiýa tygşytlamagyň ýokary netijeliligi subut edildi.
+TEKLIPLER
+“Mary DES – Garaköl” 500 kW naprýaženiýeli elektrik geçiriji howa liniýasynyň ýüküniň üýtgäp durmagynda elektrik energiýanyň ýitgileriniň uly derejelere ýetýändigi delillendirilip, ýitgileri azaltmak üçin liniýa birikdirilen sazlanylmaýan şuntirleýji reaktory reaktiw kuwwaty dolandyrylýan gurluşlar bilen çalyşmaklyk teklip edildi.
+Aşa ýokary naprýaženiýeli liniýada ornaşdyrylan РОДЦ- 60000/500   kysymly birfaza reaktorlary reaktiw kuwwaty dolandyrylýan gurluşlar bilen çalyşmaklygyň tehniki – ykdysady çykdajylary hasaplanyp, häzirki döwürde ulanylýan gurluşy kämilleşdirmegiň elektrik shemasy hödürlendi.
+L-511 liniýanyň ahyryndaky „Serdar“ podstansiýasyndan aktiw kuwwaty kabul edýän, L-512 liniýa bolsa diňe naprýaženiýäni saklamak üçin ulanylýan ýagdaýynda energiýa ýitgileri hasaplanylyp, „Serdar“ podstansiýasynda awtomatiki dolandyrylýan şuntirleýji reaktory ornaşdyrmak teklip edildi.
+Ýokary naprýaženiýeli elektrik geçiriji liniýalaryň Türkmenistanyň şertleri üçin kompüuter modeli “MatLab” programmasynda düzüldi we täze taslanylýan liniýalaryň hasaplamasynda ulanmaklyga hödürlendi.
+PEÝDALANYLAN EDEBIÝATLARYŇ SANAWY
+Gurbanguly Berdimuhamedow. Garaşsyz, baky Bitarap Türkmenistan.
+– A.: TDNG, 2014. – 240 s.
+Gurbanguly Berdimuhamedow. Ösüşiň täze belentliklerine tarap. Saýlanan
+eserler. 8-nji tom. – A.: TDNG, 2015. – 584 s.
+Gurbanguly Berdimuhamedow. Türkmenistanyň durmuş-ykdysady ösüşiniň
+döwlet kadalaşdyrylyşy. I-II tom. – A.: TDNG, 2010.   – 208 s.
+Gurbanguly Berdimuhamedow. Türkmenistanyň ykdysady strategiýasy: halka
+daýanyp, halkyň hatyrasyna. – A.: TDNG, 2010. – 110 s.
+Gurbanguly Berdimuhamedow. Türkmenistanyň Bitaraplygy: parahatçylygyň
+we ösüşiň syýasaty. – A.: TDNG, 2015. – 456 s.
+Gurbanguly Berdimuhamedow. Täze müňýyllyga türkmen taglymaty.
+Türkmenistanyň Prezidenti Gurbanguly Berdimuhamedowyň BMG-niň Baş     Assambleýasynyň 70-nji mejlisinde Sözlän sözi. – A.: TDNG, 2015. – 143 s.
+Gurbanguly Berdimuhamedow. Ösüşiň täze belentliklerine tarap. Saýlanan
+eserler. 9-njy tom. – A.: TDNG, 2016. – 656 s.
+Gurbanguly Berdimuhamedow. Türkmenistanyň elektroenergetika kuwwaty.
+– Aşgabat, 2022. – 126 s.
+Annaýew O., Meredow A. Elektrik ulgamlar we setler. – A.:
+Ylym 2014. – 232 s.
+Babaýew B.M. Ýokary naprýaženiýeli elektrik liniýalarda reaktiw kuwwaty
+kompensirlemek // Türkmenistanda ylym we tehnika. – 2011. №5. – S. 20-28.
+Babaýew B.M. Garagum gaz kompressor bekedinde reaktiw kuwwaty
+kompensirlemek//“Berkarar Döwletiň bagtyýarlyk döwründe gurluşyk
+pudagynyň ylmy gadamlary” makalalar ýygyndysy. – A.: Ylym, 2014.
+– S. 536-539.
+Babaýew B.M. Elektrik energetika ulgamlaryň energiýa ýitgilerini
+hasaplamagyň we azaltmagyň derňewi // “Energetikada innowasion tehnologiýalar we energetikleri taýýarlamakda elektron okuw merkezleriniň ähmiýeti” ylmy     makalar ýygyndysy. – Mary, 2015. – S. 98-105.
+Babaýew B.M., Öwülýägulyýew T.S. Senagat kärhanalarynda elektrik
+energiýany tygşytlamagyň kämil ýoly // “Energetikada innowasion
+tehnologiýalar we energetikleri taýýarlamakda elektron okuw merkezleriniň
+ähmiýeti” ylmy makalalar ýygyndysy. – Mary, 2015. – S. 561-563.
+Babaýew B.M., Hommadowa O. N. Energiýany induktiw toplaýjy reaktiw
+kuwwatyň kompensatorynyň kompýuter modeli // “Energetikada innowasion
+tehnologiýalar we energetikleri taýýarlamakda elektron okuw merkezleriniň
+ähmiýeti” ylmy makalar ýygyndysy. – Mary, 2016. – S. 172-177.
+Babaýew B.M., Ýusubow D.D. Naprýaženiýäni sazlamaklygyň kämil usuly
+// Energetikada innawasion tehnologiýalar: bilim, ylym, önümçilik” ylmy
+makalalar ýygyndysy. – Mary, 2017. – S. 185-194.
+Babaýew B.M., Janmyradow A.H. Elektrik energiýasynyň sarp edilişini
+hasaba almagyň awtomatlaşdyrylan sistemalary//Bilim. 2018. № 2.– S. 17-19.
+Babaýew B.M., Ýusubow D.D. Energiýany tygşytlamagyň meselesi barada
+// “Energetikada innowasion tehnologiýalar: ylym, bilim we önümçilik” ylmy
+makalalar ýygyndysy. – A.: Ylym, 2020. – S. 207-210.
+Babaýew B.M., Gandymow A.M. Elektroenergetikanyň meseleleri we olary
+çözmegiň usullary // Bilim. – 2021. – № 2. – S. 31-34.
+Babaýew B.M., Şamyýew D.G. Elektrostansiýalaryň awtomatikasy –  A.:     TDNG, 2018. –164 s.
+Çaryýew Y., Saryýew S. Elektrik geçiriji liniýalaryň temperaturasyny we
+kuwwatyň ýitgisini hasaplamagyň modeliniň programmasy // Türkmenistanda ylym we tehnika. – 2020. – №2. – S. 24-31.
+Elektrik energetikasy hakynda  Türkmenistanyň Kanuny. – A.TDNG, 2014.
+–  19 s.
+22.  Elektrik we ýylylyk energiýasyndan peýdalanmagyň kadalary. – A., 2015.
+23.  Energiýany tygşytlamagyň 2018-2024-nji ýyllar üçin Maksatnamasy.
+–  A.: TDNG, 2018. – 24 s.
+24.  Jumaýew A.Y., Babaýew B.M. Täze ýokary naprýaženiýeli elektrik howa
+liniýalarynda energiýa ýitgilerini awtomatiki sazlama usulynyň ulanylyşy // “Türkmen ylmy halkara gatnaşyklar ýolunda” ylmy makalalar ýygyndysy. – A.: Ylym, 2012. T. 2. – S. 526-536.
+25.  Jumaýew A., Babaýew B. Mary DES – Atamyrat-Andhoý ýokary
+naprýaženiýeli liniýanyň energiýa ýitgilerini azaltmagyň mümkinçilikleri //
+Türkmenistanda ylym we tehnika. – 2019. – №3. – S. 95-99.
+26.  Nazarow S. we başgalar Energetika pudagynda ulanylýan adalgalaryň
+sözlügi. – A.: Ylym, 2021. – 376 s.
+27.  Rejepow M., Çaryýew O. Elektrotehnika we elektronikanyň esaslary.
+–    A.: Ylym, 2014. – 488 s.
+28.  Orazow G.,  Hojalyýew A. Ýokary woltly elektrik torlaryny howa şertlerine
+görä optimallaşdyrmak // Türkmenistanda ylym we tehnika. – 2020. – №3.
+– S. 41-46.
+29.  Ökdürow A. Elektrotehnikanyň nazary esaslary. – A.: Ylym, 2014. – 359 s.
+30.  Ökdürow A., Meredow A. Elektropriwodyň esaslary.– A.:Ylym, 2015.–276s.
+31.  Ökdürow A., Meredow A. Reaktiw energiýany kompensirlemegiň usullaryny
+önümçilige ornaşdyrmak // Bilim. – 2020. – №5. – S. 17-19.
+32. Türkmenistanyň Prezidentiniň ýurdumyzy 2018-2024-nji ýyllarda durmuş-
+ykdysady taýdan ösdürmegiň Maksatnamasy. – A.: TDNG, 2018. – 12 s.
+33.  Şamyýew D.Awtomatiki dolandyrylyşyň nazary esaslary. – A.: Ylym, 2020.
+– 212 s.
+34.  2013-2020-nji ýyllarda Türkmenistanyň elektrik energetika pudagyny
+ösdürmegiň konsepsiýasy. – A.: TDNG, 2013. – 17 s.
+35.  Авраменко В.Н., Крылов В.А., Прихно В.Л. О концепции
+автоматизированной системы диспетчерского управления ЭЭС нового
+поколения // Техническая электродинамика. – 1992. – №1. – с.84-88.
+36. Акопьянц Г.С. Энергоснабжение и энергоэффективность при
+проектировании электросетевых обьектов //Энергия.2009. № 11.–С.11-16
+Александров Г.Н.,Лунин В.П.Управляемые реакторы.–СПб.,2005.–200 с
+Арзамазцев Д.А., Липес А.В., Мызин А.Л. Модели оптимизации
+развития энергосистем. – М.: Высшая школа, 1987. – 272 с.
+Ананичева С.С., Алексеев А.А., Мызин А.Л. Качество
+электроэнергии. Регулирование напряжения и частоты в
+энергосистемах. – Ектеренбург: УРФУ, 2012. –93 с.
+Бабаев Б.М., Гурбанов Б.М. Перспективы обьединения
+электроэенергетики Туркменистана в межрегиональные
+электрические сети с внедрением устройств компенсации реактивной
+мощности // XXXII Международная научно-практическая
+конференция. – M.: Актуальност, 2020. – С. 56-59.
+Беркович М.А. Автоматика энергосистем.  – М.: Энергоатомиздат,
+1991. – 240 с.
+Бессонов Л.А. Теоретические основы электротехники.– М.,1987.–528 с.
+Блок В.М.  Пособие к курсовому и дипломному проектированию для
+электроэнергетических специальностей вузов. – М., 1990. – 383 с.
+Брянцев А.М. Стабилизация напряжения и повышение пропускной
+способности сети 110-500 кВ высоковольтными источниками
+реактивной мощности. – Казань, 2008. – 123 с.
+Брянцев М.А., Дягилева С.В., Карымов Р.Р., Маклецова Е.Е.,
+Негрышев А.А. Опыт использования высоковольтных источников
+реактивной мощности ИРМ в электрической сети 110-500 кВ.
+– М., 2007. – 387 с.
+Бушуева О.А.,  Новиков А.С. Применение статических тиристорных
+компенсаторов в системах электроснабжения промышленных
+предприятий. // Электроэнергетика сегодня и завтра. 2009. № 11.
+– С. 47-50.
+Веников В.А. Переходные электромеханические процессы в
+электрических системах. – М.: Высшая школа, 1978. – 536 с.
+Воропай Н.И. Задачи повышения эффективности оперативного и
+противоаварийного управления электроэнергетическими системами //
+Энергоэксперт. 2009. № 4. – С. 36-41.
+Воропай Н.И. Интеллектуальные электроэнергетические системы:
+концепция, состояние, перспективы // Автоматизация и IT в
+энергетике. 2011. № 3. – С. 11-16.
+Гамм А.З. Статические методы оценивания состояния
+электроэнергетических систем. – М.: Наука, 1976. – 220 с.
+Герасимов С.Е., Меркурьев А.Г. Регулирование напряжения в
+распределительных сетях. – СПб., 1998. – 84 с.
+Горнштейн В.М. Методы оптимизации режимов энергосистем. – М.:
+Энергия, 1981. – 336 с.
+Глушко С., Пикин С. Технологическая концепция Smart Grid—облик
+электроэнергетики будущего// Энергорынок. –2009. –№ 11. – С. 68-72.
+ГОСТ 13109-97. Нормы качества электрической энергии в системах
+электроснабжения общего назначения.
+ГОСТ 18624-73. РЕАКТОРЫ ЭЛЕКТРИЧЕСКИЕ. Термины и
+определения.
+ГОСТ 29322-2014 Напряжения стандартные ОАО ВНИИС 2014.
+Дмитриев М. В. Управляемые  подмагничиванием шунтирующие
+реакторы. – СПб.: Родная Ладога, 2013. – 280 с.
+Добрусин Л.А. Тенденция применения фазоповоротных
+трансформаторов// Силовая электроника. – 2012. – № 4. – С. 60-66.
+Долгополов А.Г. Шунтирующие реакторы, управляемые  подмагничи-
+ванием. // Новости ЭлектроТехники. – 2010. – № 4. – С. 12-13.
+Долгополов А.Г. Релейная защита управляемых шунтирующих
+реакторов. – М.: Энергопрогресс, 2011. – 150 с.
+Долгополов А.Г. Кондратенко Д.И. Управляемые шунтирующие
+реакторы // Новости ЭлектроТехники. – 2011. – № 6 (72). – С. 26-30.
+Долгополов А.Г. Соколов С.А. Управляемые  реакторы // Новости
+электроТехники. – 2012. – № 6 (75). – С. 18-22.
+Жак КУРО. Современные технологии повышения качества
+электроэнергии при ее передаче и распределении. // Новости
+электроТехники. – 2008. – № 5. – С. 23-36.
+Железко Ю. С. Методы расчета нагрузочных потерь электроэнергии в
+радиальных сетях 0,38-20 кВ по обобщенным параметрам
+// Электрические станции. – 2006. – № 1. – С. 6-12.
+Закарюкин В.П., Крюков А.В., Шульгин М.С. Параметрическая
+идентификация силовых трансформаторов // Вестник ИрГТУ. – 2011.
+– № 12. – С. 219-227.
+Закарюкин В.П., Крюков А.В., Шульгин М.С. Параметрическая
+идентификация силовых трансформаторов в фазных координатах
+//Современные технологии. Системный анализ. Моделирование.
+– 2011. – № 4. – С. 141-147.
+Замятин В.Я. Мощные полупроводниковые приборы.– М.: Высшая
+школа, 1987. –223 с.
+Зиновьев Г. С.Основы силовой электроники.–Новосибирск,1999.–664с
+Кабышев  А.В., Обухов С.Г. Расчет и проектирование систем
+электроснабжения обьектов и установок.  – Томск, 2006. – 185 с.
+Калюжный А.Х. Управление потоками мощности в электрических
+сетях с помощью фазоповоротных трансформаторов
+// Электричество. – 1986. – № 11. – С. 12-18.
+Караваев А.А. Компенсатор реактивной мощности с индуктивным
+накопителем энергии // Мавлютовские чтения: Всероссийская
+молодежная научная конференция: сб. науч. тр. / Уфа: Уфимск. гос.
+авиац. техн. ун-т, 2009. – Т.2. – С. 101-108.
+Караев Р.И., Ковалев И.Н. Электрические сети и энергосистемы.
+– М.: Высшая школа, 1988. 376 с.
+Кобец Б.Б., Волкова И.О. Инновационное развитие электроэнергетики
+на базе концепции Smart Grid. – М.: ИАЦ Энергия, 2010. 208 с.
+Колосок И.Н. Современные направления исследований в области
+развития методов ОС ЭЭС и их реализация при ОС по контрольным
+уравнениям// Управление электроэнергетическими системами
+– Новые технологии и рынок. –Сыктывкар: УрО РАН 2004. – с. 23-38.
+Колосок И.Н., Гурина Л.А. Достоверизация измерений при
+оценивании состояния ИЭС как средство повышения
+кибербезопасности системы SCADA// сборник Методические вопросы
+исследования надежности больших систем энергетики. Выпуск 64
+“Надежность систем энергетики—достижения, порблемы,
+перспективы” –Иркутск, 2014. – с. 296-306.
+Колосок И.Н., Тихонов А.В. Алгоритмы моделирования статических
+тиристорных компенсаторов при оценивании состояния
+электроэнергетических систем// Промышленная энергетика. – 2015.
+– № 10 – с. 30-35.
+Колосок И.Н., Тихонов А.В. Моделирования устройств FACTS (СТК и
+СТАТКОМ) при решении задачи оценивания состояния ЭЭС
+нагрузки// сборник Методические вопросы исследования надежности
+больших систем энергетики. Выпуск 66 “Актуальные проблемы
+надежности систем энергетики” –Минск, 2015. – с. 176-182.
+Колосок И.Н., Тихонов А.В., Коркина Е.С. Исследование
+эффективности алгоритмов ос при включении моделей устройств
+FACTS в схему замещения// сборник Методические вопросы
+исследования надежности больших систем энергетики. Выпуск 67
+“Актуальные проблемы надежности систем энергетики” –Сыктывкар,
+2016. – с. 206-214.
+Костин В.Н., Распопов Е.В., Родченко Е.А. Передача и распределение
+электроэнергии. – СПб.: Родная Ладога, 2003. – 145 с.
+Кочкин В. И., Пешков М.В., Романенко Д.В. Преобразователь
+напряжения как управляемый элемент электрических сетей // НИИ
+постоянного тока. – СПб, 2004. – № 60. – с. 128-146.
+Кочкин В. И., Пешков М.В., Романенко Д.В. Линии электропередачи с
+параллельной и последовательной компенсацией реактивной
+мощности // Вестник ВНИИЭ. – М, 2004. – с. 173-184.
+Кочкин В. И. Управляемые шунтирующие реакторы для высоко-
+вольтных линий электропередачи //Энергетик.– 1999. – № 5 – с. 27-31.
+Кочкин В. И. Новые технологии повышения пропускной способности
+ЛЭП. Управляемая передача мощности // Новости электротехники.
+– 2007. – № 4 (46). – С. 2-6.
+Кочкин В.И., Нечаев О.П. Применение статических компенсаторов
+реактивной мощности в электрических сетях энергосистем и
+предприятий. – М.: Изд-во НЦ ЭНАС, 2002. – 248 с.
+Кочкин В.И., Шакарян Ю.Г. Применение гибких (управляемых)
+систем электропередачи переменного тока в энергосистемах.
+– М.: 2011. – 312 с.
+Кошелев К.С., Пешков М.В. Выбор параметров статического
+компенсатора реактивной мощности СТАТКОМ // Электротехника.
+– 2007. – № 8. – С. 34-37.
+Крумм Л.А. Применение метода Ньютона – Рафсона для расчета
+стационарного режима сложных электрических систем. // Изв. АН
+СССР. Энергетика и транспорт. – 1965. – № 5. – с. 3-12.
+Ивакин В.Н. Внешние характеристики устройств гибких передач
+переменного тока и их влияние на характеристики мощности
+управляемых линий электропередачи переменного тока
+// Электротехника. – 2005. – № 12. – С. 10-19.
+Идельчик В. И. Электрические системы и сети.– М.:Энергия,1989.–592с
+Идельчик В. И. Расчеты установившихся режимов электрических
+систем. – М. : Энергия 1977. – 192 с.
+Мельников  Н.А. Проектирование электрической части воздушных
+линий электропередачи 330–500 кВ. – М.: Энергия, 1974. – 463 с.
+Нараева Р.Р. Электрические цепи с распределенными параметрами в
+установившихся режимах. – Челябинск: ЮУрГУ, 2010. – 39 с.
+Неклепаев Б.Н., Крючков И.П. Электрическая часть электростанций и
+подстанций: учеб. пособие для вузов.–М.: Энергоатомиздат,1989.–608с.
+Прня Р., Чехов В.И. Качество напряжения – новое в решении проблемы
+компенсации реактивной мощности //Электротехника.–1999.№4.–С. 1-8
+Тихонов А.В. Моделирования устройств FACTS при оценивании
+состояния ЭЭС// Труды конференции молодых ученых ИСЭМ СО РАН.
+“Системные исследования в энергетике” –Выпуск 42. –Иркутск, 2012.
+– с. 103-108.
+Тихонов А.В. Моделирования статических тиристорных компенсаторов
+при решении задачи оценивания состояния ЭЭС// Труды конференции
+молодых ученых ИСЭМ СО РАН. “Системные исследования в
+энергетике” –Выпуск 44. –Иркутск, 2012. – с. 64-72.
+Тихонов А.В. Алгоритмы моделирования статических тиристорных
+компенсаторов при решении задачи оценивания состояния ЭЭС
+//Труды пятой научно-технической конференции “Электроэнергетика
+глазами молодежи”.–Томск, 2014. –Т1.– с. 218-222.
+Тихонов А.В. Моделирования статических синхронных компенсаторов
+в задаче оценивания состояния ЭЭС// Труды конференции молодых
+ученых ИСЭМ СО РАН. “Системные исследования в энергетике”
+–Выпуск 45. –Иркутск, 2015. – с. 41-47.
+Тихонов А.В. Моделирования вставки постоянного тока на
+СТАТКОМах при решении задачи оценивания состояния ЭЭС// Труды
+конференции молодых ученых ИСЭМ СО РАН. “Системные
+исследования в энергетике” –Выпуск 46. –Иркутск, 2016. – с. 52-58.
+Черных И.В. Моделирование электротехнических устройств в
+MATLAB, SimPowerSystemsи Simulink. – М.: ДМК Пресс, 2008. –670 с.
+Электротехнический справочник. Под редакцией В.Г.Герасимова
+– М.: Энергоатомиздат, 1986. – 319 с.
+Arrillaga J., Watson N. R., Chen S. Power system quality assessment.
+John Wiley, 2000. 300 p.
+Acha E., Agelidis V. G., Miller T. J. E. Electronic Control in Electrical
+Systems. Newnes, 2002. 464 p.
+Hofmann W., Schlabbach J., Just W. Reactive Power Compensation:
+A Practical Guide. John Wiley & Sons, 2012. 274 p.
+Nanda P., Kumar Panigrahi C., Dasgupta A. Reactive power monitoring and
+compensation in a distribution network of modern power system
+// International Journal of Applied Engineering Research. 2017. Vol. 12,
+Issue 22. P.
+Gayatri M. T. L., Parimi A. M., Pavan Kumar A. V. A review of reactive
+power compensation techniques in microgrids // Renewable and Sustainable
+Energy Reviews. 2018. Vol. 81. P.
+DALAŞGÄRIŇ AWTORLYGYNDA WE AWTORDAŞLYGYNDA
+DISSERTASIÝA BOÝUNÇA ÇAP EDILEN YLMY IŞLERINIŇ SANAWY
+1-A. Babaýew B.M. Ýokary naprýaženiýeli liniýalarda energiýa ýitgilerini hasaplamagyň we olary azaltmagyň usullary // “Täze Galkynyşlar zamanasynyň energetikasy we innowasion tehnologiýalar” atly ylmy maslahatyň nutuklarynyň ýygyndysy. – A.: Ylym, 2011. – S. 11-13.
+2-A. Babaýew B.M. Ýokary naprýaženiýeli elektrik liniýalarda reaktiw kuwwaty kompensirlemek // Türkmenistanda ylym we tehnika. – 2011. – №5. – S. 20-29.
+3-A. Babaýew B.M. Ýokary naprýaženiýeli  liniýalarda reaktiw kuwwaty sazlamagyň usullary // “Berkarar Döwletiň bagtyýarlyk döwründe ylym, tehnika we innowasion tehnologiýalar” halkara ylmy maslahatyň nutuklarynyň ýygyndysy. – A.: Ylym, 2012. – S. 79-81.
+4-A. Babaýew B.M. Reaktiw kuwwaty kompensirleme zerurlygy // “Energetiki menejment we energetikada innowasion tehnologiýalar” atly ylmy-amaly maslahatyndaky ylmy çykyşlaryň gysgaça beýanlarynyň ýygyndysy.  – A.: Ylym,  2012. – S. 22-24.
+5-A. Jumaýew A.Ý., Babaýew B.M. Täze ýokary naprýaženiýeli elektrik howa liniýalarynda energiýa ýitgilerini awtomatiki sazlama usulynyň ulanylyşy // Türkmen ylmy halkara gatnaşyklar ýolunda. Ylmy makalalar ýygyndysy.  – A.: Ylym, 2012-2. – S. 526-537.
+6-A. Babayew B.M., Meretgulyýew B.T. 110-500 kW naprýaženiýeli elektrik setlerinde reaktiw energiýany kompensirlemegiň dünýä tejribesi // “Energetiki menejment we energetikada innowasion tehnologiýalar” atly ylmy-amaly maslahatyndaky ylmy çykyşlaryň gysgaça beýanlarynyň ýygyndysy. – A.: Ylym,   2013. – S. 210-214.
+7-A. Babaýew B.M. Elektrik energetika ulgamlaryň energiýa ýitgilerini hasaplamagyň we azaltmagyň derňewi // Energetikada innawasion tehnologiýalar we energetikleri taýýarlamakda elektron okuw merkezleriniň ähmiýeti” ylmy makalalar ýygyndysy. – Mary, 2015. – S. 98-105.
+8-A. Babaýew B.M., Hommadowa O. N. Energiýany induktiw toplaýjy reaktiw kuwwatyň kompensatorynyň kompýuter modeli // Energetikada innowasion tehnologiýalar we energetikleri taýýarlamakda elektron okuw merkezleriniň ähmiýeti” ylmy makalalar ýygyndysy. – Mary, 2016. – 172-177.
+9-A. Babaýew B.M., Ýusubow D.D. Naprýaženiýäni sazlamaklygyň kämil usuly // “Energetikada innowasion tehnologiýalar: bilim, ylym, önümçilik” ylmy makalalar ýygyndysy. – Mary, 2017. – S. 185-194.
+10-A. Babaýew B.M., Janmyradow A.H. Elektrik energiýasynyň sarp edilişini hasaba almagyň awtomatlaşdyrylan sistemalary// Bilim. – 2018. – № 2. – S. 17-19.
+11-A. Jumaýew A.Ý., Babaýew B.M. Mary DES – Atamyrat-Andhoý ýokary naprýaženiýeli liniýanyň energiýa ýitgilerini azaltmagyň mümkinçilikleri // Türkmenistanda ylym we tehnika. – 2011. – №5. – S. 95-99.
+12-A. Babaýew B.M., Ýusubow D.D. Energiýany tygşytlamak – döwrüň derwaýys wezipesi // “Berkarar döwletimiziň bagtyýarlyk döwründe ylym, tehnika we innowasion tehnologiýalar” atly halkara ylmy maslahatyň nutuklarynyň ýygyndysy. – A.: Ylym, 2020. – S. 336-337.
+13-A. Babaýew B.M., Ýusubow D.D. Energiýany tygşytlamagyň meselesi barada // Energetikada innowasion tehnologiýalar: ylym, bilim we önümçilik. Ylmy makalalar ýygyndysy. – A.: Ylym, 2020. – S. 207-210.
+14-A. Babaýew B.M., Gurbanow B.M. Перспективы обьединения Электроэенергетики Туркменистана в межрегиональные электрические сети с внедрением устройств компенсации реактивной мощности // XXXII halkara ylmy-amaly konferensiýanyň makalalar ýygyndysy. – M.: Актуальност, 2020. – С. 56-59.
+15-A. Babaýew B.M., Gandymow A.M. Elektroenergetikanyň meseleleri we olary çözmegiň usullary // Bilim. – 2021. – № 2. – S. 31-34.
+GOŞUNDYLAR
+G.1-nji tablisa
+MDES-iň we 500 kW naprýaženiýeli liniýalaryň 2011-nji ýylyň 28-nji
+we 30-njy ýanwaryndaky maglumatlary
+28 yanwar, 2011y
+30 yanwar, 2011y
+T, sag
+U,kW
+I, A
+P, MWt
+Q, Mwar
+U,kW
+I, A
+P, MWt
+Q, Mwar
+1
+500
+210
+150
+-50
+500
+200
+150
+-50
+2
+500
+200
+140
+-50
+500
+200
+140
+-50
+3
+500
+200
+140
+-50
+500
+200
+140
+-50
+4
+500
+200
+140
+-50
+500
+200
+140
+-50
+5
+500
+200
+140
+-50
+500
+200
+140
+-50
+6
+500
+210
+150
+-50
+500
+200
+130
+-50
+7
+500
+190
+130
+-45
+500
+195
+130
+-50
+8
+500
+210
+160
+-45
+500
+190
+130
+-50
+9
+500
+210
+160
+-50
+500
+190
+130
+-50
+10
+500
+210
+150
+-50
+500
+180
+110
+-50
+11
+500
+210
+150
+-55
+500
+180
+110
+-50
+12
+500
+210
+150
+-55
+500
+180
+110
+-50
+13
+500
+220
+150
+-55
+500
+190
+130
+-50
+14
+500
+200
+125
+-55
+500
+200
+140
+-55
+15
+500
+200
+150
+-50
+500
+200
+140
+-55
+16
+500
+200
+150
+-50
+495
+200
+140
+-55
+17
+500
+220
+170
+-50
+495
+210
+150
+-55
+18
+500
+220
+170
+-50
+495
+260
+180
+-50
+19
+500
+260
+200
+-40
+495
+260
+180
+-50
+20
+500
+260
+200
+-40
+495
+260
+180
+-50
+21
+500
+250
+190
+-40
+495
+250
+170
+-50
+22
+500
+210
+160
+-45
+495
+220
+150
+-50
+23
+500
+200
+150
+-50
+495
+210
+150
+-50
+24
+500
+170
+100
+-50
+500
+200
+140
+-50
+G.2-nji tablisa
+MDES-iň we 500 kW naprýaženiýeli liniýalaryň 2017-nji ýylyň
+7-nji ýanwaryndaky maglumatlary
+Wagt
+Elektrostansiýanyň
+kuwwaty
+L-511 liniýa
+Reaktor
+L-511
+L-577 liniýa
+Reaktor
+L-577
+Ýygylyk
+sagat
+MWt
+Mwar
+I, A
+MWt
+Mwar
+I, A
+Mwar
+I, A
+MWt
+Mwar
+I, A
+Mwar
+Hz
+1
+910
+160
+218
+51
+-179
+184
+155
+314
+78
+-253
+177
+149
+49,98
+2
+910
+150
+233
+84
+-180
+184
+155
+319
+88
+-254
+177
+149
+50,01
+3
+910
+150
+231
+87
+-179
+184
+155
+316
+86
+-251
+177
+149
+50,04
+4
+910
+150
+231
+79
+-179
+184
+155
+317
+86
+-253
+177
+149
+50,02
+5
+910
+150
+233
+80
+-181
+184
+155
+321
+85
+-256
+177
+149
+50,08
+6
+910
+155
+224
+64
+-180
+184
+155
+318
+91
+-251
+177
+149
+49,97
+7
+910
+175
+229
+77
+-178
+184
+155
+319
+102
+-248
+177
+149
+49,99
+8
+915
+175
+223
+68
+-177
+184
+154
+316
+98
+-246
+177
+149
+50,01
+9
+905
+180
+220
+56
+-178
+184
+154
+313
+87
+-247
+176
+148
+49,93
+10
+920
+185
+215
+50
+-176
+184
+154
+309
+83
+-247
+177
+148
+49,95
+11
+920
+155
+225
+67
+-179
+184
+152
+315
+90
+-247
+175
+147
+50,00
+12
+935
+155
+228
+66
+-182
+183
+153
+320
+87
+-252
+176
+147
+50,06
+13
+970
+175
+229
+66
+-183
+183
+153
+319
+85
+-253
+176
+147
+50,01
+14
+970
+185
+225
+64
+-179
+183
+153
+317
+88
+-250
+175
+147
+50,07
+15
+980
+180
+225
+67
+-178
+182
+152
+313
+90
+-245
+175
+146
+50,05
+16
+980
+180
+227
+68
+-179
+182
+152
+313
+90
+-245
+175
+146
+50,01
+17
+985
+195
+228
+70
+-179
+182
+152
+318
+98
+-246
+175
+146
+50,06
+18
+988
+195
+231
+78
+-178
+182
+152
+318
+98
+-246
+175
+146
+49,90
+19
+1005
+215
+232
+72
+-179
+182
+152
+319
+100
+-246
+175
+146
+49,98
+20
+1115
+215
+223
+65
+-176
+182
+151
+317
+115
+-237
+175
+146
+49,98
+21
+1140
+215
+232
+85
+-176
+182
+151
+318
+118
+-235
+175
+145
+50,05
+22
+1100
+200
+230
+75
+-180
+182
+151
+321
+109
+-243
+175
+145
+50,01
+23
+1020
+175
+244
+103
+-178
+182
+151
+326
+111
+-248
+175
+146
+49,99
+24
+1020
+165
+227
+61
+-182
+183
+153
+318
+82
+-253
+176
+146
+50,06
+G.3-nji tablisa
+MDES-iň we 500 kW naprýaženiýeli liniýalaryň 2021-nji ýylyň
+4-nji iýunyndaky maglumatlary
+Wagt
+Elektrostansiýanyň
+kuwwaty
+L-511 liniýa
+Reaktor
+L-511
+L-577 liniýa
+Reaktor
+L-577
+Ýygylyk
+sagat
+MWt
+Mwar
+I, A
+MWt
+Mwar
+I, A
+Mwar
+I, A
+MWt
+Mwar
+I, A
+Mwar
+Hz
+1
+1884
+265
+331
+121
+-254
+187
+158
+313
+112
+-244
+179
+152
+50,02
+2
+1857
+265
+327
+111
+-254
+187
+158
+310
+102
+-244
+179
+152
+50,02
+3
+1774
+220
+327
+108
+-257
+187
+158
+313
+108
+-246
+179
+152
+50,05
+4
+1774
+221
+329
+110
+-256
+187
+158
+313
+105
+-248
+179
+153
+50,05
+5
+1770
+189
+327
+111
+--255
+188
+1559
+315
+116
+-244
+180
+152
+50,05
+6
+1780
+176
+331
+108
+-259
+187
+158
+315
+116
+-244
+179
+152
+50,07
+7
+1776
+240
+326
+99
+--257
+187
+158
+315
+119
+-242
+178
+152
+50,00
+8
+1791
+250
+335
+127
+-253
+186
+156
+324
+138
+-240
+176
+150
+50,05
+9
+1844
+310
+329
+126
+-244
+184
+153
+295
+98
+-232
+174
+147
+50,02
+10
+1957
+290
+342
+158
+-234
+182
+149
+307
+113
+-229
+178
+144
+49,95
+11
+2055
+406
+347
+180
+-231
+185
+155
+306
+132
+-225
+177
+150
+49,92
+12
+2067
+407
+349
+183
+-230
+185
+154
+311
+137
+-226
+178
+149
+49,95
+13
+2102
+360
+353
+185
+-233
+185
+155
+311
+135
+-228
+179
+149
+50,02
+14
+2192
+310
+350
+187
+-231
+186
+157
+308
+130
+-230
+176
+151
+50,00
+15
+2196
+311
+353
+184
+-231
+183
+152
+322
+130
+-229
+177
+146
+50,00
+16
+2236
+382
+352
+190
+-229
+185
+154
+310
+135
+-226
+177
+149
+50,01
+17
+2245
+371
+352
+190
+-228
+185
+154
+310
+135
+-225
+178
+149
+50,00
+18
+2198
+378
+350
+184
+-232
+185
+155
+305
+131
+-225
+177
+149
+49,99
+19
+2198
+319
+351
+186
+-231
+185
+155
+310
+130
+-229
+177
+149
+50,02
+20
+2235
+286
+348
+172
+-237
+185
+154
+313
+128
+-232
+177
+148
+49,99
+21
+2215
+316
+353
+183
+-232
+185
+154
+319
+136
+-232
+177
+148
+49,98
+22
+2255
+356
+353
+188
+-229
+185
+154
+315
+133
+-232
+177
+148
+50,03
+23
+2110
+331
+341
+154
+-242
+185
+154
+308
+112
+-236
+177
+148
+50,07
+24
+1970
+280
+331
+132
+-245
+185
+154
+303
+98
+-238
+177
+148
+50,04

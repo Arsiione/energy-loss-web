@@ -1,0 +1,385 @@
+:root {
+  color: #172033;
+  background: #f6f8fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+.app-shell {
+  width: min(1500px, 100%);
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.app-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.status-chip {
+  width: fit-content;
+}
+
+.language-toggle {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 6px;
+}
+
+.language-toggle .MuiToggleButton-root {
+  min-width: 88px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  color: #475569;
+  font-weight: 800;
+}
+
+.language-toggle .MuiToggleButton-root.Mui-selected {
+  color: #ffffff;
+  background: #0f766e;
+}
+
+.language-toggle .MuiToggleButtonGroup-grouped:not(:first-of-type) {
+  margin-left: 0;
+}
+
+.workspace {
+  display: grid;
+  grid-template-columns: minmax(280px, 380px) minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.control-panel,
+.chart-panel,
+.ai-panel,
+.table-panel {
+  border: 1px solid #dbe3ef;
+  padding: 16px;
+}
+
+.control-panel {
+  position: sticky;
+  top: 24px;
+}
+
+.input-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.wide-input {
+  grid-column: 1 / -1;
+}
+
+.results-area {
+  min-width: 0;
+}
+
+.metric-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(150px, 1fr));
+  gap: 12px;
+}
+
+.metric-card {
+  min-height: 112px;
+  border: 1px solid #dbe3ef;
+  padding: 12px;
+}
+
+.metric-icon {
+  display: inline-flex;
+  width: 38px;
+  height: 38px;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  color: #0f766e;
+  background: #dff6f1;
+}
+
+.metric-card:nth-child(2) .metric-icon {
+  color: #2563eb;
+  background: #dbeafe;
+}
+
+.metric-card:nth-child(3) .metric-icon {
+  color: #b45309;
+  background: #fef3c7;
+}
+
+.metric-card:nth-child(4) .metric-icon {
+  color: #475569;
+  background: #e2e8f0;
+}
+
+.metric-value {
+  color: #172033;
+  font-size: 1.65rem;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.analysis-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(320px, 0.9fr);
+  gap: 18px;
+  align-items: start;
+}
+
+.chart-panel,
+.ai-panel {
+  min-height: 0;
+}
+
+.chart-header {
+  gap: 12px;
+}
+
+.chart-toggle {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 12px;
+}
+
+.chart-toggle .MuiToggleButton-root {
+  min-width: 58px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  color: #475569;
+  font-weight: 800;
+}
+
+.chart-toggle .MuiToggleButton-root.Mui-selected {
+  color: #ffffff;
+  background: #0f766e;
+}
+
+.chart-toggle .MuiToggleButtonGroup-grouped:not(:first-of-type) {
+  margin-left: 0;
+}
+
+.ai-panel {
+  height: 520px;
+  overflow: hidden;
+}
+
+.ai-panel > .MuiStack-root {
+  height: 100%;
+  min-height: 0;
+}
+
+.chart-box {
+  width: 100%;
+  height: 320px;
+  margin-top: 12px;
+}
+
+.empty-state {
+  display: grid;
+  height: 100%;
+  place-items: center;
+  align-content: center;
+  gap: 10px;
+  border: 1px dashed #cbd5e1;
+  border-radius: 8px;
+  color: #94a3b8;
+}
+
+.empty-state svg {
+  font-size: 42px;
+}
+
+.explanation-box {
+  display: grid;
+  gap: 10px;
+  max-height: 150px;
+  min-height: 118px;
+  overflow-y: auto;
+  padding: 14px;
+  border: 1px solid #dbe3ef;
+  border-radius: 8px;
+  background: #f8fafc;
+}
+
+.ai-text,
+.chat-text {
+  line-height: 1.55;
+  white-space: pre-wrap;
+}
+
+.chat-messages {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+  flex-direction: column;
+  gap: 10px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.chat-message {
+  width: fit-content;
+  max-width: 88%;
+  padding: 10px 12px;
+  border: 1px solid #dbe3ef;
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.chat-message.user {
+  align-self: flex-end;
+  color: #ffffff;
+  border-color: #0f766e;
+  background: #0f766e;
+}
+
+.chat-message.assistant {
+  align-self: flex-start;
+}
+
+.chat-author {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: 800;
+  opacity: 0.75;
+}
+
+.chat-form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 44px;
+  gap: 8px;
+  align-items: end;
+}
+
+.table-panel {
+  display: grid;
+  gap: 14px;
+}
+
+.table-scroll {
+  width: 100%;
+  max-height: 360px;
+  overflow-x: auto;
+  overflow-y: auto;
+}
+
+table {
+  width: 100%;
+  min-width: 760px;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 12px 10px;
+  border-bottom: 1px solid #edf2f7;
+  text-align: right;
+  white-space: nowrap;
+}
+
+th {
+  color: #64748b;
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+td {
+  color: #243047;
+  font-size: 0.9rem;
+}
+
+th:first-child,
+td:first-child {
+  text-align: left;
+}
+
+@media (max-width: 1240px) {
+  .analysis-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .chart-panel,
+  .ai-panel {
+    height: auto;
+    min-height: auto;
+  }
+
+  .ai-panel {
+    max-height: 620px;
+  }
+
+  .chat-messages {
+    min-height: 220px;
+  }
+}
+
+@media (max-width: 1080px) {
+  .app-shell {
+    padding: 24px;
+  }
+
+  .workspace {
+    grid-template-columns: 1fr;
+  }
+
+  .control-panel {
+    position: static;
+  }
+
+  .metric-grid {
+    grid-template-columns: repeat(2, minmax(150px, 1fr));
+  }
+}
+
+@media (max-width: 680px) {
+  .app-shell {
+    padding: 18px;
+  }
+
+  .app-header {
+    flex-direction: column;
+  }
+
+  .input-grid,
+  .metric-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .chart-box {
+    height: 320px;
+  }
+
+  .chat-form {
+    grid-template-columns: 1fr;
+  }
+}
